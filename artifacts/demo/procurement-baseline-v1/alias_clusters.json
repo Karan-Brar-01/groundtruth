@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "aliases": [
+        "ABC CONSTRUCCIONES S.A.",
+        "ABC CONSTRUCCIONES SA",
+        "M/S ABC CONSTRUCCIONES S.A."
+      ],
+      "canonical_external_id": "supplier-abc-b",
+      "canonical_name": "ABC CONSTRUCCIONES SA",
+      "cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+      "confidence": 1.0,
+      "member_external_ids": [
+        "supplier-abc-a",
+        "supplier-abc-b",
+        "supplier-abc-c"
+      ],
+      "status": "auto_merged"
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

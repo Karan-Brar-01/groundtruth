@@ -1,0 +1,155 @@
+{
+  "extensions": [],
+  "license": "CC BY 4.0",
+  "publishedDate": "2025-01-16T12:00:00Z",
+  "publisher": {
+    "name": "GROUNDTRUTH synthetic test fixture"
+  },
+  "records": [
+    {
+      "compiledRelease": {
+        "awards": [
+          {
+            "date": "2025-01-12T15:30:00-03:00",
+            "id": "award-001",
+            "status": "active",
+            "suppliers": [
+              {
+                "id": "supplier-001",
+                "name": "Constructora Ñandutí S.A."
+              }
+            ],
+            "title": "Synthetic bridge works award",
+            "value": {
+              "amount": "1.234.567.890",
+              "currency": "Gs."
+            }
+          }
+        ],
+        "bids": {
+          "details": [
+            {
+              "date": "2025-01-08T11:00:00-03:00",
+              "id": "bid-001",
+              "status": "valid",
+              "tenderers": [
+                {
+                  "id": "supplier-001",
+                  "name": "Constructora Ñandutí S.A."
+                }
+              ],
+              "value": {
+                "amount": 1234567890,
+                "currency": "PYG"
+              }
+            }
+          ]
+        },
+        "buyer": {
+          "id": "buyer-001",
+          "name": "Municipalidad Sintética"
+        },
+        "contracts": [
+          {
+            "awardID": "award-001",
+            "dateSigned": "2025-01-14",
+            "id": "contract-001",
+            "period": {
+              "endDate": "2025-10-31T23:59:59-03:00",
+              "startDate": "2025-02-01T08:00:00-03:00"
+            },
+            "status": "active",
+            "title": "Synthetic bridge works contract",
+            "value": {
+              "amount": "1,234,567,890",
+              "currency": "PYG"
+            }
+          }
+        ],
+        "date": "2025-01-15T09:00:00-03:00",
+        "id": "release-001",
+        "ocid": "ocds-03ad3f-fixture-001",
+        "parties": [
+          {
+            "address": {
+              "countryName": "PY",
+              "locality": "Villa Demostración",
+              "region": "Central",
+              "streetAddress": "Calle de Prueba 123"
+            },
+            "id": "buyer-001",
+            "identifier": {
+              "id": "80000000-0",
+              "legalName": "Municipalidad Sintética",
+              "scheme": "PY-RUC"
+            },
+            "name": "Municipalidad Sintética",
+            "roles": [
+              "buyer",
+              "procuringEntity"
+            ]
+          },
+          {
+            "id": "supplier-001",
+            "identifier": {
+              "id": "80000001-9",
+              "legalName": "Constructora Ñandutí S.A.",
+              "scheme": "PY-RUC"
+            },
+            "name": "Constructora Ñandutí S.A.",
+            "roles": [
+              "supplier",
+              "tenderer"
+            ]
+          }
+        ],
+        "tag": [
+          "contract"
+        ],
+        "tender": {
+          "description": "Synthetic record for offline ingestion tests.",
+          "id": "tender-001",
+          "items": [
+            {
+              "deliveryAddresses": [
+                {
+                  "locality": "Villa Demostración",
+                  "region": "Central"
+                }
+              ],
+              "description": "Bridge works",
+              "id": "item-001"
+            }
+          ],
+          "mainProcurementCategory": "works",
+          "procurementMethod": "open",
+          "status": "complete",
+          "tenderPeriod": {
+            "endDate": "2025-01-08T12:00:00-03:00",
+            "startDate": "2024-12-01T08:00:00-03:00"
+          },
+          "title": "Synthetic bridge improvement"
+        }
+      },
+      "ocid": "ocds-03ad3f-fixture-001",
+      "releases": []
+    },
+    {
+      "compiledRelease": {
+        "date": "2025-01-16T10:00:00Z",
+        "id": "release-002",
+        "ocid": "ocds-03ad3f-fixture-002",
+        "tag": [
+          "planning"
+        ],
+        "tender": {
+          "id": "tender-002",
+          "status": "planned"
+        }
+      },
+      "ocid": "ocds-03ad3f-fixture-002"
+    }
+  ],
+  "uri": "fixture://paraguay-ocds-small",
+  "version": "1.1"
+}

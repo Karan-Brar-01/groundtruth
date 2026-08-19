@@ -1,0 +1,14 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "observation_count": 32,
+  "physical_change_count": 1,
+  "pipeline_version": "sentinel-2-physical-features-v1",
+  "provider_key": "demo-satellite-fixture",
+  "raw_imagery_stored": false,
+  "rgs_calculated": false,
+  "skipped": [],
+  "source_collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "synthetic": true,
+  "thumbnail_count": 0,
+  "thumbnail_urls_persisted": false
+}

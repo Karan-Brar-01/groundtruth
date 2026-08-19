@@ -1,0 +1,1963 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "rows": [
+    {
+      "activity_duration_days": 122,
+      "activity_magnitude": 1.9985680042337268,
+      "activity_start_offset_days": 46,
+      "change_during_execution": 0.9641744548286604,
+      "change_point_count": 2,
+      "cluster_description": null,
+      "cluster_distance": 1.747524786458358,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2024-04-01",
+      "id": "ab7e46aa-769c-5039-a3fa-f22f7880655e",
+      "major_change_point_at": "2024-05-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-05-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.035825545171339575,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.07782585686268395,
+              "ndbi_mean": 0.07782585686268406,
+              "ndvi_mean": -0.07782585686268417,
+              "ndwi_mean": -0.07782585686268417
+            },
+            "magnitude": 0.07159978831366937,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.36318733202585884,
+              "ndbi_mean": 0.36318733202585896,
+              "ndvi_mean": -0.3631873320258595,
+              "ndwi_mean": -0.3631873320258588
+            },
+            "magnitude": 0.3268685988232731,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5188390457512263,
+              "ndbi_mean": 0.5188390457512271,
+              "ndvi_mean": -0.5188390457512269,
+              "ndwi_mean": -0.5188390457512269
+            },
+            "magnitude": 0.4669551411761042,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5707229503263496,
+              "ndbi_mean": 0.5707229503263497,
+              "ndvi_mean": -0.5707229503263502,
+              "ndwi_mean": -0.5707229503263496
+            },
+            "magnitude": 0.5250651143002418,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.41507123660098166,
+              "ndbi_mean": 0.4150712366009819,
+              "ndvi_mean": -0.41507123660098166,
+              "ndwi_mean": -0.4150712366009819
+            },
+            "magnitude": 0.3735641129408836,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.2075356183004904,
+              "ndbi_mean": 0.2075356183004906,
+              "ndvi_mean": -0.20753561830049128,
+              "ndwi_mean": -0.2075356183004906
+            },
+            "magnitude": 0.18678205647044166,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.05188390457512315,
+              "ndbi_mean": 0.05188390457512293,
+              "ndvi_mean": -0.05188390457512271,
+              "ndwi_mean": -0.05188390457512271
+            },
+            "magnitude": 0.04773319220911305,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.46370513339351843
+          },
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.46370513339351843
+          }
+        ],
+        "change_threshold": 0.46370513339351843,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-001",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.4,
+        "activity_magnitude": 1.9985680042337268,
+        "change_during_execution": 0.9641744548286604,
+        "first_activity_offset_norm": 0.12602739726027398,
+        "meaningful_change_fraction": 0.2222222222222222,
+        "peak_activity": 0.5250651143002418,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.035825545171339575
+      },
+      "stabilization_at": "2024-06-01"
+    },
+    {
+      "activity_duration_days": 122,
+      "activity_magnitude": 2.022434600338283,
+      "activity_start_offset_days": 65,
+      "change_during_execution": 0.9648537711646998,
+      "change_point_count": 1,
+      "cluster_description": null,
+      "cluster_distance": 1.7597657863687515,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2024-06-01",
+      "id": "361f1b3e-3170-5c94-87e4-d3c9b25462a4",
+      "major_change_point_at": "2024-06-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-06-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.035146228835300164,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561132,
+              "ndbi_mean": 0.025941952287561354,
+              "ndvi_mean": -0.025941952287561354,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.023347757058805194,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.05188390457512282,
+              "ndbi_mean": 0.05188390457512271,
+              "ndvi_mean": -0.05188390457512282,
+              "ndwi_mean": -0.05188390457512271
+            },
+            "magnitude": 0.04773319220911294,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.311303427450736,
+              "ndbi_mean": 0.31130342745073625,
+              "ndvi_mean": -0.3113034274507367,
+              "ndwi_mean": -0.31130342745073614
+            },
+            "magnitude": 0.28017308470566266,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.4928970934636656,
+              "ndbi_mean": 0.4928970934636657,
+              "ndvi_mean": -0.4928970934636655,
+              "ndwi_mean": -0.4928970934636656
+            },
+            "magnitude": 0.44360738411729905,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5966649026139107,
+              "ndbi_mean": 0.5966649026139111,
+              "ndvi_mean": -0.5966649026139115,
+              "ndwi_mean": -0.5966649026139107
+            },
+            "magnitude": 0.5489317104047982,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.4410131888885428,
+              "ndbi_mean": 0.441013188888543,
+              "ndvi_mean": -0.44101318888854324,
+              "ndwi_mean": -0.44101318888854313
+            },
+            "magnitude": 0.39691186999968875,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.23347757058805163,
+              "ndbi_mean": 0.23347757058805207,
+              "ndvi_mean": -0.23347757058805252,
+              "ndwi_mean": -0.23347757058805207
+            },
+            "magnitude": 0.21012981352924687,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0778258568626844,
+              "ndbi_mean": 0.0778258568626844,
+              "ndvi_mean": -0.07782585686268417,
+              "ndwi_mean": -0.07782585686268417
+            },
+            "magnitude": 0.07159978831366955,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.48705289045232364
+          },
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.48705289045232364
+          }
+        ],
+        "change_threshold": 0.48705289045232364,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-002",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.4,
+        "activity_magnitude": 2.022434600338283,
+        "change_during_execution": 0.9648537711646998,
+        "first_activity_offset_norm": 0.1780821917808219,
+        "meaningful_change_fraction": 0.1111111111111111,
+        "peak_activity": 0.5489317104047982,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.035146228835300164
+      },
+      "stabilization_at": "2024-07-01"
+    },
+    {
+      "activity_duration_days": 61,
+      "activity_magnitude": 1.506189749815812,
+      "activity_start_offset_days": -32,
+      "change_during_execution": 0.34205993799517737,
+      "change_point_count": 3,
+      "cluster_description": null,
+      "cluster_distance": 1.68247212515181,
+      "cluster_id": "ef5255a9-19b5-5d87-9bd3-f2fb4fa34299",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2024-04-01",
+      "id": "a2fb982d-a86e-53fc-832f-c8e9d81a7334",
+      "major_change_point_at": "2024-04-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-04-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.6579400620048227,
+      "project_id": "5437c410-1733-5ed0-8135-d5aad5111b76",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5707229503263496,
+              "ndbi_mean": 0.5707229503263499,
+              "ndvi_mean": -0.5707229503263496,
+              "ndwi_mean": -0.5707229503263498
+            },
+            "magnitude": 0.5136506552937147,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5188390457512273,
+              "ndbi_mean": 0.5188390457512271,
+              "ndvi_mean": -0.5188390457512277,
+              "ndwi_mean": -0.5188390457512271
+            },
+            "magnitude": 0.4773319220911291,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.2853614751631748,
+              "ndbi_mean": 0.2853614751631751,
+              "ndvi_mean": -0.2853614751631749,
+              "ndwi_mean": -0.2853614751631749
+            },
+            "magnitude": 0.2568253276468574,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.18159366601292914,
+              "ndbi_mean": 0.18159366601292937,
+              "ndvi_mean": -0.18159366601292914,
+              "ndwi_mean": -0.18159366601292937
+            },
+            "magnitude": 0.16343429941163634,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0778258568626835,
+              "ndbi_mean": 0.07782585686268395,
+              "ndvi_mean": -0.07782585686268417,
+              "ndwi_mean": -0.07782585686268417
+            },
+            "magnitude": 0.07159978831366924,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.02594195228756213,
+              "ndbi_mean": 0.025941952287561687,
+              "ndvi_mean": -0.025941952287561465,
+              "ndwi_mean": -0.02594195228756102
+            },
+            "magnitude": 0.02334775705880542,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-11-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.17775363446751524
+          },
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.17775363446751524
+          }
+        ],
+        "change_threshold": 0.17775363446751524,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-003",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.19934640522875818,
+        "activity_magnitude": 1.506189749815812,
+        "change_during_execution": 0.34205993799517737,
+        "first_activity_offset_norm": -0.08767123287671233,
+        "meaningful_change_fraction": 0.3333333333333333,
+        "peak_activity": 0.5136506552937147,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.6579400620048227
+      },
+      "stabilization_at": "2024-07-01"
+    },
+    {
+      "activity_duration_days": 92,
+      "activity_magnitude": 1.999605682325229,
+      "activity_start_offset_days": 104,
+      "change_during_execution": 0.8365334717176959,
+      "change_point_count": 4,
+      "cluster_description": null,
+      "cluster_distance": 2.5829326863065427,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2024-10-01",
+      "id": "9b408905-2747-572d-966b-aed0c543d726",
+      "major_change_point_at": "2024-11-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-11-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.0,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561132,
+              "ndbi_mean": 0.025941952287561354,
+              "ndvi_mean": -0.025941952287561354,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.023347757058805194,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.05188390457512282,
+              "ndbi_mean": 0.05188390457512271,
+              "ndvi_mean": -0.05188390457512282,
+              "ndwi_mean": -0.05188390457512271
+            },
+            "magnitude": 0.04669551411761049,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.12970976143780683,
+              "ndbi_mean": 0.12970976143780671,
+              "ndvi_mean": -0.12970976143780694,
+              "ndwi_mean": -0.12970976143780655
+            },
+            "magnitude": 0.11933298052278224,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.3631873320258588,
+              "ndbi_mean": 0.3631873320258591,
+              "ndvi_mean": -0.3631873320258585,
+              "ndwi_mean": -0.3631873320258591
+            },
+            "magnitude": 0.326868598823273,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-11-01",
+            "feature_deltas": {
+              "brightness_mean": 0.6485488071890332,
+              "ndbi_mean": 0.6485488071890338,
+              "ndvi_mean": -0.6485488071890347,
+              "ndwi_mean": -0.6485488071890337
+            },
+            "magnitude": 0.5836939264701305,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.6226068549014719,
+              "ndbi_mean": 0.6226068549014723,
+              "ndvi_mean": -0.6226068549014725,
+              "ndwi_mean": -0.6226068549014723
+            },
+            "magnitude": 0.5727983065093544,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.29625605744585914
+          },
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.3631873320258592,
+              "ndbi_mean": 0.3631873320258592,
+              "ndvi_mean": -0.3631873320258594,
+              "ndwi_mean": -0.36318733202585873
+            },
+            "magnitude": 0.32686859882327324,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.29625605744585914
+          }
+        ],
+        "change_threshold": 0.29625605744585914,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.1634665282823042,
+        "project_external_source_id": "analysis-demo-004",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.3006535947712418,
+        "activity_magnitude": 1.999605682325229,
+        "change_during_execution": 0.8365334717176959,
+        "first_activity_offset_norm": 0.28493150684931506,
+        "meaningful_change_fraction": 0.4444444444444444,
+        "peak_activity": 0.5836939264701305,
+        "post_completion_change": 0.1634665282823042,
+        "pre_start_change": 0.0
+      },
+      "stabilization_at": null
+    },
+    {
+      "activity_duration_days": 0,
+      "activity_magnitude": 1.8979132293579886,
+      "activity_start_offset_days": 90,
+      "change_during_execution": 1.0,
+      "change_point_count": 2,
+      "cluster_description": null,
+      "cluster_distance": 6.251802357129196,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2024-11-01",
+      "id": "02996c40-b149-5fe8-93b2-e305817949ed",
+      "major_change_point_at": "2024-11-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-11-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.0,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.05188390457512282,
+              "ndbi_mean": 0.0518839045751226,
+              "ndvi_mean": -0.05188390457512282,
+              "ndwi_mean": -0.05188390457512271
+            },
+            "magnitude": 0.046695514117610464,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.15565171372536796,
+              "ndbi_mean": 0.15565171372536818,
+              "ndvi_mean": -0.1556517137253683,
+              "ndwi_mean": -0.155651713725368
+            },
+            "magnitude": 0.1400865423528313,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-11-01",
+            "feature_deltas": {
+              "brightness_mean": 1.504633232678557,
+              "ndbi_mean": 1.5046332326785583,
+              "ndvi_mean": -1.5046332326785588,
+              "ndwi_mean": -1.5046332326785583
+            },
+            "magnitude": 1.3842625740642736,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.311303427450736,
+              "ndbi_mean": 0.31130342745073625,
+              "ndvi_mean": -0.3113034274507367,
+              "ndwi_mean": -0.311303427450736
+            },
+            "magnitude": 0.28017308470566266,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.05188390457512315,
+              "ndbi_mean": 0.05188390457512293,
+              "ndvi_mean": -0.05188390457512293,
+              "ndwi_mean": -0.05188390457512271
+            },
+            "magnitude": 0.04669551411761064,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          }
+        ],
+        "change_threshold": 0.15,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-005",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.0,
+        "activity_magnitude": 1.8979132293579886,
+        "change_during_execution": 1.0,
+        "first_activity_offset_norm": 0.2465753424657534,
+        "meaningful_change_fraction": 0.2222222222222222,
+        "peak_activity": 1.3842625740642736,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.0
+      },
+      "stabilization_at": "2025-01-01"
+    },
+    {
+      "activity_duration_days": 92,
+      "activity_magnitude": 0.07004327117641568,
+      "activity_start_offset_days": null,
+      "change_during_execution": 1.0,
+      "change_point_count": 0,
+      "cluster_description": null,
+      "cluster_distance": 2.203576670690027,
+      "cluster_id": "67f82a73-01c1-5d6e-b0e2-28f5fbff8534",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": null,
+      "id": "aa0558a0-d5b4-5305-9722-1cc9fccee0b5",
+      "major_change_point_at": "2024-11-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-11-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.0,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561132,
+              "ndbi_mean": 0.025941952287561354,
+              "ndvi_mean": -0.025941952287561354,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.023347757058805194,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-11-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561687,
+              "ndbi_mean": 0.025941952287561243,
+              "ndvi_mean": -0.025941952287561465,
+              "ndwi_mean": -0.025941952287561243
+            },
+            "magnitude": 0.02334775705880527,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561132,
+              "ndbi_mean": 0.025941952287561465,
+              "ndvi_mean": -0.025941952287561354,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.023347757058805218,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          }
+        ],
+        "change_threshold": 0.15,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-006",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.3026315789473684,
+        "activity_magnitude": 0.07004327117641568,
+        "change_during_execution": 1.0,
+        "first_activity_offset_norm": 0.0,
+        "meaningful_change_fraction": 0.0,
+        "peak_activity": 0.02334775705880527,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.0
+      },
+      "stabilization_at": "2024-12-01"
+    },
+    {
+      "activity_duration_days": 181,
+      "activity_magnitude": 1.9290435721030625,
+      "activity_start_offset_days": null,
+      "change_during_execution": 0.8778913394298008,
+      "change_point_count": 0,
+      "cluster_description": null,
+      "cluster_distance": 3.549986706802033,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": null,
+      "id": "aea30ee5-6df6-559d-b076-76a0cbf76ed8",
+      "major_change_point_at": "2025-01-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2025-01-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.04948897256589563,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.1037678091502452,
+              "ndbi_mean": 0.10376780915024542,
+              "ndvi_mean": -0.10376780915024553,
+              "ndwi_mean": -0.10376780915024542
+            },
+            "magnitude": 0.09546638441822576,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2024-11-01",
+            "feature_deltas": {
+              "brightness_mean": 0.2334775705880524,
+              "ndbi_mean": 0.23347757058805224,
+              "ndvi_mean": -0.23347757058805257,
+              "ndwi_mean": -0.23347757058805219
+            },
+            "magnitude": 0.21012981352924712,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.31130342745073597,
+              "ndbi_mean": 0.3113034274507362,
+              "ndvi_mean": -0.3113034274507357,
+              "ndwi_mean": -0.31130342745073614
+            },
+            "magnitude": 0.2801730847056624,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.3631873320258588,
+              "ndbi_mean": 0.36318733202585907,
+              "ndvi_mean": -0.3631873320258595,
+              "ndwi_mean": -0.36318733202585907
+            },
+            "magnitude": 0.3341323454637904,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.3631873320258583,
+              "ndbi_mean": 0.36318733202585896,
+              "ndvi_mean": -0.36318733202585946,
+              "ndwi_mean": -0.36318733202585884
+            },
+            "magnitude": 0.326868598823273,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.33724537973829805,
+              "ndbi_mean": 0.3372453797382977,
+              "ndvi_mean": -0.3372453797382975,
+              "ndwi_mean": -0.3372453797382975
+            },
+            "magnitude": 0.303520841764468,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2025-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.25941952287561265,
+              "ndbi_mean": 0.2594195228756133,
+              "ndvi_mean": -0.25941952287561354,
+              "ndwi_mean": -0.25941952287561354
+            },
+            "magnitude": 0.2386659610455642,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.3694351918147953
+          },
+          {
+            "event_date": "2025-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.155651713725369,
+              "ndbi_mean": 0.15565171372536857,
+              "ndvi_mean": -0.15565171372536835,
+              "ndwi_mean": -0.1556517137253679
+            },
+            "magnitude": 0.1400865423528316,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.3694351918147953
+          }
+        ],
+        "change_threshold": 0.3694351918147953,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.07261968800430353,
+        "project_external_source_id": "analysis-demo-007",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.5953947368421053,
+        "activity_magnitude": 1.9290435721030625,
+        "change_during_execution": 0.8778913394298008,
+        "first_activity_offset_norm": 0.0,
+        "meaningful_change_fraction": 0.0,
+        "peak_activity": 0.3341323454637904,
+        "post_completion_change": 0.07261968800430353,
+        "pre_start_change": 0.04948897256589563
+      },
+      "stabilization_at": "2025-02-01"
+    },
+    {
+      "activity_duration_days": 92,
+      "activity_magnitude": 1.9772956033579263,
+      "activity_start_offset_days": 101,
+      "change_during_execution": 0.7874573602728944,
+      "change_point_count": 4,
+      "cluster_description": null,
+      "cluster_distance": 3.3717113647015347,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2025-03-01",
+      "id": "61b18c03-24a9-5d0c-8080-e56edc3a3770",
+      "major_change_point_at": "2025-05-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2025-05-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.0,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2024-11-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561132,
+              "ndbi_mean": 0.025941952287561354,
+              "ndvi_mean": -0.025941952287561354,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.023347757058805194,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.10376780915024564,
+              "ndbi_mean": 0.1037678091502453,
+              "ndvi_mean": -0.10376780915024564,
+              "ndwi_mean": -0.10376780915024542
+            },
+            "magnitude": 0.09546638441822586,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.28536147516317484,
+              "ndbi_mean": 0.2853614751631751,
+              "ndvi_mean": -0.2853614751631753,
+              "ndwi_mean": -0.2853614751631746
+            },
+            "magnitude": 0.25682532764685745,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2025-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5966649026139108,
+              "ndbi_mean": 0.5966649026139111,
+              "ndvi_mean": -0.596664902613911,
+              "ndwi_mean": -0.5966649026139113
+            },
+            "magnitude": 0.53699841235252,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2025-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.7004327117641563,
+              "ndbi_mean": 0.7004327117641567,
+              "ndvi_mean": -0.7004327117641569,
+              "ndwi_mean": -0.7004327117641563
+            },
+            "magnitude": 0.644398094823024,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.2370048459566875
+          },
+          {
+            "event_date": "2025-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.4669551411761039,
+              "ndbi_mean": 0.46695514117610437,
+              "ndvi_mean": -0.4669551411761046,
+              "ndwi_mean": -0.46695514117610415
+            },
+            "magnitude": 0.42025962705849385,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.2370048459566875
+          }
+        ],
+        "change_threshold": 0.2370048459566875,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.21254263972710571,
+        "project_external_source_id": "analysis-demo-008",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.30363036303630364,
+        "activity_magnitude": 1.9772956033579263,
+        "change_during_execution": 0.7874573602728944,
+        "first_activity_offset_norm": 0.27671232876712326,
+        "meaningful_change_fraction": 0.4444444444444444,
+        "peak_activity": 0.644398094823024,
+        "post_completion_change": 0.21254263972710571,
+        "pre_start_change": 0.0
+      },
+      "stabilization_at": null
+    },
+    {
+      "activity_duration_days": 31,
+      "activity_magnitude": 1.150785003476222,
+      "activity_start_offset_days": -33,
+      "change_during_execution": 0.14247069431920648,
+      "change_point_count": 2,
+      "cluster_description": null,
+      "cluster_distance": 1.6824721251518102,
+      "cluster_id": "ef5255a9-19b5-5d87-9bd3-f2fb4fa34299",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2024-12-01",
+      "id": "f6216715-7362-5512-ae7a-af58a3e0fc83",
+      "major_change_point_at": "2024-12-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2024-12-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.8575293056807936,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2024-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.77825856862684,
+              "ndbi_mean": 0.7782585686268407,
+              "ndvi_mean": -0.7782585686268417,
+              "ndwi_mean": -0.7782585686268405
+            },
+            "magnitude": 0.7004327117641567,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.3113034274507368,
+              "ndbi_mean": 0.31130342745073647,
+              "ndvi_mean": -0.31130342745073614,
+              "ndwi_mean": -0.31130342745073614
+            },
+            "magnitude": 0.28639915325467746,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.10376780915024475,
+              "ndbi_mean": 0.1037678091502452,
+              "ndvi_mean": -0.10376780915024564,
+              "ndwi_mean": -0.10376780915024542
+            },
+            "magnitude": 0.09339102823522073,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.051883904575123374,
+              "ndbi_mean": 0.05188390457512293,
+              "ndvi_mean": -0.05188390457512271,
+              "ndwi_mean": -0.05188390457512293
+            },
+            "magnitude": 0.046695514117610686,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.02594195228756102,
+              "ndbi_mean": 0.025941952287561243,
+              "ndvi_mean": -0.025941952287561465,
+              "ndwi_mean": -0.025941952287561243
+            },
+            "magnitude": 0.023866596104556343,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          }
+        ],
+        "change_threshold": 0.15,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-009",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.10197368421052631,
+        "activity_magnitude": 1.150785003476222,
+        "change_during_execution": 0.14247069431920648,
+        "first_activity_offset_norm": -0.09041095890410959,
+        "meaningful_change_fraction": 0.2222222222222222,
+        "peak_activity": 0.7004327117641567,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.8575293056807936
+      },
+      "stabilization_at": "2025-02-01"
+    },
+    {
+      "activity_duration_days": 31,
+      "activity_magnitude": 1.1248430511886602,
+      "activity_start_offset_days": 14,
+      "change_during_execution": 0.8939114391143911,
+      "change_point_count": 2,
+      "cluster_description": null,
+      "cluster_distance": 3.798628304904201,
+      "cluster_id": "67f82a73-01c1-5d6e-b0e2-28f5fbff8534",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2025-03-01",
+      "id": "5853843c-2913-5b78-8f52-083a1374a1a6",
+      "major_change_point_at": "2025-03-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2025-03-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.1060885608856089,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2025-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.12970976143780677,
+              "ndbi_mean": 0.12970976143780666,
+              "ndvi_mean": -0.129709761437807,
+              "ndwi_mean": -0.12970976143780688
+            },
+            "magnitude": 0.11933298052278228,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5707229503263496,
+              "ndbi_mean": 0.57072295032635,
+              "ndvi_mean": -0.5707229503263496,
+              "ndwi_mean": -0.5707229503263496
+            },
+            "magnitude": 0.5136506552937147,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.4669551411761039,
+              "ndbi_mean": 0.4669551411761044,
+              "ndvi_mean": -0.466955141176105,
+              "ndwi_mean": -0.46695514117610415
+            },
+            "magnitude": 0.42025962705849396,
+            "meaningful": true,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.07782585686268356,
+              "ndbi_mean": 0.07782585686268395,
+              "ndvi_mean": -0.07782585686268417,
+              "ndwi_mean": -0.07782585686268423
+            },
+            "magnitude": 0.07159978831366927,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          }
+        ],
+        "change_threshold": 0.15,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-010",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.10197368421052631,
+        "activity_magnitude": 1.1248430511886602,
+        "change_during_execution": 0.8939114391143911,
+        "first_activity_offset_norm": 0.038356164383561646,
+        "meaningful_change_fraction": 0.2222222222222222,
+        "peak_activity": 0.5136506552937147,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.1060885608856089
+      },
+      "stabilization_at": "2025-05-01"
+    },
+    {
+      "activity_duration_days": 122,
+      "activity_magnitude": 2.022434600338283,
+      "activity_start_offset_days": 68,
+      "change_during_execution": 0.9648537711646998,
+      "change_point_count": 1,
+      "cluster_description": null,
+      "cluster_distance": 1.6805985376570656,
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": "2025-06-01",
+      "id": "b357645f-55ee-597a-b677-a9cda6a27b94",
+      "major_change_point_at": "2025-06-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2025-06-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.023601847101077492,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2025-02-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-03-01",
+            "feature_deltas": {
+              "brightness_mean": 0.05188390457512282,
+              "ndbi_mean": 0.0518839045751226,
+              "ndvi_mean": -0.05188390457512282,
+              "ndwi_mean": -0.05188390457512271
+            },
+            "magnitude": 0.04773319220911292,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-04-01",
+            "feature_deltas": {
+              "brightness_mean": 0.25941952287561315,
+              "ndbi_mean": 0.25941952287561365,
+              "ndvi_mean": -0.2594195228756139,
+              "ndwi_mean": -0.2594195228756134
+            },
+            "magnitude": 0.23347757058805219,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.4669551411761039,
+              "ndbi_mean": 0.4669551411761044,
+              "ndvi_mean": -0.4669551411761041,
+              "ndwi_mean": -0.4669551411761045
+            },
+            "magnitude": 0.42025962705849385,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.5707229503263496,
+              "ndbi_mean": 0.5707229503263499,
+              "ndvi_mean": -0.5707229503263507,
+              "ndwi_mean": -0.5707229503263495
+            },
+            "magnitude": 0.5250651143002419,
+            "meaningful": true,
+            "quality_score": 0.92,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.49289709346366517,
+              "ndbi_mean": 0.4928970934636654,
+              "ndvi_mean": -0.4928970934636655,
+              "ndwi_mean": -0.4928970934636657
+            },
+            "magnitude": 0.4436073841172989,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.25941952287561354,
+              "ndbi_mean": 0.25941952287561354,
+              "ndvi_mean": -0.25941952287561376,
+              "ndwi_mean": -0.2594195228756133
+            },
+            "magnitude": 0.23347757058805219,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.10376780915024564,
+              "ndbi_mean": 0.10376780915024564,
+              "ndvi_mean": -0.10376780915024564,
+              "ndwi_mean": -0.10376780915024542
+            },
+            "magnitude": 0.09546638441822594,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.5104006475111289
+          },
+          {
+            "event_date": "2025-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561243,
+              "ndbi_mean": 0.025941952287561465,
+              "ndvi_mean": -0.025941952287561465,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.02334775705880527,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.5104006475111289
+          }
+        ],
+        "change_threshold": 0.5104006475111289,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.011544381734222703,
+        "project_external_source_id": "analysis-demo-011",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.40131578947368424,
+        "activity_magnitude": 2.022434600338283,
+        "change_during_execution": 0.9648537711646998,
+        "first_activity_offset_norm": 0.1863013698630137,
+        "meaningful_change_fraction": 0.1111111111111111,
+        "peak_activity": 0.5250651143002419,
+        "post_completion_change": 0.011544381734222703,
+        "pre_start_change": 0.023601847101077492
+      },
+      "stabilization_at": "2025-07-01"
+    },
+    {
+      "activity_duration_days": 0,
+      "activity_magnitude": 0.02386659610455642,
+      "activity_start_offset_days": null,
+      "change_during_execution": 1.0,
+      "change_point_count": 0,
+      "cluster_description": null,
+      "cluster_distance": 2.0980728945643454,
+      "cluster_id": "67f82a73-01c1-5d6e-b0e2-28f5fbff8534",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "feature_version": "temporal-physical-signatures-v1",
+      "first_meaningful_change_at": null,
+      "id": "bae1ffa7-decb-5fb1-8bbb-cfe5489df9f7",
+      "major_change_point_at": "2025-09-01",
+      "normalization_version": "satellite-robust-normalization-v1",
+      "peak_activity_at": "2025-09-01",
+      "pipeline_run_id": null,
+      "pre_start_change": 0.0,
+      "project_id": "468b55bd-082e-51e9-8342-35679d9b2dda",
+      "provenance": {
+        "administrative_and_physical_streams_kept_separate": true,
+        "administrative_source": "fixture://analytics/procurement-analysis-v1",
+        "change_mad_multiplier": 1.0,
+        "change_points": [
+          {
+            "event_date": "2025-05-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-06-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-07-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-08-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-09-01",
+            "feature_deltas": {
+              "brightness_mean": 0.025941952287561132,
+              "ndbi_mean": 0.025941952287561354,
+              "ndvi_mean": -0.025941952287561354,
+              "ndwi_mean": -0.025941952287561465
+            },
+            "magnitude": 0.02386659610455642,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-10-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-11-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2025-12-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.92,
+            "threshold": 0.15
+          },
+          {
+            "event_date": "2026-01-01",
+            "feature_deltas": {
+              "brightness_mean": 0.0,
+              "ndbi_mean": 0.0,
+              "ndvi_mean": 0.0,
+              "ndwi_mean": 0.0
+            },
+            "magnitude": 0.0,
+            "meaningful": false,
+            "quality_score": 0.9,
+            "threshold": 0.15
+          }
+        ],
+        "change_threshold": 0.15,
+        "cluster_label_preassigned": false,
+        "clustering_version": "physical-signature-kmeans-v1",
+        "post_completion_change": 0.0,
+        "project_external_source_id": "analysis-demo-012",
+        "quality_weighted": true,
+        "source": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/dma-physical-profiles.json",
+        "synthetic": true
+      },
+      "signature": {
+        "activity_duration_fraction": 0.0,
+        "activity_magnitude": 0.02386659610455642,
+        "change_during_execution": 1.0,
+        "first_activity_offset_norm": 0.0,
+        "meaningful_change_fraction": 0.0,
+        "peak_activity": 0.02386659610455642,
+        "post_completion_change": 0.0,
+        "pre_start_change": 0.0
+      },
+      "stabilization_at": "2025-10-01"
+    }
+  ],
+  "scoring_version": "rgs-transparent-ensemble-v1",
+  "table": "groundtruth.temporal_features"
+}

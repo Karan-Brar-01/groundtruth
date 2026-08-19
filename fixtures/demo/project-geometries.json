@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "name": "groundtruth-synthetic-project-geometries-v1",
+  "synthetic": true,
+  "crs": {"type": "name", "properties": {"name": "EPSG:4326"}},
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo-location-001",
+      "properties": {
+        "projectId": "demo-py-001",
+        "externalLocationId": "demo-location-001",
+        "geometrySource": "synthetic_fixture_gps",
+        "locationMethod": "source_gps",
+        "originalLocationText": "Synthetic surveyed point near San Pedro",
+        "reviewStatus": "validated"
+      },
+      "geometry": {"type": "Point", "coordinates": [-56.91, -24.09]}
+    },
+    {
+      "type": "Feature",
+      "id": "demo-geometry-002",
+      "properties": {
+        "projectId": "demo-py-002",
+        "externalLocationId": "demo-geometry-002",
+        "geometrySource": "synthetic_fixture_alignment",
+        "locationMethod": "source_digitized_alignment",
+        "originalLocationText": "Synthetic corridor alignment A",
+        "reviewStatus": "unverified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-56.05, -25.50], [-55.98, -25.46], [-55.90, -25.42]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-geometry-003",
+      "properties": {
+        "projectId": "demo-py-003",
+        "externalLocationId": "demo-geometry-003",
+        "geometrySource": "synthetic_fixture_footprint",
+        "locationMethod": "surveyed_project_footprint",
+        "originalLocationText": "Synthetic validated road-work footprint A",
+        "reviewStatus": "validated"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-57.08, -25.34], [-56.94, -25.34], [-56.94, -25.28], [-57.08, -25.28], [-57.08, -25.34]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-geometry-004",
+      "properties": {
+        "projectId": "demo-py-004",
+        "externalLocationId": "demo-geometry-004",
+        "geometrySource": "synthetic_fixture_alignment",
+        "locationMethod": "approximate_corridor",
+        "originalLocationText": "Synthetic corridor alignment B",
+        "reviewStatus": "unverified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-56.049, -25.499], [-55.979, -25.459], [-55.899, -25.419]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-location-005",
+      "properties": {
+        "projectId": "demo-py-005",
+        "externalLocationId": "demo-location-005",
+        "geometrySource": "synthetic_fixture_gps",
+        "locationMethod": "source_gps",
+        "originalLocationText": "Synthetic nearby project point",
+        "reviewStatus": "validated"
+      },
+      "geometry": {"type": "Point", "coordinates": [-56.905, -24.085]}
+    },
+    {
+      "type": "Feature",
+      "id": "demo-geometry-006",
+      "properties": {
+        "projectId": "demo-py-006",
+        "externalLocationId": "demo-geometry-006",
+        "geometrySource": "synthetic_fixture_footprint",
+        "locationMethod": "source_digitized_footprint",
+        "originalLocationText": "Synthetic digitized road-work footprint B",
+        "reviewStatus": "unverified"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-57.0795, -25.3395], [-56.9395, -25.3395], [-56.9395, -25.2795], [-57.0795, -25.2795], [-57.0795, -25.3395]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-geometry-007",
+      "properties": {
+        "projectId": "demo-py-007",
+        "externalLocationId": "demo-geometry-007",
+        "geometrySource": "synthetic_fixture_region_boundary",
+        "locationMethod": "source_region_boundary",
+        "originalLocationText": "Alto Paraná — administrative area only",
+        "reviewStatus": "unverified"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-55.05, -25.75], [-54.45, -25.75], [-54.45, -25.20], [-55.05, -25.20], [-55.05, -25.75]]]
+      }
+    }
+  ]
+}

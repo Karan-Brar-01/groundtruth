@@ -1,0 +1,13 @@
+{
+  "cluster_count": 3,
+  "clustering_version": "physical-signature-kmeans-v1",
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "interpretation_version": "cluster-interpretation-v1",
+  "normalization_version": "satellite-robust-normalization-v1",
+  "not_fraud_probability": true,
+  "project_count": 12,
+  "scored_project_count": 12,
+  "scoring_version": "rgs-transparent-ensemble-v1",
+  "synthetic": true,
+  "temporal_feature_version": "temporal-physical-signatures-v1"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "synthetic": true,
+  "description": "Deterministic relative physical-development profiles used to expand provider-neutral satellite feature time series.",
+  "featureConstruction": {
+    "ndvi_mean": "0.62 - 0.30 * cumulative_activity",
+    "ndwi_mean": "0.12 - 0.12 * cumulative_activity",
+    "ndbi_mean": "-0.22 + 0.42 * cumulative_activity",
+    "brightness_mean": "0.20 + 0.16 * cumulative_activity"
+  },
+  "periodOffsetsMonths": [-2, -1, 0, 1, 2, 3, 4, 5, 6, 7],
+  "profiles": [
+    {"projectId": "analysis-demo-001", "activity": [0.00, 0.00, 0.03, 0.14, 0.20, 0.22, 0.16, 0.08, 0.02, 0.00]},
+    {"projectId": "analysis-demo-002", "activity": [0.00, 0.01, 0.02, 0.12, 0.19, 0.23, 0.17, 0.09, 0.03, 0.00]},
+    {"projectId": "analysis-demo-003", "activity": [0.18, 0.22, 0.20, 0.11, 0.07, 0.03, 0.01, 0.00, 0.00, 0.00]},
+    {"projectId": "analysis-demo-004", "activity": [0.00, 0.00, 0.00, 0.01, 0.02, 0.05, 0.14, 0.25, 0.24, 0.14]},
+    {"projectId": "analysis-demo-005", "activity": [0.00, 0.00, 0.00, 0.02, 0.06, 0.58, 0.12, 0.02, 0.00, 0.00]},
+    {"projectId": "analysis-demo-006", "activity": [0.00, 0.00, 0.00, 0.01, 0.01, 0.00, 0.01, 0.00, 0.00, 0.00]},
+    {"projectId": "analysis-demo-007", "activity": [0.00, 0.00, 0.04, 0.09, 0.12, 0.14, 0.14, 0.13, 0.10, 0.06]},
+    {"projectId": "analysis-demo-008", "activity": [0.00, 0.00, 0.00, 0.00, 0.01, 0.04, 0.11, 0.23, 0.27, 0.18]},
+    {"projectId": "analysis-demo-009", "activity": [0.28, 0.30, 0.12, 0.04, 0.02, 0.01, 0.00, 0.00, 0.00, 0.00]},
+    {"projectId": "analysis-demo-010", "activity": [0.00, 0.00, 0.05, 0.22, 0.18, 0.03, 0.00, 0.00, 0.00, 0.00]},
+    {"projectId": "analysis-demo-011", "activity": [0.00, 0.00, 0.02, 0.10, 0.18, 0.22, 0.19, 0.10, 0.04, 0.01]},
+    {"projectId": "analysis-demo-012", "activity": [0.00, 0.00, 0.00, 0.00, 0.00, 0.01, 0.00, 0.00, 0.00, 0.00]}
+  ]
+}

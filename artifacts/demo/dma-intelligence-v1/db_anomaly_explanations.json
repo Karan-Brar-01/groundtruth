@@ -1,0 +1,868 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "rows": [
+    {
+      "code": "TEMPORAL_PRE_START_CHANGE",
+      "component": "temporal",
+      "evidence": {
+        "component_contribution": 23.820258491133153,
+        "component_score": 85.75293056807935,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_start_offset_days": -33,
+          "change_during_execution": 0.14247069431920648,
+          "cluster_distance": 1.6824721251518102,
+          "cluster_id": "ef5255a9-19b5-5d87-9bd3-f2fb4fa34299",
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "temporal-physical-signatures-v1",
+          "first_meaningful_change_at": "2024-12-01",
+          "formula": "max(pre_start, abs(offset)/180*0.85, lack_during*0.75)",
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "post_completion_change": 0.0,
+          "pre_start_change": 0.8575293056807936
+        }
+      },
+      "id": "cdfe1689-08f0-5614-b706-298331c664ce",
+      "message": "A substantial share of detected change occurs before the recorded execution start.",
+      "reality_gap_score_id": "c818fbf0-86d6-5d30-899e-db19629324a5",
+      "severity": 0.8575293056807936,
+      "sort_order": 1
+    },
+    {
+      "code": "PHYSICAL_SHORT_INTENSE_ACTIVITY",
+      "component": "physical",
+      "evidence": {
+        "component_contribution": 22.020731360509906,
+        "component_score": 79.27463289783566,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_duration_days": 31,
+          "activity_magnitude": 1.150785003476222,
+          "change_point_count": 2,
+          "cluster_distance_percentile": 0.18181818181818182,
+          "duration_outlier_score": 0.36215534089973256,
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "temporal-physical-signatures-v1",
+          "formula": "max(robust magnitude, duration, peak, cluster distance, low activity)",
+          "low_detectable_activity": false,
+          "magnitude_outlier_score": 0.7927463289783566,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "normalization_version": "satellite-robust-normalization-v1",
+          "peak_activity": 0.7004327117641567,
+          "peak_outlier_score": 0.35796065263606247,
+          "short_intense_activity": true
+        }
+      },
+      "id": "3f0bbf4f-bb07-55b8-bace-ebe0b9e3e86c",
+      "message": "Detected physical change is concentrated in a comparatively short interval.",
+      "reality_gap_score_id": "c818fbf0-86d6-5d30-899e-db19629324a5",
+      "severity": 0.7927463289783566,
+      "sort_order": 2
+    },
+    {
+      "code": "PROCUREMENT_BASELINE_OUTLIER",
+      "component": "procurement",
+      "evidence": {
+        "component_contribution": 21.762222222222224,
+        "component_score": 78.34400000000001,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "baseline_model_version": "procurement-baseline-v1",
+          "baseline_reasons": [
+            "ROBUST_OUTLIER:agency_bidder_hhi",
+            "ROBUST_OUTLIER:agency_supplier_hhi"
+          ],
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "procurement-features-v1",
+          "isolation_forest_score": 0.636364,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "robust_feature_z": {
+            "agency_bidder_hhi": 8.0,
+            "agency_supplier_hhi": 8.0,
+            "amendment_count": 0.0,
+            "award_delay_days": 0.0,
+            "bidder_count": 0.0,
+            "comparable_value_robust_z": 0.614146,
+            "completion_delay_days": 0.562076,
+            "repeated_supplier_rate": -0.674491,
+            "single_bid": 0.0,
+            "supplier_agency_share": 0.0,
+            "tender_duration_days": 0.112415
+          },
+          "robust_score": 0.930517
+        }
+      },
+      "id": "661d75a2-06e8-50e5-a8cc-7cb71ed0fbf9",
+      "message": "Procurement baseline indicators place this project toward the unusual end of its cohort.",
+      "reality_gap_score_id": "c818fbf0-86d6-5d30-899e-db19629324a5",
+      "severity": 0.7834400000000001,
+      "sort_order": 3
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "procurement",
+          "network",
+          "temporal",
+          "physical"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "network": 75.0,
+          "physical": 79.27463289783566,
+          "procurement": 78.34400000000001,
+          "temporal": 85.75293056807935
+        }
+      },
+      "id": "f62abb4e-3630-5969-a808-6e9830cce578",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "c818fbf0-86d6-5d30-899e-db19629324a5",
+      "severity": 0.75,
+      "sort_order": 4
+    },
+    {
+      "code": "NETWORK_AGENCY_CONCENTRATION_HIGH",
+      "component": "network",
+      "evidence": {
+        "component_contribution": 12.5,
+        "component_score": 75.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.16666666666666666,
+          "feature_version": "network-features-v1",
+          "formula": "max(repeat, concentration*0.75, degree_pct*0.65, pagerank_pct*0.65)",
+          "maximum_agency_concentration": 1.0,
+          "maximum_pagerank": 0.042171944594,
+          "maximum_weighted_degree": 4.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.15,
+          "not_collusion_inference": true,
+          "pagerank_percentile": 0.0,
+          "repeated_cobid_count": 0.0,
+          "weighted_degree_percentile": 0.0
+        }
+      },
+      "id": "74cb5b11-2707-52e2-a6ac-12361cc7967c",
+      "message": "Observed supplier–agency relationships are comparatively concentrated.",
+      "reality_gap_score_id": "c818fbf0-86d6-5d30-899e-db19629324a5",
+      "severity": 0.75,
+      "sort_order": 5
+    },
+    {
+      "code": "PROCUREMENT_BASELINE_OUTLIER",
+      "component": "procurement",
+      "evidence": {
+        "component_contribution": 27.77777777777778,
+        "component_score": 100.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "baseline_model_version": "procurement-baseline-v1",
+          "baseline_reasons": [
+            "ROBUST_OUTLIER:completion_delay_days",
+            "ROBUST_OUTLIER:comparable_value_robust_z",
+            "ROBUST_OUTLIER:agency_bidder_hhi",
+            "ISOLATION_FOREST_HIGH"
+          ],
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "procurement-features-v1",
+          "isolation_forest_score": 1.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "robust_feature_z": {
+            "agency_bidder_hhi": 8.0,
+            "agency_supplier_hhi": 8.0,
+            "amendment_count": 8.0,
+            "award_delay_days": 8.0,
+            "bidder_count": -8.0,
+            "comparable_value_robust_z": 13.006203,
+            "completion_delay_days": 66.66217,
+            "repeated_supplier_rate": 0.674491,
+            "single_bid": 8.0,
+            "supplier_agency_share": 0.0,
+            "tender_duration_days": -6.857323
+          },
+          "robust_score": 1.0
+        }
+      },
+      "id": "092c2f17-2e62-523c-9ab8-fed442fcd3a7",
+      "message": "Procurement baseline indicators place this project toward the unusual end of its cohort.",
+      "reality_gap_score_id": "5e088849-1d08-5713-a02f-450892340f77",
+      "severity": 1.0,
+      "sort_order": 1
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "procurement",
+          "physical"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "physical": 97.97418675164823,
+          "procurement": 100.0
+        }
+      },
+      "id": "bf414446-993e-573a-97f0-ee4bf18895c1",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "5e088849-1d08-5713-a02f-450892340f77",
+      "severity": 0.9797418675164823,
+      "sort_order": 2
+    },
+    {
+      "code": "PHYSICAL_LOW_DETECTABLE_ACTIVITY",
+      "component": "physical",
+      "evidence": {
+        "component_contribution": 27.215051875457842,
+        "component_score": 97.97418675164823,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_duration_days": 0,
+          "activity_magnitude": 0.02386659610455642,
+          "change_point_count": 0,
+          "cluster_distance_percentile": 0.45454545454545453,
+          "duration_outlier_score": 0.4924583494231829,
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "temporal-physical-signatures-v1",
+          "formula": "max(robust magnitude, duration, peak, cluster distance, low activity)",
+          "low_detectable_activity": true,
+          "magnitude_outlier_score": 0.9797418675164823,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "normalization_version": "satellite-robust-normalization-v1",
+          "peak_activity": 0.02386659610455642,
+          "peak_outlier_score": 0.7181529732922911,
+          "short_intense_activity": false
+        }
+      },
+      "id": "a9060c5f-2d79-58cf-acac-b8651d08f50e",
+      "message": "Little physical change is detectable during the available observation window.",
+      "reality_gap_score_id": "5e088849-1d08-5713-a02f-450892340f77",
+      "severity": 0.9797418675164823,
+      "sort_order": 3
+    },
+    {
+      "code": "PROCUREMENT_BASELINE_OUTLIER",
+      "component": "procurement",
+      "evidence": {
+        "component_contribution": 23.02486111111111,
+        "component_score": 82.8895,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "baseline_model_version": "procurement-baseline-v1",
+          "baseline_reasons": [
+            "ROBUST_OUTLIER:agency_bidder_hhi",
+            "ROBUST_OUTLIER:agency_supplier_hhi"
+          ],
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "procurement-features-v1",
+          "isolation_forest_score": 0.727273,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "robust_feature_z": {
+            "agency_bidder_hhi": 8.0,
+            "agency_supplier_hhi": 8.0,
+            "amendment_count": 0.0,
+            "award_delay_days": 0.0,
+            "bidder_count": 0.0,
+            "comparable_value_robust_z": 0.832409,
+            "completion_delay_days": -0.562076,
+            "repeated_supplier_rate": -0.674491,
+            "single_bid": 0.0,
+            "supplier_agency_share": 0.0,
+            "tender_duration_days": 0.786906
+          },
+          "robust_score": 0.930517
+        }
+      },
+      "id": "d3d3c604-b8ee-538c-8b0a-3d1baaae2478",
+      "message": "Procurement baseline indicators place this project toward the unusual end of its cohort.",
+      "reality_gap_score_id": "73752e36-650e-5bc7-954f-b996be983bf8",
+      "severity": 0.8288949999999999,
+      "sort_order": 1
+    },
+    {
+      "code": "PHYSICAL_EVIDENCE_ELEVATED",
+      "component": "physical",
+      "evidence": {
+        "component_contribution": 22.320808513954496,
+        "component_score": 80.35491065023618,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_duration_days": 31,
+          "activity_magnitude": 1.1248430511886602,
+          "change_point_count": 2,
+          "cluster_distance_percentile": 0.9090909090909091,
+          "duration_outlier_score": 0.36215534089973256,
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "temporal-physical-signatures-v1",
+          "formula": "max(robust magnitude, duration, peak, cluster distance, low activity)",
+          "low_detectable_activity": false,
+          "magnitude_outlier_score": 0.8035491065023618,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "normalization_version": "satellite-robust-normalization-v1",
+          "peak_activity": 0.5136506552937147,
+          "peak_outlier_score": 0.028429261044029763,
+          "short_intense_activity": false
+        }
+      },
+      "id": "31f262fe-ced6-5f18-9a80-c8941dfa1792",
+      "message": "The detected physical-development signature is unusual within the analyzed cohort.",
+      "reality_gap_score_id": "73752e36-650e-5bc7-954f-b996be983bf8",
+      "severity": 0.8035491065023618,
+      "sort_order": 2
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "procurement",
+          "network",
+          "physical"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "network": 75.0,
+          "physical": 80.35491065023618,
+          "procurement": 82.8895
+        }
+      },
+      "id": "c203bba9-c42b-590d-afbe-ff1d3e930c4a",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "73752e36-650e-5bc7-954f-b996be983bf8",
+      "severity": 0.75,
+      "sort_order": 3
+    },
+    {
+      "code": "NETWORK_AGENCY_CONCENTRATION_HIGH",
+      "component": "network",
+      "evidence": {
+        "component_contribution": 12.5,
+        "component_score": 75.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.16666666666666666,
+          "feature_version": "network-features-v1",
+          "formula": "max(repeat, concentration*0.75, degree_pct*0.65, pagerank_pct*0.65)",
+          "maximum_agency_concentration": 1.0,
+          "maximum_pagerank": 0.042171944594,
+          "maximum_weighted_degree": 4.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.15,
+          "not_collusion_inference": true,
+          "pagerank_percentile": 0.0,
+          "repeated_cobid_count": 0.0,
+          "weighted_degree_percentile": 0.0
+        }
+      },
+      "id": "35a7d57c-ea12-5994-80c0-55d9fd75f8cf",
+      "message": "Observed supplier–agency relationships are comparatively concentrated.",
+      "reality_gap_score_id": "73752e36-650e-5bc7-954f-b996be983bf8",
+      "severity": 0.75,
+      "sort_order": 4
+    },
+    {
+      "code": "SPATIAL_NEAR_DUPLICATE_FOOTPRINT",
+      "component": "spatial",
+      "evidence": {
+        "component_contribution": 9.5,
+        "component_score": 95.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.1,
+          "feature_version": "spatial-features-v1",
+          "maximum_overlap_ratio": 0.976529,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.1,
+          "ordinary_proximity_requires_context": true,
+          "relation_types": [
+            "high_overlap",
+            "near_duplicate_footprint"
+          ]
+        }
+      },
+      "id": "c9efeca3-e2db-5d5c-aec8-b4429519973b",
+      "message": "The reviewed footprint substantially overlaps another project footprint.",
+      "reality_gap_score_id": "1d5a3d8e-0115-500c-9c40-677222a84355",
+      "severity": 0.95,
+      "sort_order": 1
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "procurement",
+          "spatial"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "procurement": 91.98039999999999,
+          "spatial": 95.0
+        }
+      },
+      "id": "33491eaa-cac7-566d-ab01-bf493ba6b00b",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "1d5a3d8e-0115-500c-9c40-677222a84355",
+      "severity": 0.9198039999999998,
+      "sort_order": 2
+    },
+    {
+      "code": "PROCUREMENT_BASELINE_OUTLIER",
+      "component": "procurement",
+      "evidence": {
+        "component_contribution": 22.995099999999997,
+        "component_score": 91.98039999999999,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "baseline_model_version": "procurement-baseline-v1",
+          "baseline_reasons": [
+            "ROBUST_OUTLIER:bidder_count",
+            "ROBUST_OUTLIER:single_bid",
+            "ISOLATION_FOREST_HIGH"
+          ],
+          "effective_weight": 0.25,
+          "feature_version": "procurement-features-v1",
+          "isolation_forest_score": 0.909091,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "robust_feature_z": {
+            "agency_bidder_hhi": 0.0,
+            "agency_supplier_hhi": 0.0,
+            "amendment_count": 0.0,
+            "award_delay_days": 0.0,
+            "bidder_count": -8.0,
+            "comparable_value_robust_z": -0.902318,
+            "completion_delay_days": -1.236566,
+            "repeated_supplier_rate": 0.674491,
+            "single_bid": 8.0,
+            "supplier_agency_share": 0.674491,
+            "tender_duration_days": -1.011736
+          },
+          "robust_score": 0.930517
+        }
+      },
+      "id": "90431398-ab8a-55c2-9377-0dd994cbac0b",
+      "message": "Procurement baseline indicators place this project toward the unusual end of its cohort.",
+      "reality_gap_score_id": "1d5a3d8e-0115-500c-9c40-677222a84355",
+      "severity": 0.9198039999999998,
+      "sort_order": 3
+    },
+    {
+      "code": "TEMPORAL_PRE_START_CHANGE",
+      "component": "temporal",
+      "evidence": {
+        "component_contribution": 16.448501550120568,
+        "component_score": 65.79400620048227,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_start_offset_days": -32,
+          "change_during_execution": 0.34205993799517737,
+          "cluster_distance": 1.68247212515181,
+          "cluster_id": "ef5255a9-19b5-5d87-9bd3-f2fb4fa34299",
+          "effective_weight": 0.25,
+          "feature_version": "temporal-physical-signatures-v1",
+          "first_meaningful_change_at": "2024-04-01",
+          "formula": "max(pre_start, abs(offset)/180*0.85, lack_during*0.75)",
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "post_completion_change": 0.0,
+          "pre_start_change": 0.6579400620048227
+        }
+      },
+      "id": "0513bc7e-30ce-5256-951d-b9ba14e4db0a",
+      "message": "A substantial share of detected change occurs before the recorded execution start.",
+      "reality_gap_score_id": "1d5a3d8e-0115-500c-9c40-677222a84355",
+      "severity": 0.6579400620048227,
+      "sort_order": 4
+    },
+    {
+      "code": "NETWORK_AGENCY_CONCENTRATION_HIGH",
+      "component": "network",
+      "evidence": {
+        "component_contribution": 11.25,
+        "component_score": 75.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.15,
+          "feature_version": "network-features-v1",
+          "formula": "max(repeat, concentration*0.75, degree_pct*0.65, pagerank_pct*0.65)",
+          "maximum_agency_concentration": 1.0,
+          "maximum_pagerank": 0.076291806339,
+          "maximum_weighted_degree": 8.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.15,
+          "not_collusion_inference": true,
+          "pagerank_percentile": 0.36363636363636365,
+          "repeated_cobid_count": 0.0,
+          "weighted_degree_percentile": 0.2727272727272727
+        }
+      },
+      "id": "b0c83daf-9908-5211-9e28-5482f2638231",
+      "message": "Observed supplier–agency relationships are comparatively concentrated.",
+      "reality_gap_score_id": "63ac5b91-49ab-5495-bbd0-b7bc7c9bb858",
+      "severity": 0.75,
+      "sort_order": 1
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "network",
+          "spatial"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "network": 75.0,
+          "spatial": 70.0
+        }
+      },
+      "id": "ebc990e0-782f-5f0a-ad20-0264a9e40f45",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "63ac5b91-49ab-5495-bbd0-b7bc7c9bb858",
+      "severity": 0.7,
+      "sort_order": 2
+    },
+    {
+      "code": "SPATIAL_REPEATED_CORRIDOR",
+      "component": "spatial",
+      "evidence": {
+        "component_contribution": 7.0,
+        "component_score": 70.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.1,
+          "feature_version": "spatial-features-v1",
+          "maximum_overlap_ratio": 0.732209,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.1,
+          "ordinary_proximity_requires_context": true,
+          "relation_types": [
+            "nearby_project",
+            "repeated_corridor"
+          ]
+        }
+      },
+      "id": "9b9a1af6-a9f1-5fbe-b2e0-07e4e43df97e",
+      "message": "The reviewed alignment shares a substantial corridor with another project.",
+      "reality_gap_score_id": "63ac5b91-49ab-5495-bbd0-b7bc7c9bb858",
+      "severity": 0.7,
+      "sort_order": 3
+    },
+    {
+      "code": "NETWORK_AGENCY_CONCENTRATION_HIGH",
+      "component": "network",
+      "evidence": {
+        "component_contribution": 12.5,
+        "component_score": 75.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.16666666666666666,
+          "feature_version": "network-features-v1",
+          "formula": "max(repeat, concentration*0.75, degree_pct*0.65, pagerank_pct*0.65)",
+          "maximum_agency_concentration": 1.0,
+          "maximum_pagerank": 0.076291806339,
+          "maximum_weighted_degree": 8.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.15,
+          "not_collusion_inference": true,
+          "pagerank_percentile": 0.36363636363636365,
+          "repeated_cobid_count": 0.0,
+          "weighted_degree_percentile": 0.2727272727272727
+        }
+      },
+      "id": "fba2ee0f-0268-5727-a07c-6cf89d4a4fe9",
+      "message": "Observed supplier–agency relationships are comparatively concentrated.",
+      "reality_gap_score_id": "5a2a2473-3c1e-5676-ac12-a380ea53588a",
+      "severity": 0.75,
+      "sort_order": 1
+    },
+    {
+      "code": "PHYSICAL_LOW_DETECTABLE_ACTIVITY",
+      "component": "physical",
+      "evidence": {
+        "component_contribution": 24.442915271335554,
+        "component_score": 97.77166108534222,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_duration_days": 92,
+          "activity_magnitude": 0.07004327117641568,
+          "change_point_count": 0,
+          "cluster_distance_percentile": 0.5454545454545454,
+          "duration_outlier_score": 0.0,
+          "effective_weight": 0.25,
+          "feature_version": "temporal-physical-signatures-v1",
+          "formula": "max(robust magnitude, duration, peak, cluster distance, low activity)",
+          "low_detectable_activity": true,
+          "magnitude_outlier_score": 0.9777166108534222,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "normalization_version": "satellite-robust-normalization-v1",
+          "peak_activity": 0.02334775705880527,
+          "peak_outlier_score": 0.7185222223891616,
+          "short_intense_activity": false
+        }
+      },
+      "id": "824c81b9-8b94-5b93-80b2-82d92b05b73f",
+      "message": "Little physical change is detectable during the available observation window.",
+      "reality_gap_score_id": "143ca135-5562-5b18-a226-20d270d4382e",
+      "severity": 0.9777166108534222,
+      "sort_order": 1
+    },
+    {
+      "code": "SPATIAL_NEAR_DUPLICATE_FOOTPRINT",
+      "component": "spatial",
+      "evidence": {
+        "component_contribution": 9.5,
+        "component_score": 95.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.1,
+          "feature_version": "spatial-features-v1",
+          "maximum_overlap_ratio": 0.976529,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.1,
+          "ordinary_proximity_requires_context": true,
+          "relation_types": [
+            "high_overlap",
+            "near_duplicate_footprint"
+          ]
+        }
+      },
+      "id": "a161a1f4-8e1f-588a-908d-7e2924db487e",
+      "message": "The reviewed footprint substantially overlaps another project footprint.",
+      "reality_gap_score_id": "143ca135-5562-5b18-a226-20d270d4382e",
+      "severity": 0.95,
+      "sort_order": 2
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "network",
+          "physical",
+          "spatial"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "network": 75.0,
+          "physical": 97.77166108534222,
+          "spatial": 95.0
+        }
+      },
+      "id": "c4fba4b2-1b1c-5832-bb57-b635cfa91732",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "143ca135-5562-5b18-a226-20d270d4382e",
+      "severity": 0.75,
+      "sort_order": 3
+    },
+    {
+      "code": "NETWORK_AGENCY_CONCENTRATION_HIGH",
+      "component": "network",
+      "evidence": {
+        "component_contribution": 11.25,
+        "component_score": 75.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.15,
+          "feature_version": "network-features-v1",
+          "formula": "max(repeat, concentration*0.75, degree_pct*0.65, pagerank_pct*0.65)",
+          "maximum_agency_concentration": 1.0,
+          "maximum_pagerank": 0.076291806339,
+          "maximum_weighted_degree": 8.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.15,
+          "not_collusion_inference": true,
+          "pagerank_percentile": 0.36363636363636365,
+          "repeated_cobid_count": 0.0,
+          "weighted_degree_percentile": 0.2727272727272727
+        }
+      },
+      "id": "39130c69-5508-546e-8986-0e8325a685dd",
+      "message": "Observed supplier–agency relationships are comparatively concentrated.",
+      "reality_gap_score_id": "143ca135-5562-5b18-a226-20d270d4382e",
+      "severity": 0.75,
+      "sort_order": 4
+    },
+    {
+      "code": "NETWORK_AGENCY_CONCENTRATION_HIGH",
+      "component": "network",
+      "evidence": {
+        "component_contribution": 11.25,
+        "component_score": 75.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.15,
+          "feature_version": "network-features-v1",
+          "formula": "max(repeat, concentration*0.75, degree_pct*0.65, pagerank_pct*0.65)",
+          "maximum_agency_concentration": 1.0,
+          "maximum_pagerank": 0.076291806339,
+          "maximum_weighted_degree": 8.0,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.15,
+          "not_collusion_inference": true,
+          "pagerank_percentile": 0.36363636363636365,
+          "repeated_cobid_count": 0.0,
+          "weighted_degree_percentile": 0.2727272727272727
+        }
+      },
+      "id": "eb796c49-88d6-5235-9c2d-b4276ae9029b",
+      "message": "Observed supplier–agency relationships are comparatively concentrated.",
+      "reality_gap_score_id": "efcd8ab8-5792-5bee-9080-6c4bbd67b6ff",
+      "severity": 0.75,
+      "sort_order": 1
+    },
+    {
+      "code": "MULTI_VIEW_EVIDENCE_ELEVATED",
+      "component": "multi_view",
+      "evidence": {
+        "components": [
+          "network",
+          "physical"
+        ],
+        "not_fraud_probability": true,
+        "scores": {
+          "network": 75.0,
+          "physical": 70.0
+        }
+      },
+      "id": "dde547fb-871d-5f54-91a9-c669244b0eee",
+      "message": "Multiple independent evidence views are elevated, increasing review priority.",
+      "reality_gap_score_id": "efcd8ab8-5792-5bee-9080-6c4bbd67b6ff",
+      "severity": 0.7,
+      "sort_order": 2
+    },
+    {
+      "code": "PHYSICAL_SHORT_INTENSE_ACTIVITY",
+      "component": "physical",
+      "evidence": {
+        "component_contribution": 17.5,
+        "component_score": 70.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "activity_duration_days": 0,
+          "activity_magnitude": 1.8979132293579886,
+          "change_point_count": 2,
+          "cluster_distance_percentile": 1.0,
+          "duration_outlier_score": 0.4924583494231829,
+          "effective_weight": 0.25,
+          "feature_version": "temporal-physical-signatures-v1",
+          "formula": "max(robust magnitude, duration, peak, cluster distance, low activity)",
+          "low_detectable_activity": false,
+          "magnitude_outlier_score": 0.031608283344305876,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "normalization_version": "satellite-robust-normalization-v1",
+          "peak_activity": 1.3842625740642736,
+          "peak_outlier_score": 0.8859314483039871,
+          "short_intense_activity": true
+        }
+      },
+      "id": "2fcfb2f4-8147-56ff-a1cb-74544df57ae5",
+      "message": "Detected physical change is concentrated in a comparatively short interval.",
+      "reality_gap_score_id": "efcd8ab8-5792-5bee-9080-6c4bbd67b6ff",
+      "severity": 0.7,
+      "sort_order": 3
+    },
+    {
+      "code": "SPATIAL_REPEATED_CORRIDOR",
+      "component": "spatial",
+      "evidence": {
+        "component_contribution": 7.0,
+        "component_score": 70.0,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "effective_weight": 0.1,
+          "feature_version": "spatial-features-v1",
+          "maximum_overlap_ratio": 0.732209,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.1,
+          "ordinary_proximity_requires_context": true,
+          "relation_types": [
+            "nearby_project",
+            "repeated_corridor"
+          ]
+        }
+      },
+      "id": "e3e5617a-28eb-566f-975f-6fda6c1c4dd4",
+      "message": "The reviewed alignment shares a substantial corridor with another project.",
+      "reality_gap_score_id": "90b4c970-e839-5102-b5e8-18f4bc8229a3",
+      "severity": 0.7,
+      "sort_order": 1
+    },
+    {
+      "code": "PROCUREMENT_BASELINE_OUTLIER",
+      "component": "procurement",
+      "evidence": {
+        "component_contribution": 24.2875,
+        "component_score": 87.435,
+        "model_version": "rgs-transparent-ensemble-v1",
+        "source_evidence": {
+          "baseline_model_version": "procurement-baseline-v1",
+          "baseline_reasons": [
+            "ROBUST_OUTLIER:agency_bidder_hhi",
+            "ROBUST_OUTLIER:agency_supplier_hhi"
+          ],
+          "effective_weight": 0.2777777777777778,
+          "feature_version": "procurement-features-v1",
+          "isolation_forest_score": 0.818182,
+          "missing": false,
+          "missing_data_policy": "renormalize_observed_views",
+          "nominal_weight": 0.25,
+          "robust_feature_z": {
+            "agency_bidder_hhi": 8.0,
+            "agency_supplier_hhi": 8.0,
+            "amendment_count": 0.0,
+            "award_delay_days": 0.0,
+            "bidder_count": 0.0,
+            "comparable_value_robust_z": 1.038192,
+            "completion_delay_days": 1.461397,
+            "repeated_supplier_rate": 0.674491,
+            "single_bid": 0.0,
+            "supplier_agency_share": 0.0,
+            "tender_duration_days": 0.337245
+          },
+          "robust_score": 0.930517
+        }
+      },
+      "id": "4a3e7f02-e60c-5428-8ac5-124e8552e359",
+      "message": "Procurement baseline indicators place this project toward the unusual end of its cohort.",
+      "reality_gap_score_id": "a0ef04f1-9edd-52fd-9ced-81bba9bb6240",
+      "severity": 0.8743500000000001,
+      "sort_order": 1
+    }
+  ],
+  "scoring_version": "rgs-transparent-ensemble-v1",
+  "table": "groundtruth.anomaly_explanations"
+}

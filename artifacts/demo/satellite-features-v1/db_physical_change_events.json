@@ -1,0 +1,34 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "pipeline_version": "sentinel-2-physical-features-v1",
+  "rows": [
+    {
+      "confidence": 0.7912,
+      "detection_method": "consecutive_composite_spectral_delta_rms",
+      "event_date": "2024-05-01",
+      "event_type": "spectral_change",
+      "evidence": {
+        "feature_deltas": {
+          "ndbi_mean": 0.33999999999999997,
+          "ndvi_mean": -0.28,
+          "ndwi_mean": 0.24000000000000002
+        },
+        "feature_names": [
+          "ndvi_mean",
+          "ndwi_mean",
+          "ndbi_mean"
+        ],
+        "interpretation": "Remote-sensing change signal for review; not a legal finding",
+        "project_external_source_id": "demo-py-001",
+        "synthetic": true,
+        "threshold": 0.12
+      },
+      "id": "b5aa3088-ff84-5e77-9e6f-b3fe6456175b",
+      "magnitude": 0.2895974217196463,
+      "pipeline_run_id": null,
+      "pipeline_version": "sentinel-2-physical-features-v1",
+      "project_id": "a547e46c-60bd-5c20-9f62-5f8f04ee8ebe"
+    }
+  ],
+  "table": "groundtruth.physical_change_events"
+}

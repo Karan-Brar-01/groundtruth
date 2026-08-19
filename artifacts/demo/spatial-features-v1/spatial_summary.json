@@ -1,0 +1,25 @@
+{
+  "analysis_crs": "EPSG:32721",
+  "candidate_pair_count": 3,
+  "computed_at": "2026-08-19 13:33:38.953757+00:00",
+  "confidence_distribution": {
+    "HIGH": 3,
+    "LOW": 1,
+    "MEDIUM": 3
+  },
+  "eligible_geometry_count": 6,
+  "feature_version": "spatial-features-v1",
+  "location_resolution_version": "location-resolution-v1",
+  "relation_count": 3,
+  "relation_type_counts": {
+    "high_overlap": 1,
+    "near_duplicate_footprint": 1,
+    "nearby_project": 2,
+    "repeated_corridor": 1
+  },
+  "resolved_geometry_count": 7,
+  "rgs_calculated": false,
+  "synthetic": true,
+  "text_geocoding_performed": false,
+  "unresolved_location_count": 0
+}

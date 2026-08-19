@@ -1,0 +1,108 @@
+{
+  "computed_at": "2026-08-19 13:33:38.953757+00:00",
+  "feature_version": "spatial-features-v1",
+  "rows": [
+    {
+      "computed_at": "2026-08-19 13:33:38.953757+00:00",
+      "feature_version": "spatial-features-v1",
+      "geometry_a_id": "d0d47ed6-36e8-5ee0-ac16-d3b194303af6",
+      "geometry_b_id": "276848c7-a235-5996-8943-9dbfea1d993a",
+      "hausdorff_distance_m": 149.607,
+      "id": "427678d8-2c73-54f2-9f77-fe6a6b2c42f2",
+      "input_confidence": "MEDIUM",
+      "intersection_area_m2": 4497836.168,
+      "minimum_distance_m": 40.122,
+      "overlap_ratio": 0.732209,
+      "pipeline_run_id": null,
+      "project_a_id": "00868d1a-3a67-5cb4-86e3-b4ef3b12a682",
+      "project_b_id": "311d2565-1092-5a6d-b26f-137a6858f86b",
+      "provenance": {
+        "analysis_crs": "EPSG:32721",
+        "geometry_a_type": "LineString",
+        "geometry_b_type": "LineString",
+        "location_resolution_version": "location-resolution-v1",
+        "ordinary_proximity_requires_context": true,
+        "project_a_external_source_id": "demo-py-002",
+        "project_b_external_source_id": "demo-py-004",
+        "semantic_similarity_computed": false,
+        "synthetic": true
+      },
+      "relation_types": [
+        "repeated_corridor",
+        "nearby_project"
+      ],
+      "review_status": "unreviewed",
+      "semantic_similarity": null,
+      "shared_corridor_length_m": 12813.034,
+      "union_area_m2": 6142832.912
+    },
+    {
+      "computed_at": "2026-08-19 13:33:38.953757+00:00",
+      "feature_version": "spatial-features-v1",
+      "geometry_a_id": "98b6625f-0bc1-55c1-80a8-84f2641e0d57",
+      "geometry_b_id": "1433f08b-f21a-576a-b3f2-405f0db13caf",
+      "hausdorff_distance_m": 74.83,
+      "id": "3f04a728-fd29-5e82-b0e5-51a4017995c4",
+      "input_confidence": "MEDIUM",
+      "intersection_area_m2": 92513631.614,
+      "minimum_distance_m": 0.0,
+      "overlap_ratio": 0.976529,
+      "pipeline_run_id": null,
+      "project_a_id": "416a55dc-9e4e-5b05-82fa-3d8147cd9be9",
+      "project_b_id": "bccb1200-ffc8-5048-9372-8430934f1764",
+      "provenance": {
+        "analysis_crs": "EPSG:32721",
+        "geometry_a_type": "Polygon",
+        "geometry_b_type": "Polygon",
+        "location_resolution_version": "location-resolution-v1",
+        "ordinary_proximity_requires_context": true,
+        "project_a_external_source_id": "demo-py-006",
+        "project_b_external_source_id": "demo-py-003",
+        "semantic_similarity_computed": false,
+        "synthetic": true
+      },
+      "relation_types": [
+        "high_overlap",
+        "near_duplicate_footprint"
+      ],
+      "review_status": "unreviewed",
+      "semantic_similarity": null,
+      "shared_corridor_length_m": null,
+      "union_area_m2": 94737236.058
+    },
+    {
+      "computed_at": "2026-08-19 13:33:38.953757+00:00",
+      "feature_version": "spatial-features-v1",
+      "geometry_a_id": "81a7b026-0c20-5bf2-8427-0343418b1e29",
+      "geometry_b_id": "78ef83a8-92d4-5697-9adf-4660d7399d9c",
+      "hausdorff_distance_m": 751.482,
+      "id": "943076da-747b-5dd3-9f3f-38dd90f338c7",
+      "input_confidence": "HIGH",
+      "intersection_area_m2": null,
+      "minimum_distance_m": 751.482,
+      "overlap_ratio": 0.0,
+      "pipeline_run_id": null,
+      "project_a_id": "a547e46c-60bd-5c20-9f62-5f8f04ee8ebe",
+      "project_b_id": "bfd5f18d-77e9-55eb-88bf-8359f52e2815",
+      "provenance": {
+        "analysis_crs": "EPSG:32721",
+        "geometry_a_type": "Point",
+        "geometry_b_type": "Point",
+        "location_resolution_version": "location-resolution-v1",
+        "ordinary_proximity_requires_context": true,
+        "project_a_external_source_id": "demo-py-001",
+        "project_b_external_source_id": "demo-py-005",
+        "semantic_similarity_computed": false,
+        "synthetic": true
+      },
+      "relation_types": [
+        "nearby_project"
+      ],
+      "review_status": "unreviewed",
+      "semantic_similarity": null,
+      "shared_corridor_length_m": null,
+      "union_area_m2": null
+    }
+  ],
+  "table": "groundtruth.spatial_overlap_edges"
+}

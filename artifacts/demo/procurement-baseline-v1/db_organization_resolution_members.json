@@ -1,0 +1,327 @@
+{
+  "rows": [
+    {
+      "alias": "PUENTES PARAGUAYOS S.A.",
+      "cluster_id": "19853e02-99b0-5f5a-baf7-bbb25159f297",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "2f1c78f4-3034-5702-9c6e-3946129211a4",
+      "legal_name_key": "PUENTES PARAGUAYOS",
+      "normalized_alias": "PUENTES PARAGUAYOS S A",
+      "organization_id": "359bf016-0452-5c38-8a14-67f65346339d"
+    },
+    {
+      "alias": "OFERTA ALTERNATIVA 010 S.R.L.",
+      "cluster_id": "220445d2-5137-58e8-910c-c0a0c171f58e",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "0fde55cc-0560-5cb0-bc65-d1cdfa6ae902",
+      "legal_name_key": "OFERTA ALTERNATIVA 010",
+      "normalized_alias": "OFERTA ALTERNATIVA 010 S R L",
+      "organization_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2"
+    },
+    {
+      "alias": "ABC CONSTRUCCIONES S.A.",
+      "cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "CONSERVATIVE_AUTO_MERGE"
+        ]
+      },
+      "id": "02298f8b-f8b0-5cdb-9b2a-a15ab2e77e48",
+      "legal_name_key": "ABC CONSTRUCCIONES",
+      "normalized_alias": "ABC CONSTRUCCIONES S A",
+      "organization_id": "b359a1b9-b31a-534a-9204-efcf3ab24e54"
+    },
+    {
+      "alias": "ABC CONSTRUCCIONES SA",
+      "cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "CONSERVATIVE_AUTO_MERGE"
+        ]
+      },
+      "id": "229612af-951c-5474-8c53-d65d6a6b6601",
+      "legal_name_key": "ABC CONSTRUCCIONES",
+      "normalized_alias": "ABC CONSTRUCCIONES SA",
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d"
+    },
+    {
+      "alias": "M/S ABC CONSTRUCCIONES S.A.",
+      "cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "CONSERVATIVE_AUTO_MERGE"
+        ]
+      },
+      "id": "2b327217-b9d8-50b6-8e4b-d4ad178c6a73",
+      "legal_name_key": "ABC CONSTRUCCIONES",
+      "normalized_alias": "M S ABC CONSTRUCCIONES S A",
+      "organization_id": "6876eb83-43e3-5d82-8f1b-d9c7ed2f7c34"
+    },
+    {
+      "alias": "OFERTA ALTERNATIVA 004 S.R.L.",
+      "cluster_id": "3097c3e3-1e41-5fa0-a704-c47c20b93b36",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "8568bb4d-ab91-54d9-8bf9-88178dba4db4",
+      "legal_name_key": "OFERTA ALTERNATIVA 004",
+      "normalized_alias": "OFERTA ALTERNATIVA 004 S R L",
+      "organization_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad"
+    },
+    {
+      "alias": "OFERTA ALTERNATIVA 009 S.R.L.",
+      "cluster_id": "521041ae-283f-58cf-aa56-acc267af9fad",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "943c19d6-3a9f-5b5a-963c-41c7125b388b",
+      "legal_name_key": "OFERTA ALTERNATIVA 009",
+      "normalized_alias": "OFERTA ALTERNATIVA 009 S R L",
+      "organization_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf"
+    },
+    {
+      "alias": "OBRAS DEL RIO S.R.L.",
+      "cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "c5257444-3ade-57d0-ba5d-b05e4b2e0b0a",
+      "legal_name_key": "OBRAS DEL RIO",
+      "normalized_alias": "OBRAS DEL RIO S R L",
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95"
+    },
+    {
+      "alias": "OBRAS DEL RIO SRL",
+      "cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "1c8340f4-7900-54a6-b58d-b6e563d94ae7",
+      "legal_name_key": "OBRAS DEL RIO",
+      "normalized_alias": "OBRAS DEL RIO SRL",
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95"
+    },
+    {
+      "alias": "OFERTA ALTERNATIVA 008 S.R.L.",
+      "cluster_id": "74c3abec-1ec4-5d67-a9d0-a825569e7c27",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "0613ff0c-b8a0-5f0f-93a2-e8506b82dcec",
+      "legal_name_key": "OFERTA ALTERNATIVA 008",
+      "normalized_alias": "OFERTA ALTERNATIVA 008 S R L",
+      "organization_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a"
+    },
+    {
+      "alias": "CONSORCIO ALFA VIAL S.A.",
+      "cluster_id": "8390c8df-fb6d-5c62-876c-7425cd05a599",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "4a1cb128-34a2-5ded-99c8-a856c8d874c2",
+      "legal_name_key": "CONSORCIO ALFA VIAL",
+      "normalized_alias": "CONSORCIO ALFA VIAL S A",
+      "organization_id": "1a82e614-7359-51a9-bfbb-3f57a3875732"
+    },
+    {
+      "alias": "CONSORCIO ALFA VIAL SA",
+      "cluster_id": "8390c8df-fb6d-5c62-876c-7425cd05a599",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "314612ac-3888-5e87-8acc-f4aa931b5cc6",
+      "legal_name_key": "CONSORCIO ALFA VIAL",
+      "normalized_alias": "CONSORCIO ALFA VIAL SA",
+      "organization_id": "1a82e614-7359-51a9-bfbb-3f57a3875732"
+    },
+    {
+      "alias": "ABC CONSULTORIA S.A.",
+      "cluster_id": "97da8a7e-f897-55a8-b367-bcf569907677",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "967066b9-eb92-5405-88ee-4fe0e3fbe684",
+      "legal_name_key": "ABC CONSULTORIA",
+      "normalized_alias": "ABC CONSULTORIA S A",
+      "organization_id": "042e02ea-061a-5020-acb1-0aac19aa43f0"
+    },
+    {
+      "alias": "OFERTA ALTERNATIVA 006 S.R.L.",
+      "cluster_id": "9a4c4c9e-f67f-5b6e-a011-7281fe314529",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "f8cf610b-3959-5a37-b7f3-ed3e29005801",
+      "legal_name_key": "OFERTA ALTERNATIVA 006",
+      "normalized_alias": "OFERTA ALTERNATIVA 006 S R L",
+      "organization_id": "a5c0885e-a004-577c-bc1e-a93c4937a288"
+    },
+    {
+      "alias": "CONSTRUCTORA DEL ESTE S.A.",
+      "cluster_id": "a2431829-b8ea-5725-b3a0-f2e140f02037",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "65bab4c9-6f98-5310-bd4b-244453e36275",
+      "legal_name_key": "CONSTRUCTORA DEL ESTE",
+      "normalized_alias": "CONSTRUCTORA DEL ESTE S A",
+      "organization_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723"
+    },
+    {
+      "alias": "Dirección Nacional de Vialidad",
+      "cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "05b83d19-6171-572d-aa39-400ee2295328",
+      "legal_name_key": "DIRECCION NACIONAL DE VIALIDAD",
+      "normalized_alias": "DIRECCION NACIONAL DE VIALIDAD",
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a"
+    },
+    {
+      "alias": "VIAL NORTE LTDA.",
+      "cluster_id": "ad3eddf6-eeba-51ef-9fe6-d04a19a48079",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "c846169c-afd1-5b05-b78c-a71cf37ae381",
+      "legal_name_key": "VIAL NORTE",
+      "normalized_alias": "VIAL NORTE LTDA",
+      "organization_id": "3f578e9d-133c-5f01-ac4d-26c7fd7b332b"
+    },
+    {
+      "alias": "OFERTA ALTERNATIVA 005 S.R.L.",
+      "cluster_id": "b7b954f1-1fc6-5391-8884-dc0ebd264acf",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "716814a3-6813-529d-8aee-7b49c834523b",
+      "legal_name_key": "OFERTA ALTERNATIVA 005",
+      "normalized_alias": "OFERTA ALTERNATIVA 005 S R L",
+      "organization_id": "2319f296-4d71-5881-99b1-f85eb4611961"
+    },
+    {
+      "alias": "Ministerio de Obras",
+      "cluster_id": "cb9eb963-cd30-509e-b95c-db6422a4ab1e",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "8aaf656e-059e-542f-bd4d-9e41f94bb06f",
+      "legal_name_key": "MINISTERIO DE OBRAS",
+      "normalized_alias": "MINISTERIO DE OBRAS",
+      "organization_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c"
+    },
+    {
+      "alias": "CAMINOS DEL SUR S.A.",
+      "cluster_id": "cef1a654-ce18-5045-9e2b-10a682043922",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "60c7b566-aaba-5674-bb56-35d049f25e5e",
+      "legal_name_key": "CAMINOS DEL SUR",
+      "normalized_alias": "CAMINOS DEL SUR S A",
+      "organization_id": "842097f6-cdab-5b59-9aac-2388abc8a19c"
+    },
+    {
+      "alias": "CONSTRUCTORA DEL OESTE S.A.",
+      "cluster_id": "d0ecc346-64d4-52f8-a385-359885099904",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "156d11f3-f057-51a9-97af-57e54915d4c0",
+      "legal_name_key": "CONSTRUCTORA DEL OESTE",
+      "normalized_alias": "CONSTRUCTORA DEL OESTE S A",
+      "organization_id": "4191ab72-4464-5230-8d8c-9951b637e1f6"
+    },
+    {
+      "alias": "SOCIEDAD RIO PARAGUAY S.A.",
+      "cluster_id": "d950a4ec-c5ed-5a37-89c4-047acaa5de0f",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "bf180394-b1e9-55c8-a370-f953cf4b7136",
+      "legal_name_key": "SOCIEDAD RIO PARAGUAY",
+      "normalized_alias": "SOCIEDAD RIO PARAGUAY S A",
+      "organization_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25"
+    },
+    {
+      "alias": "SOCIEDAD RIO PARAGUAY SA",
+      "cluster_id": "d950a4ec-c5ed-5a37-89c4-047acaa5de0f",
+      "confidence": 1.0,
+      "evidence": {
+        "reasons": [
+          "SOURCE_IDENTITY"
+        ]
+      },
+      "id": "51f8b033-9a95-572d-8b54-cb8aad537157",
+      "legal_name_key": "SOCIEDAD RIO PARAGUAY",
+      "normalized_alias": "SOCIEDAD RIO PARAGUAY SA",
+      "organization_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25"
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

@@ -1,0 +1,1133 @@
+{
+  "rows": [
+    {
+      "confidence": 0.547855,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "recurring-bidder-rio",
+        "organization_b_external_id": "supplier-puente",
+        "pair": {
+          "alias_a": "SOCIEDAD RIO PARAGUAY SA",
+          "alias_b": "PUENTES PARAGUAYOS S.A.",
+          "character_similarity": 0.512821,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "SOCIEDAD RIO PARAGUAY",
+          "legal_key_b": "PUENTES PARAGUAYOS",
+          "location_similarity": 0.608696,
+          "normalized_a": "SOCIEDAD RIO PARAGUAY SA",
+          "normalized_b": "PUENTES PARAGUAYOS S A",
+          "token_similarity": 0.564103
+        },
+        "reasons": []
+      },
+      "id": "0054fd07-bc19-5fd1-b800-69ccdcb0a072",
+      "organization_a_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25",
+      "organization_b_id": "359bf016-0452-5c38-8a14-67f65346339d",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-008",
+        "organization_b_external_id": "alternate-bidder-009",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 008 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 009 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 008",
+          "legal_key_b": "OFERTA ALTERNATIVA 009",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 008 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 009 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "00922775-6dac-5497-b67f-0c0bf604f679",
+      "organization_a_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "organization_b_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-006",
+        "organization_b_external_id": "alternate-bidder-009",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 006 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 009 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 006",
+          "legal_key_b": "OFERTA ALTERNATIVA 009",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 006 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 009 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "0214f733-51f8-5207-8cf6-ccae052518bb",
+      "organization_a_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "organization_b_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-004",
+        "organization_b_external_id": "alternate-bidder-010",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 004 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 010 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 004",
+          "legal_key_b": "OFERTA ALTERNATIVA 010",
+          "location_similarity": 0.941176,
+          "normalized_a": "OFERTA ALTERNATIVA 004 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 010 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "03dddc09-f7cb-5882-bfc5-98eccdb1df6e",
+      "organization_a_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "organization_b_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 1.0,
+      "decision": "auto_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-abc-a",
+        "organization_b_external_id": "supplier-abc-c",
+        "pair": {
+          "alias_a": "ABC CONSTRUCCIONES S.A.",
+          "alias_b": "M/S ABC CONSTRUCCIONES S.A.",
+          "character_similarity": 1.0,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "ABC CONSTRUCCIONES",
+          "legal_key_b": "ABC CONSTRUCCIONES",
+          "location_similarity": 1.0,
+          "normalized_a": "ABC CONSTRUCCIONES S A",
+          "normalized_b": "M S ABC CONSTRUCCIONES S A",
+          "token_similarity": 1.0
+        },
+        "reasons": [
+          "LEGAL_NAME_EXACT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "06ed6df5-c93d-5734-8fed-34bfc81e29ab",
+      "organization_a_id": "6876eb83-43e3-5d82-8f1b-d9c7ed2f7c34",
+      "organization_b_id": "b359a1b9-b31a-534a-9204-efcf3ab24e54",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.548932,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-rio",
+        "organization_b_external_id": "supplier-west",
+        "pair": {
+          "alias_a": "OBRAS DEL RIO SRL",
+          "alias_b": "CONSTRUCTORA DEL OESTE S.A.",
+          "character_similarity": 0.514286,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OBRAS DEL RIO",
+          "legal_key_b": "CONSTRUCTORA DEL OESTE",
+          "location_similarity": 0.947368,
+          "normalized_a": "OBRAS DEL RIO SRL",
+          "normalized_b": "CONSTRUCTORA DEL OESTE S A",
+          "token_similarity": 0.514286
+        },
+        "reasons": [
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "089e5d94-d053-5ff0-aba5-9564157133ff",
+      "organization_a_id": "4191ab72-4464-5230-8d8c-9951b637e1f6",
+      "organization_b_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-005",
+        "organization_b_external_id": "alternate-bidder-010",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 005 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 010 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 005",
+          "legal_key_b": "OFERTA ALTERNATIVA 010",
+          "location_similarity": 0.941176,
+          "normalized_a": "OFERTA ALTERNATIVA 005 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 010 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "12b7d48f-d81b-5972-ac46-cfe2cdba144c",
+      "organization_a_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "organization_b_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.640762,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-abc-c",
+        "organization_b_external_id": "supplier-consulting",
+        "pair": {
+          "alias_a": "M/S ABC CONSTRUCCIONES S.A.",
+          "alias_b": "ABC CONSULTORIA S.A.",
+          "character_similarity": 0.666667,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "ABC CONSTRUCCIONES",
+          "legal_key_b": "ABC CONSULTORIA",
+          "location_similarity": 0.342857,
+          "normalized_a": "M S ABC CONSTRUCCIONES S A",
+          "normalized_b": "ABC CONSULTORIA S A",
+          "token_similarity": 0.666667
+        },
+        "reasons": []
+      },
+      "id": "1b0ab098-4018-5d9e-b1e3-f880ecc8b3b2",
+      "organization_a_id": "042e02ea-061a-5020-acb1-0aac19aa43f0",
+      "organization_b_id": "6876eb83-43e3-5d82-8f1b-d9c7ed2f7c34",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 1.0,
+      "decision": "auto_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-abc-b",
+        "organization_b_external_id": "supplier-abc-c",
+        "pair": {
+          "alias_a": "ABC CONSTRUCCIONES SA",
+          "alias_b": "M/S ABC CONSTRUCCIONES S.A.",
+          "character_similarity": 1.0,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "ABC CONSTRUCCIONES",
+          "legal_key_b": "ABC CONSTRUCCIONES",
+          "location_similarity": 1.0,
+          "normalized_a": "ABC CONSTRUCCIONES SA",
+          "normalized_b": "M S ABC CONSTRUCCIONES S A",
+          "token_similarity": 1.0
+        },
+        "reasons": [
+          "LEGAL_NAME_EXACT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "1d1a82e8-0585-5e3f-a184-60d23df4d0ef",
+      "organization_a_id": "6876eb83-43e3-5d82-8f1b-d9c7ed2f7c34",
+      "organization_b_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.508731,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-east",
+        "organization_b_external_id": "supplier-rio",
+        "pair": {
+          "alias_a": "CONSTRUCTORA DEL ESTE S.A.",
+          "alias_b": "OBRAS DEL RIO SRL",
+          "character_similarity": 0.470588,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "CONSTRUCTORA DEL ESTE",
+          "legal_key_b": "OBRAS DEL RIO",
+          "location_similarity": 0.947368,
+          "normalized_a": "CONSTRUCTORA DEL ESTE S A",
+          "normalized_b": "OBRAS DEL RIO SRL",
+          "token_similarity": 0.470588
+        },
+        "reasons": [
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "4513e5d6-c0ea-518f-83d2-0f73a54792c0",
+      "organization_a_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723",
+      "organization_b_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.523357,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-sur",
+        "organization_b_external_id": "supplier-west",
+        "pair": {
+          "alias_a": "CAMINOS DEL SUR S.A.",
+          "alias_b": "CONSTRUCTORA DEL OESTE S.A.",
+          "character_similarity": 0.486486,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "CAMINOS DEL SUR",
+          "legal_key_b": "CONSTRUCTORA DEL OESTE",
+          "location_similarity": 0.947368,
+          "normalized_a": "CAMINOS DEL SUR S A",
+          "normalized_b": "CONSTRUCTORA DEL OESTE S A",
+          "token_similarity": 0.486486
+        },
+        "reasons": [
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "58c9dd44-57ef-5e64-979b-f6d51dbeb940",
+      "organization_a_id": "4191ab72-4464-5230-8d8c-9951b637e1f6",
+      "organization_b_id": "842097f6-cdab-5b59-9aac-2388abc8a19c",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-004",
+        "organization_b_external_id": "alternate-bidder-008",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 004 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 008 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 004",
+          "legal_key_b": "OFERTA ALTERNATIVA 008",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 004 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 008 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "5a802eea-cef6-5f63-b442-b69aaa1dbf14",
+      "organization_a_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "organization_b_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-004",
+        "organization_b_external_id": "alternate-bidder-005",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 004 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 005 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 004",
+          "legal_key_b": "OFERTA ALTERNATIVA 005",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 004 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 005 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "661d7411-692a-5a8c-b847-4ef452e6c329",
+      "organization_a_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "organization_b_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.430997,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "recurring-bidder-rio",
+        "organization_b_external_id": "supplier-rio",
+        "pair": {
+          "alias_a": "SOCIEDAD RIO PARAGUAY SA",
+          "alias_b": "OBRAS DEL RIO SRL",
+          "character_similarity": 0.411765,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "SOCIEDAD RIO PARAGUAY",
+          "legal_key_b": "OBRAS DEL RIO",
+          "location_similarity": 0.652174,
+          "normalized_a": "SOCIEDAD RIO PARAGUAY SA",
+          "normalized_b": "OBRAS DEL RIO SRL",
+          "token_similarity": 0.411765
+        },
+        "reasons": []
+      },
+      "id": "67978e03-9920-5351-b752-dd3c38ce3089",
+      "organization_a_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25",
+      "organization_b_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-004",
+        "organization_b_external_id": "alternate-bidder-009",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 004 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 009 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 004",
+          "legal_key_b": "OFERTA ALTERNATIVA 009",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 004 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 009 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "6896acb4-553d-56c6-8a53-c8fc0008258d",
+      "organization_a_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "organization_b_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.400882,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "buyer-roads",
+        "organization_b_external_id": "buyer-works",
+        "pair": {
+          "alias_a": "Dirección Nacional de Vialidad",
+          "alias_b": "Ministerio de Obras",
+          "character_similarity": 0.367347,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "DIRECCION NACIONAL DE VIALIDAD",
+          "legal_key_b": "MINISTERIO DE OBRAS",
+          "location_similarity": 0.514286,
+          "normalized_a": "DIRECCION NACIONAL DE VIALIDAD",
+          "normalized_b": "MINISTERIO DE OBRAS",
+          "token_similarity": 0.408163
+        },
+        "reasons": []
+      },
+      "id": "6eaaf0a6-da9d-5439-90ac-c77a608e0d87",
+      "organization_a_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c",
+      "organization_b_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.640762,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-abc-b",
+        "organization_b_external_id": "supplier-consulting",
+        "pair": {
+          "alias_a": "ABC CONSTRUCCIONES SA",
+          "alias_b": "ABC CONSULTORIA S.A.",
+          "character_similarity": 0.666667,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "ABC CONSTRUCCIONES",
+          "legal_key_b": "ABC CONSULTORIA",
+          "location_similarity": 0.342857,
+          "normalized_a": "ABC CONSTRUCCIONES SA",
+          "normalized_b": "ABC CONSULTORIA S A",
+          "token_similarity": 0.666667
+        },
+        "reasons": []
+      },
+      "id": "88dbedfc-0ee5-543c-be90-4a688e1d58b2",
+      "organization_a_id": "042e02ea-061a-5020-acb1-0aac19aa43f0",
+      "organization_b_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-005",
+        "organization_b_external_id": "alternate-bidder-008",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 005 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 008 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 005",
+          "legal_key_b": "OFERTA ALTERNATIVA 008",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 005 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 008 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "900a1fe3-5335-50ac-9cc8-a4fc7c3064ff",
+      "organization_a_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "organization_b_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-008",
+        "organization_b_external_id": "alternate-bidder-010",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 008 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 010 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 008",
+          "legal_key_b": "OFERTA ALTERNATIVA 010",
+          "location_similarity": 0.941176,
+          "normalized_a": "OFERTA ALTERNATIVA 008 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 010 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "96d0e5bf-c79f-5228-8f05-3f9f77dd29e2",
+      "organization_a_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "organization_b_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-005",
+        "organization_b_external_id": "alternate-bidder-009",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 005 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 009 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 005",
+          "legal_key_b": "OFERTA ALTERNATIVA 009",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 005 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 009 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "b5f40627-d090-58ba-ac97-a78b3215fcd1",
+      "organization_a_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "organization_b_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.570363,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "buyer-works",
+        "organization_b_external_id": "supplier-rio",
+        "pair": {
+          "alias_a": "Ministerio de Obras",
+          "alias_b": "OBRAS DEL RIO SRL",
+          "character_similarity": 0.375,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "MINISTERIO DE OBRAS",
+          "legal_key_b": "OBRAS DEL RIO",
+          "location_similarity": 0.315789,
+          "normalized_a": "MINISTERIO DE OBRAS",
+          "normalized_b": "OBRAS DEL RIO SRL",
+          "token_similarity": 0.75
+        },
+        "reasons": []
+      },
+      "id": "c430598c-3a1e-5d74-ab28-c2750394547f",
+      "organization_a_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c",
+      "organization_b_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-004",
+        "organization_b_external_id": "alternate-bidder-006",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 004 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 006 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 004",
+          "legal_key_b": "OFERTA ALTERNATIVA 006",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 004 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 006 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "c94126e9-d14b-5df9-924e-31b7b443a88f",
+      "organization_a_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "organization_b_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.601504,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-rio",
+        "organization_b_external_id": "supplier-sur",
+        "pair": {
+          "alias_a": "OBRAS DEL RIO SRL",
+          "alias_b": "CAMINOS DEL SUR S.A.",
+          "character_similarity": 0.571429,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OBRAS DEL RIO",
+          "legal_key_b": "CAMINOS DEL SUR",
+          "location_similarity": 0.947368,
+          "normalized_a": "OBRAS DEL RIO SRL",
+          "normalized_b": "CAMINOS DEL SUR S A",
+          "token_similarity": 0.571429
+        },
+        "reasons": [
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "cd3da345-9f3e-58f6-aa1d-8a7b0b8f7ed1",
+      "organization_a_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "organization_b_id": "842097f6-cdab-5b59-9aac-2388abc8a19c",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.640762,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-abc-a",
+        "organization_b_external_id": "supplier-consulting",
+        "pair": {
+          "alias_a": "ABC CONSTRUCCIONES S.A.",
+          "alias_b": "ABC CONSULTORIA S.A.",
+          "character_similarity": 0.666667,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "ABC CONSTRUCCIONES",
+          "legal_key_b": "ABC CONSULTORIA",
+          "location_similarity": 0.342857,
+          "normalized_a": "ABC CONSTRUCCIONES S A",
+          "normalized_b": "ABC CONSULTORIA S A",
+          "token_similarity": 0.666667
+        },
+        "reasons": []
+      },
+      "id": "d511dc73-bb54-5447-8913-30325b99c773",
+      "organization_a_id": "042e02ea-061a-5020-acb1-0aac19aa43f0",
+      "organization_b_id": "b359a1b9-b31a-534a-9204-efcf3ab24e54",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 1.0,
+      "decision": "auto_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-abc-a",
+        "organization_b_external_id": "supplier-abc-b",
+        "pair": {
+          "alias_a": "ABC CONSTRUCCIONES S.A.",
+          "alias_b": "ABC CONSTRUCCIONES SA",
+          "character_similarity": 1.0,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "ABC CONSTRUCCIONES",
+          "legal_key_b": "ABC CONSTRUCCIONES",
+          "location_similarity": 1.0,
+          "normalized_a": "ABC CONSTRUCCIONES S A",
+          "normalized_b": "ABC CONSTRUCCIONES SA",
+          "token_similarity": 1.0
+        },
+        "reasons": [
+          "LEGAL_NAME_EXACT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "d95fa346-fa46-5452-abc4-f51456c65452",
+      "organization_a_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "organization_b_id": "b359a1b9-b31a-534a-9204-efcf3ab24e54",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.45878,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "recurring-bidder-alpha",
+        "organization_b_external_id": "supplier-norte",
+        "pair": {
+          "alias_a": "CONSORCIO ALFA VIAL SA",
+          "alias_b": "VIAL NORTE LTDA.",
+          "character_similarity": 0.275862,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "CONSORCIO ALFA VIAL",
+          "legal_key_b": "VIAL NORTE",
+          "location_similarity": 0.590909,
+          "normalized_a": "CONSORCIO ALFA VIAL SA",
+          "normalized_b": "VIAL NORTE LTDA",
+          "token_similarity": 0.571429
+        },
+        "reasons": []
+      },
+      "id": "dc04f4e9-f844-5669-a886-f70c1f8d1331",
+      "organization_a_id": "1a82e614-7359-51a9-bfbb-3f57a3875732",
+      "organization_b_id": "3f578e9d-133c-5f01-ac4d-26c7fd7b332b",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-006",
+        "organization_b_external_id": "alternate-bidder-010",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 006 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 010 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 006",
+          "legal_key_b": "OFERTA ALTERNATIVA 010",
+          "location_similarity": 0.941176,
+          "normalized_a": "OFERTA ALTERNATIVA 006 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 010 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "e6a8f82f-74e1-5888-9338-88c6ecb89509",
+      "organization_a_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "organization_b_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.974394,
+      "decision": "manual_review",
+      "evidence": {
+        "organization_a_external_id": "supplier-east",
+        "organization_b_external_id": "supplier-west",
+        "pair": {
+          "alias_a": "CONSTRUCTORA DEL ESTE S.A.",
+          "alias_b": "CONSTRUCTORA DEL OESTE S.A.",
+          "character_similarity": 0.976744,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "CONSTRUCTORA DEL ESTE",
+          "legal_key_b": "CONSTRUCTORA DEL OESTE",
+          "location_similarity": 0.947368,
+          "normalized_a": "CONSTRUCTORA DEL ESTE S A",
+          "normalized_b": "CONSTRUCTORA DEL OESTE S A",
+          "token_similarity": 0.976744
+        },
+        "reasons": [
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "e6ecb088-f8e2-5ff4-ba2d-dfb1a41c8114",
+      "organization_a_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723",
+      "organization_b_id": "4191ab72-4464-5230-8d8c-9951b637e1f6",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "pending",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-005",
+        "organization_b_external_id": "alternate-bidder-006",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 005 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 006 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 005",
+          "legal_key_b": "OFERTA ALTERNATIVA 006",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 005 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 006 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "ebe4d059-83ee-59a7-b951-3379037bfab5",
+      "organization_a_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "organization_b_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-009",
+        "organization_b_external_id": "alternate-bidder-010",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 009 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 010 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 009",
+          "legal_key_b": "OFERTA ALTERNATIVA 010",
+          "location_similarity": 0.941176,
+          "normalized_a": "OFERTA ALTERNATIVA 009 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 010 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "f67d00b0-9047-5816-ac69-ccd48230325b",
+      "organization_a_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "organization_b_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.0,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "alternate-bidder-006",
+        "organization_b_external_id": "alternate-bidder-008",
+        "pair": {
+          "alias_a": "OFERTA ALTERNATIVA 006 S.R.L.",
+          "alias_b": "OFERTA ALTERNATIVA 008 S.R.L.",
+          "character_similarity": 0.954545,
+          "country_conflict": false,
+          "distinctive_token_conflict": true,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "OFERTA ALTERNATIVA 006",
+          "legal_key_b": "OFERTA ALTERNATIVA 008",
+          "location_similarity": 0.96,
+          "normalized_a": "OFERTA ALTERNATIVA 006 S R L",
+          "normalized_b": "OFERTA ALTERNATIVA 008 S R L",
+          "token_similarity": 0.954545
+        },
+        "reasons": [
+          "DISTINCTIVE_TOKEN_CONFLICT",
+          "TOKEN_SIMILARITY_HIGH",
+          "CHARACTER_SIMILARITY_HIGH",
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "f8d8ec25-d3bb-5bc6-b38d-428945abd455",
+      "organization_a_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "organization_b_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "confidence": 0.535789,
+      "decision": "no_match",
+      "evidence": {
+        "organization_a_external_id": "supplier-east",
+        "organization_b_external_id": "supplier-sur",
+        "pair": {
+          "alias_a": "CONSTRUCTORA DEL ESTE S.A.",
+          "alias_b": "CAMINOS DEL SUR S.A.",
+          "character_similarity": 0.5,
+          "country_conflict": false,
+          "distinctive_token_conflict": false,
+          "identifier_conflict": false,
+          "identifier_match": false,
+          "legal_key_a": "CONSTRUCTORA DEL ESTE",
+          "legal_key_b": "CAMINOS DEL SUR",
+          "location_similarity": 0.947368,
+          "normalized_a": "CONSTRUCTORA DEL ESTE S A",
+          "normalized_b": "CAMINOS DEL SUR S A",
+          "token_similarity": 0.5
+        },
+        "reasons": [
+          "LOCATION_SIMILARITY_HIGH"
+        ]
+      },
+      "id": "fbe3ce06-47a6-5807-a714-f4718585ed4d",
+      "organization_a_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723",
+      "organization_b_id": "842097f6-cdab-5b59-9aac-2388abc8a19c",
+      "pipeline_run_id": null,
+      "resolution_version": "entity-resolution-v1",
+      "review_status": "not_required",
+      "reviewed_at": null,
+      "reviewed_by": null
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

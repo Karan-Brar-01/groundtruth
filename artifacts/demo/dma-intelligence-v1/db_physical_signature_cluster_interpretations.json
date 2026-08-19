@@ -1,0 +1,100 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "rows": [
+    {
+      "cluster_id": "ef5255a9-19b5-5d87-9bd3-f2fb4fa34299",
+      "clustering_version": "physical-signature-kmeans-v1",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "comparison": "within-run cohort median",
+        "generated_after_clustering": true,
+        "member_project_ids": [
+          "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+          "5437c410-1733-5ed0-8135-d5aad5111b76"
+        ],
+        "preassigned_archetype": false,
+        "robust_standardized_centroid": {
+          "activity_duration_fraction": -1.0084333315785372,
+          "activity_magnitude": -3.621373006237441,
+          "change_during_execution": -6.528246961068269,
+          "first_activity_offset_norm": -1.1549499306106086,
+          "meaningful_change_fraction": 0.3372453797382976,
+          "peak_activity": 0.6213967346781457,
+          "post_completion_change": 0.0,
+          "pre_start_change": 8.0
+        },
+        "synthetic": true
+      },
+      "id": "a2c23263-adeb-500b-aedd-5efd3af20867",
+      "interpretation_version": "cluster-interpretation-v1",
+      "member_count": 2,
+      "summary": "pre-start change share is higher relative to the analyzed cohort; execution-window change share is lower relative to the analyzed cohort."
+    },
+    {
+      "cluster_id": "10fcb570-b820-5d89-9b3e-59f56d388bf6",
+      "clustering_version": "physical-signature-kmeans-v1",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "comparison": "within-run cohort median",
+        "generated_after_clustering": true,
+        "member_project_ids": [
+          "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+          "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+          "a6bfb333-6030-5479-af59-af23879b9efe",
+          "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+          "d390526a-5f70-5112-9552-ace15343b802",
+          "de5ad89b-495e-5338-935f-6615f984d1cb",
+          "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f"
+        ],
+        "preassigned_archetype": false,
+        "robust_standardized_centroid": {
+          "activity_duration_fraction": 0.276226633226674,
+          "activity_magnitude": 0.40056492042385505,
+          "change_during_execution": -0.14602867032342148,
+          "first_activity_offset_norm": 0.6969297866998871,
+          "meaningful_change_fraction": -5.551115123125783e-17,
+          "peak_activity": 0.9422082495978757,
+          "post_completion_change": 1.2211833905451135,
+          "pre_start_change": -0.20192141914223893
+        },
+        "synthetic": true
+      },
+      "id": "1936c8ac-0c35-5c32-8569-2a13d45c3fef",
+      "interpretation_version": "cluster-interpretation-v1",
+      "member_count": 7,
+      "summary": "post-completion change share is higher relative to the analyzed cohort; peak detected change is higher relative to the analyzed cohort."
+    },
+    {
+      "cluster_id": "67f82a73-01c1-5d6e-b0e2-28f5fbff8534",
+      "clustering_version": "physical-signature-kmeans-v1",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "comparison": "within-run cohort median",
+        "generated_after_clustering": true,
+        "member_project_ids": [
+          "468b55bd-082e-51e9-8342-35679d9b2dda",
+          "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+          "c38248f9-0bef-58de-8ffa-0632ad0a9d9c"
+        ],
+        "preassigned_archetype": false,
+        "robust_standardized_centroid": {
+          "activity_duration_fraction": -1.1139077754438895,
+          "activity_magnitude": -6.960676118102265,
+          "change_during_execution": 0.33834492219668966,
+          "first_activity_offset_norm": -0.4681397052074999,
+          "meaningful_change_fraction": -0.8993210126354603,
+          "peak_activity": -2.562933789653535,
+          "post_completion_change": 0.0,
+          "pre_start_change": 0.13751602103488958
+        },
+        "synthetic": true
+      },
+      "id": "08013f9a-8855-5c38-9e1f-94df0d56bbfd",
+      "interpretation_version": "cluster-interpretation-v1",
+      "member_count": 3,
+      "summary": "cumulative detected change is lower relative to the analyzed cohort; peak detected change is lower relative to the analyzed cohort."
+    }
+  ],
+  "scoring_version": "rgs-transparent-ensemble-v1",
+  "table": "groundtruth.physical_signature_cluster_interpretations"
+}

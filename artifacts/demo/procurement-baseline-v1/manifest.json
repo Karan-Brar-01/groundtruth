@@ -1,0 +1,22 @@
+{
+  "candidate_pairs": 32,
+  "computed_at": "2025-01-01T00:00:00+00:00",
+  "feature_version": "procurement-features-v1",
+  "files": [
+    "alias_clusters.json",
+    "db_organization_resolution_candidates.json",
+    "db_organization_resolution_clusters.json",
+    "db_organization_resolution_members.json",
+    "db_procurement_anomaly_baselines.json",
+    "db_procurement_features.json",
+    "feature_distributions.json",
+    "highest_baseline_procurement_outliers.json",
+    "unresolved_cases.json"
+  ],
+  "manual_review_count": 1,
+  "model_version": "procurement-baseline-v1",
+  "possible_pairs": 190,
+  "resolution_version": "entity-resolution-v1",
+  "rgs_calculated": false,
+  "synthetic": true
+}

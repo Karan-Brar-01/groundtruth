@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "feature": "contract_value",
+      "maximum": 5000000000.0,
+      "median": 135000000.0,
+      "minimum": 100000000.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 117500000.0,
+      "percentile_75": 162500000.0
+    },
+    {
+      "feature": "comparable_value_robust_z",
+      "maximum": 13.006198,
+      "median": 0.0,
+      "minimum": -1.077974,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": -0.49989,
+      "percentile_75": 0.668712
+    },
+    {
+      "feature": "tender_duration_days",
+      "maximum": 40.0,
+      "median": 32.5,
+      "minimum": 2.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 29.75,
+      "percentile_75": 35.25
+    },
+    {
+      "feature": "bidder_count",
+      "maximum": 2.0,
+      "median": 2.0,
+      "minimum": 1.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 2.0,
+      "percentile_75": 2.0
+    },
+    {
+      "feature": "single_bid",
+      "maximum": 1.0,
+      "median": 0.0,
+      "minimum": 0.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.0,
+      "percentile_75": 0.0
+    },
+    {
+      "feature": "repeated_supplier_rate",
+      "maximum": 1.0,
+      "median": 0.5,
+      "minimum": 0.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.0,
+      "percentile_75": 1.0
+    },
+    {
+      "feature": "supplier_agency_share",
+      "maximum": 0.375,
+      "median": 0.25,
+      "minimum": 0.125,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.125,
+      "percentile_75": 0.28125
+    },
+    {
+      "feature": "award_delay_days",
+      "maximum": 90.0,
+      "median": 5.0,
+      "minimum": 5.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 5.0,
+      "percentile_75": 5.0
+    },
+    {
+      "feature": "completion_delay_days",
+      "maximum": 300.0,
+      "median": 3.5,
+      "minimum": -2.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.75,
+      "percentile_75": 6.5
+    },
+    {
+      "feature": "amendment_count",
+      "maximum": 6.0,
+      "median": 0.0,
+      "minimum": 0.0,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.0,
+      "percentile_75": 0.0
+    },
+    {
+      "feature": "agency_supplier_hhi",
+      "maximum": 0.25,
+      "median": 0.21875,
+      "minimum": 0.21875,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.21875,
+      "percentile_75": 0.25
+    },
+    {
+      "feature": "agency_bidder_hhi",
+      "maximum": 0.142857,
+      "median": 0.102222,
+      "minimum": 0.102222,
+      "missing_count": 0,
+      "observed_count": 12,
+      "percentile_25": 0.102222,
+      "percentile_75": 0.142857
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

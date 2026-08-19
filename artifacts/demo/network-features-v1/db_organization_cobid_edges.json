@@ -1,0 +1,196 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "feature_version": "network-features-v1",
+  "pipeline_run_id": null,
+  "rows": [
+    {
+      "cluster_a_id": "19853e02-99b0-5f5a-baf7-bbb25159f297",
+      "cluster_b_id": "220445d2-5137-58e8-910c-c0a0c171f58e",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-010"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "144b0547-8fa4-5104-af55-369ed2b7242f",
+      "organization_a_id": "359bf016-0452-5c38-8a14-67f65346339d",
+      "organization_b_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85"
+      ],
+      "repeated_count": 0,
+      "tender_count": 1
+    },
+    {
+      "cluster_a_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+      "cluster_b_id": "8390c8df-fb6d-5c62-876c-7425cd05a599",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-001",
+          "analysis-demo-002"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "9d4ecf1b-1196-5ed2-bfe1-85caa764c024",
+      "organization_a_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "organization_b_id": "1a82e614-7359-51a9-bfbb-3f57a3875732",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+        "de5ad89b-495e-5338-935f-6615f984d1cb"
+      ],
+      "repeated_count": 1,
+      "tender_count": 2
+    },
+    {
+      "cluster_a_id": "3097c3e3-1e41-5fa0-a704-c47c20b93b36",
+      "cluster_b_id": "97da8a7e-f897-55a8-b367-bcf569907677",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-004"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "6f61fa73-72f8-591c-90ed-54f5aebde0c2",
+      "organization_a_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "organization_b_id": "042e02ea-061a-5020-acb1-0aac19aa43f0",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992"
+      ],
+      "repeated_count": 0,
+      "tender_count": 1
+    },
+    {
+      "cluster_a_id": "521041ae-283f-58cf-aa56-acc267af9fad",
+      "cluster_b_id": "ad3eddf6-eeba-51ef-9fe6-d04a19a48079",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-009"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "f1c8b8d1-9594-5430-95fc-ca27faf8d06d",
+      "organization_a_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "organization_b_id": "3f578e9d-133c-5f01-ac4d-26c7fd7b332b",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "14211aa3-6e5e-55e1-88c3-21fa2968f408"
+      ],
+      "repeated_count": 0,
+      "tender_count": 1
+    },
+    {
+      "cluster_a_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+      "cluster_b_id": "d950a4ec-c5ed-5a37-89c4-047acaa5de0f",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-007",
+          "analysis-demo-011"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "0324da8e-353c-5ba6-a7a4-2458411aa5d0",
+      "organization_a_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "organization_b_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+        "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f"
+      ],
+      "repeated_count": 1,
+      "tender_count": 2
+    },
+    {
+      "cluster_a_id": "74c3abec-1ec4-5d67-a9d0-a825569e7c27",
+      "cluster_b_id": "cef1a654-ce18-5045-9e2b-10a682043922",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-008"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "d0caa7d6-1541-5c8c-b82c-2e4cff95785b",
+      "organization_a_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "organization_b_id": "842097f6-cdab-5b59-9aac-2388abc8a19c",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "a6bfb333-6030-5479-af59-af23879b9efe"
+      ],
+      "repeated_count": 0,
+      "tender_count": 1
+    },
+    {
+      "cluster_a_id": "9a4c4c9e-f67f-5b6e-a011-7281fe314529",
+      "cluster_b_id": "d0ecc346-64d4-52f8-a385-359885099904",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-006"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "02cad162-40ea-58ab-93d8-2a6781c5244e",
+      "organization_a_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "organization_b_id": "4191ab72-4464-5230-8d8c-9951b637e1f6",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "c38248f9-0bef-58de-8ffa-0632ad0a9d9c"
+      ],
+      "repeated_count": 0,
+      "tender_count": 1
+    },
+    {
+      "cluster_a_id": "a2431829-b8ea-5725-b3a0-f2e140f02037",
+      "cluster_b_id": "b7b954f1-1fc6-5391-8884-dc0ebd264acf",
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "measure": "same_tender_appearance_count",
+        "pair_generated_within_each_tender": true,
+        "project_external_source_ids": [
+          "analysis-demo-005"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "5b667712-5444-59c6-93ad-ac8789479ad4",
+      "organization_a_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723",
+      "organization_b_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "pipeline_run_id": null,
+      "project_ids": [
+        "d390526a-5f70-5112-9552-ace15343b802"
+      ],
+      "repeated_count": 0,
+      "tender_count": 1
+    }
+  ],
+  "table": "groundtruth.organization_cobid_edges"
+}

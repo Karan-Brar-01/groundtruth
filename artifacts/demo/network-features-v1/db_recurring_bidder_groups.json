@@ -1,0 +1,58 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "feature_version": "network-features-v1",
+  "pipeline_run_id": null,
+  "rows": [
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "criterion": "connected_by_repeated_same_tender_appearances",
+        "edge_ids": [
+          "9d4ecf1b-1196-5ed2-bfe1-85caa764c024"
+        ],
+        "minimum_tenders": 2,
+        "project_external_source_ids": [
+          "analysis-demo-001",
+          "analysis-demo-002"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "e8e4dd16-53d8-5197-b1d7-f482747e05b9",
+      "member_count": 2,
+      "pipeline_run_id": null,
+      "project_ids": [
+        "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+        "de5ad89b-495e-5338-935f-6615f984d1cb"
+      ],
+      "repeated_edge_count": 1,
+      "tender_count": 2
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "criterion": "connected_by_repeated_same_tender_appearances",
+        "edge_ids": [
+          "0324da8e-353c-5ba6-a7a4-2458411aa5d0"
+        ],
+        "minimum_tenders": 2,
+        "project_external_source_ids": [
+          "analysis-demo-007",
+          "analysis-demo-011"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "1f9ffdd2-9373-541d-ada3-9e60626ba273",
+      "member_count": 2,
+      "pipeline_run_id": null,
+      "project_ids": [
+        "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+        "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f"
+      ],
+      "repeated_edge_count": 1,
+      "tender_count": 2
+    }
+  ],
+  "table": "groundtruth.recurring_bidder_groups"
+}

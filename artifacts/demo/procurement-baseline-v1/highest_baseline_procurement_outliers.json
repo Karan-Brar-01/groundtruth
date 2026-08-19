@@ -1,0 +1,103 @@
+{
+  "rows": [
+    {
+      "baseline_outlier_score": 1.0,
+      "external_source_id": "analysis-demo-012",
+      "isolation_forest_score": 1.0,
+      "reasons": [
+        "ROBUST_OUTLIER:completion_delay_days",
+        "ROBUST_OUTLIER:comparable_value_robust_z",
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ISOLATION_FOREST_HIGH"
+      ],
+      "robust_score": 1.0
+    },
+    {
+      "baseline_outlier_score": 0.919804,
+      "external_source_id": "analysis-demo-003",
+      "isolation_forest_score": 0.909091,
+      "reasons": [
+        "ROBUST_OUTLIER:bidder_count",
+        "ROBUST_OUTLIER:single_bid",
+        "ISOLATION_FOREST_HIGH"
+      ],
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.87435,
+      "external_source_id": "analysis-demo-011",
+      "isolation_forest_score": 0.818182,
+      "reasons": [
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ROBUST_OUTLIER:agency_supplier_hhi"
+      ],
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.828895,
+      "external_source_id": "analysis-demo-010",
+      "isolation_forest_score": 0.727273,
+      "reasons": [
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ROBUST_OUTLIER:agency_supplier_hhi"
+      ],
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.78344,
+      "external_source_id": "analysis-demo-009",
+      "isolation_forest_score": 0.636364,
+      "reasons": [
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ROBUST_OUTLIER:agency_supplier_hhi"
+      ],
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.487715,
+      "external_source_id": "analysis-demo-005",
+      "isolation_forest_score": 0.545455,
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_score": 0.429975
+    },
+    {
+      "baseline_outlier_score": 0.378198,
+      "external_source_id": "analysis-demo-001",
+      "isolation_forest_score": 0.454545,
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_score": 0.301852
+    },
+    {
+      "baseline_outlier_score": 0.290444,
+      "external_source_id": "analysis-demo-002",
+      "isolation_forest_score": 0.363636,
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_score": 0.217252
+    },
+    {
+      "baseline_outlier_score": 0.251724,
+      "external_source_id": "analysis-demo-008",
+      "isolation_forest_score": 0.272727,
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_score": 0.230721
+    },
+    {
+      "baseline_outlier_score": 0.214355,
+      "external_source_id": "analysis-demo-006",
+      "isolation_forest_score": 0.090909,
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_score": 0.337801
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

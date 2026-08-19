@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-01-15T00:00:00.000Z",
+  "synthetic": true,
+  "country": "Paraguay",
+  "projects": [
+    {
+      "id": "demo-py-001",
+      "name": "Ruta vecinal San Pedro — Tramo Norte",
+      "department": "San Pedro",
+      "contractor": "Consorcio Camino Claro",
+      "contractValueUsd": 1840000,
+      "rgs": 18,
+      "status": "low-review-priority",
+      "pattern": "low-risk",
+      "coordinates": [-56.91, -24.09],
+      "components": {"procurement": 18, "network": 14, "temporal": 22, "physical": 20, "spatial": 10},
+      "reason": "Administrative and synthetic physical timelines are broadly aligned."
+    },
+    {
+      "id": "demo-py-002",
+      "name": "Mejoramiento vial Caaguazú — Lote 4",
+      "department": "Caaguazú",
+      "contractor": "Vías del Este S.A.",
+      "contractValueUsd": 3260000,
+      "rgs": 57,
+      "status": "review",
+      "pattern": "procurement-anomaly",
+      "coordinates": [-55.98, -25.46],
+      "components": {"procurement": 84, "network": 39, "temporal": 36, "physical": 31, "spatial": 20},
+      "reason": "The synthetic tender has one bidder and a short award window relative to peers."
+    },
+    {
+      "id": "demo-py-003",
+      "name": "Acceso rural Cordillera — Paquete B",
+      "department": "Cordillera",
+      "contractor": "Infraestructura Guaraní S.A.",
+      "contractValueUsd": 2910000,
+      "rgs": 63,
+      "status": "review",
+      "pattern": "network-anomaly",
+      "coordinates": [-57.02, -25.31],
+      "components": {"procurement": 48, "network": 91, "temporal": 34, "physical": 29, "spatial": 27},
+      "reason": "A recurring synthetic bidder group appears unusually often around this supplier."
+    },
+    {
+      "id": "demo-py-004",
+      "name": "Corredor productivo Itapúa — Sector 7",
+      "department": "Itapúa",
+      "contractor": "Obras del Paraná S.A.",
+      "contractValueUsd": 4720000,
+      "rgs": 71,
+      "status": "high-priority-review",
+      "pattern": "temporal-anomaly",
+      "coordinates": [-55.81, -27.08],
+      "components": {"procurement": 41, "network": 33, "temporal": 94, "physical": 79, "spatial": 31},
+      "reason": "Synthetic physical activity begins well after the declared execution window."
+    },
+    {
+      "id": "demo-py-005",
+      "name": "Rehabilitación vial Boquerón — Km 80–126",
+      "department": "Boquerón",
+      "contractor": "Chaco Ingeniería S.A.",
+      "contractValueUsd": 6980000,
+      "rgs": 76,
+      "status": "high-priority-review",
+      "pattern": "satellite-mismatch",
+      "coordinates": [-60.77, -22.63],
+      "components": {"procurement": 37, "network": 28, "temporal": 86, "physical": 96, "spatial": 19},
+      "reason": "Synthetic observations show little detectable change during declared execution."
+    },
+    {
+      "id": "demo-py-006",
+      "name": "Circunvalación Central — Contrato Este",
+      "department": "Central",
+      "contractor": "Red Vial Metropolitana",
+      "contractValueUsd": 8150000,
+      "rgs": 68,
+      "status": "review",
+      "pattern": "geographic-overlap",
+      "coordinates": [-57.45, -25.32],
+      "components": {"procurement": 46, "network": 52, "temporal": 51, "physical": 44, "spatial": 95},
+      "reason": "The synthetic footprint substantially overlaps a similar nearby contract."
+    },
+    {
+      "id": "demo-py-007",
+      "name": "Ruta estratégica Alto Paraná — Tramo 12",
+      "department": "Alto Paraná",
+      "contractor": "Consorcio Horizonte Vial",
+      "contractValueUsd": 9420000,
+      "rgs": 89,
+      "status": "high-priority-review",
+      "pattern": "multi-view-high-rgs",
+      "coordinates": [-54.74, -25.48],
+      "components": {"procurement": 82, "network": 77, "temporal": 93, "physical": 91, "spatial": 69},
+      "reason": "Multiple synthetic evidence streams diverge and warrant high-priority review."
+    }
+  ]
+}
+

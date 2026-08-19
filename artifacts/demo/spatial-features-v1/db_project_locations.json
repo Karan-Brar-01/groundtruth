@@ -1,0 +1,53 @@
+{
+  "computed_at": "2026-08-19 13:33:38.953757+00:00",
+  "feature_version": "spatial-features-v1",
+  "rows": [
+    {
+      "administrative_area": null,
+      "confidence": "HIGH",
+      "data_source_id": null,
+      "external_source_id": "demo-location-001",
+      "id": "98a9bda5-4d1f-58ba-9675-dd08871f1b8d",
+      "is_primary": true,
+      "location": "SRID=4326;POINT (-56.91 -24.09)",
+      "location_method": "source_gps",
+      "pipeline_run_id": null,
+      "project_id": "a547e46c-60bd-5c20-9f62-5f8f04ee8ebe",
+      "provenance": {
+        "confidence_rule": "method:source_gps",
+        "feature_index": 0,
+        "provider_key": "demo-project-geometry",
+        "resolution_version": "location-resolution-v1",
+        "source_url": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/project-geometries.json",
+        "synthetic": true,
+        "text_geocoding_performed": false
+      },
+      "textual_location": "Synthetic surveyed point near San Pedro",
+      "validation_status": "validated"
+    },
+    {
+      "administrative_area": null,
+      "confidence": "HIGH",
+      "data_source_id": null,
+      "external_source_id": "demo-location-005",
+      "id": "abac2398-754e-5083-89a3-719c695fca40",
+      "is_primary": true,
+      "location": "SRID=4326;POINT (-56.905 -24.085)",
+      "location_method": "source_gps",
+      "pipeline_run_id": null,
+      "project_id": "bfd5f18d-77e9-55eb-88bf-8359f52e2815",
+      "provenance": {
+        "confidence_rule": "method:source_gps",
+        "feature_index": 4,
+        "provider_key": "demo-project-geometry",
+        "resolution_version": "location-resolution-v1",
+        "source_url": "file:///Users/karanpreetsingh/Documents/projects/GroundTruth/fixtures/demo/project-geometries.json",
+        "synthetic": true,
+        "text_geocoding_performed": false
+      },
+      "textual_location": "Synthetic nearby project point",
+      "validation_status": "validated"
+    }
+  ],
+  "table": "groundtruth.project_locations"
+}

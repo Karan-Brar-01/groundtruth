@@ -1,0 +1,577 @@
+{
+  "rows": [
+    {
+      "baseline_outlier_score": 0.378198,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "09bb779b-a4fb-5ac8-8eeb-06504ab62d55",
+      "isolation_forest_raw_score": 0.458297,
+      "isolation_forest_score": 0.454545,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": -1.077974,
+        "completion_delay_days": -0.786906,
+        "repeated_supplier_rate": 0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": 0.674491,
+        "tender_duration_days": -0.562076
+      },
+      "robust_score": 0.301852
+    },
+    {
+      "baseline_outlier_score": 0.290444,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "6ee42f10-de42-5496-88b2-34804c384ec5",
+      "isolation_forest_raw_score": 0.445391,
+      "isolation_forest_score": 0.363636,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": -0.734835,
+        "completion_delay_days": -0.112415,
+        "repeated_supplier_rate": 0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": 0.674491,
+        "tender_duration_days": -0.112415
+      },
+      "robust_score": 0.217252
+    },
+    {
+      "baseline_outlier_score": 0.919804,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "b3371061-5b44-5631-9234-08ead1de2bb0",
+      "isolation_forest_raw_score": 0.590506,
+      "isolation_forest_score": 0.909091,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "5437c410-1733-5ed0-8135-d5aad5111b76",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "ROBUST_OUTLIER:bidder_count",
+        "ROBUST_OUTLIER:single_bid",
+        "ISOLATION_FOREST_HIGH"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": -8.0,
+        "comparable_value_robust_z": -0.902318,
+        "completion_delay_days": -1.236566,
+        "repeated_supplier_rate": 0.674491,
+        "single_bid": 8.0,
+        "supplier_agency_share": 0.674491,
+        "tender_duration_days": -1.011736
+      },
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.100674,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "1b285fb1-f94b-5230-ab40-cc24cba39c9b",
+      "isolation_forest_raw_score": 0.420801,
+      "isolation_forest_score": 0.0,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": -0.421575,
+        "completion_delay_days": 0.337245,
+        "repeated_supplier_rate": -0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": -0.674491,
+        "tender_duration_days": 0.562076
+      },
+      "robust_score": 0.201348
+    },
+    {
+      "baseline_outlier_score": 0.487715,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "b75794e1-296a-5096-9ac6-5feaa0846916",
+      "isolation_forest_raw_score": 0.463713,
+      "isolation_forest_score": 0.545455,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": -0.274606,
+        "completion_delay_days": 1.011736,
+        "repeated_supplier_rate": -0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": -0.674491,
+        "tender_duration_days": 1.686227
+      },
+      "robust_score": 0.429975
+    },
+    {
+      "baseline_outlier_score": 0.214355,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "33dd4335-b9e4-547e-807b-6c0ddb5afc1c",
+      "isolation_forest_raw_score": 0.428729,
+      "isolation_forest_score": 0.090909,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": -0.133403,
+        "completion_delay_days": -0.786906,
+        "repeated_supplier_rate": -0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": -0.674491,
+        "tender_duration_days": 1.236566
+      },
+      "robust_score": 0.337801
+    },
+    {
+      "baseline_outlier_score": 0.191583,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "ef9c39e7-743e-5b68-9542-8d5c0574caf0",
+      "isolation_forest_raw_score": 0.432307,
+      "isolation_forest_score": 0.181818,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": 0.133403,
+        "completion_delay_days": 0.112415,
+        "repeated_supplier_rate": 0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": -0.674491,
+        "tender_duration_days": -0.337245
+      },
+      "robust_score": 0.201348
+    },
+    {
+      "baseline_outlier_score": 0.251724,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "b0411592-78d3-5875-8683-3c005b714162",
+      "isolation_forest_raw_score": 0.440089,
+      "isolation_forest_score": 0.272727,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "NO_STRONG_BASELINE_SIGNAL"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 0.0,
+        "agency_supplier_hhi": 0.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": 0.381793,
+        "completion_delay_days": -0.337245,
+        "repeated_supplier_rate": -0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": -0.674491,
+        "tender_duration_days": -0.786906
+      },
+      "robust_score": 0.230721
+    },
+    {
+      "baseline_outlier_score": 0.78344,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "67b3586d-f835-5d6e-8a17-5620dbe8d1f1",
+      "isolation_forest_raw_score": 0.480548,
+      "isolation_forest_score": 0.636364,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ROBUST_OUTLIER:agency_supplier_hhi"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 8.0,
+        "agency_supplier_hhi": 8.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": 0.614146,
+        "completion_delay_days": 0.562076,
+        "repeated_supplier_rate": -0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": 0.0,
+        "tender_duration_days": 0.112415
+      },
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.828895,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "517824ef-f268-56b3-afe1-947190a25ad9",
+      "isolation_forest_raw_score": 0.49681,
+      "isolation_forest_score": 0.727273,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ROBUST_OUTLIER:agency_supplier_hhi"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 8.0,
+        "agency_supplier_hhi": 8.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": 0.832409,
+        "completion_delay_days": -0.562076,
+        "repeated_supplier_rate": -0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": 0.0,
+        "tender_duration_days": 0.786906
+      },
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 0.87435,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "d7d77d9f-a415-53ca-ac65-889fa9971166",
+      "isolation_forest_raw_score": 0.516266,
+      "isolation_forest_score": 0.818182,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ROBUST_OUTLIER:agency_supplier_hhi"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 8.0,
+        "agency_supplier_hhi": 8.0,
+        "amendment_count": 0.0,
+        "award_delay_days": 0.0,
+        "bidder_count": 0.0,
+        "comparable_value_robust_z": 1.038192,
+        "completion_delay_days": 1.461397,
+        "repeated_supplier_rate": 0.674491,
+        "single_bid": 0.0,
+        "supplier_agency_share": 0.0,
+        "tender_duration_days": 0.337245
+      },
+      "robust_score": 0.930517
+    },
+    {
+      "baseline_outlier_score": 1.0,
+      "computed_at": "2025-01-01T00:00:00+00:00",
+      "feature_version": "procurement-features-v1",
+      "id": "81079fbf-fd15-51ce-8e0b-279d23fae273",
+      "isolation_forest_raw_score": 0.738555,
+      "isolation_forest_score": 1.0,
+      "model_features": [
+        "comparable_value_robust_z",
+        "tender_duration_days",
+        "bidder_count",
+        "single_bid",
+        "repeated_supplier_rate",
+        "supplier_agency_share",
+        "award_delay_days",
+        "completion_delay_days",
+        "amendment_count",
+        "agency_supplier_hhi",
+        "agency_bidder_hhi"
+      ],
+      "model_version": "procurement-baseline-v1",
+      "pipeline_run_id": null,
+      "project_id": "468b55bd-082e-51e9-8342-35679d9b2dda",
+      "provenance": {
+        "algorithm": "robust_max_abs_z_plus_isolation_forest",
+        "estimators": 200,
+        "random_state": 1729,
+        "rgs_component": false
+      },
+      "reasons": [
+        "ROBUST_OUTLIER:completion_delay_days",
+        "ROBUST_OUTLIER:comparable_value_robust_z",
+        "ROBUST_OUTLIER:agency_bidder_hhi",
+        "ISOLATION_FOREST_HIGH"
+      ],
+      "robust_feature_z": {
+        "agency_bidder_hhi": 8.0,
+        "agency_supplier_hhi": 8.0,
+        "amendment_count": 8.0,
+        "award_delay_days": 8.0,
+        "bidder_count": -8.0,
+        "comparable_value_robust_z": 13.006203,
+        "completion_delay_days": 66.66217,
+        "repeated_supplier_rate": 0.674491,
+        "single_bid": 8.0,
+        "supplier_agency_share": 0.0,
+        "tender_duration_days": -6.857323
+      },
+      "robust_score": 1.0
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

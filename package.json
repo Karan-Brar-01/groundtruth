@@ -1,0 +1,32 @@
+{
+  "name": "groundtruth",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.28.1",
+  "engines": {
+    "node": ">=20.9.0",
+    "pnpm": ">=10 <11"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @groundtruth/web dev",
+    "build": "pnpm --filter @groundtruth/web build",
+    "lint": "pnpm lint:web && pnpm lint:analytics",
+    "lint:web": "pnpm --filter @groundtruth/web lint",
+    "lint:analytics": "uv --cache-dir .cache/uv run --project packages/analytics ruff check packages/analytics",
+    "typecheck": "pnpm typecheck:web && pnpm typecheck:analytics",
+    "typecheck:web": "pnpm --filter @groundtruth/web typecheck",
+    "typecheck:analytics": "uv --cache-dir .cache/uv run --project packages/analytics mypy packages/analytics/src packages/analytics/tests",
+    "test": "pnpm test:web && pnpm test:analytics",
+    "test:web": "pnpm --filter @groundtruth/web test",
+    "test:analytics": "uv --cache-dir .cache/uv run --project packages/analytics pytest packages/analytics/tests",
+    "demo-data": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics demo-summary",
+    "procurement": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics procurement",
+    "analyze:procurement": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics analyze-procurement",
+    "analyze:network": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics analyze-network",
+    "analyze:spatial": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics analyze-spatial",
+    "analyze:satellite": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics analyze-satellite",
+    "analyze:dma": "uv --cache-dir .cache/uv run --project packages/analytics groundtruth-analytics analyze-dma",
+    "security:bundle": "node scripts/verify-browser-bundle.mjs",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "feature_version": "network-features-v1",
+  "pipeline_run_id": null,
+  "rows": [
+    {
+      "evidence": {
+        "label": "ABC CONSTRUCCIONES SA",
+        "role": "observed_bidder",
+        "synthetic": true
+      },
+      "group_id": "e8e4dd16-53d8-5197-b1d7-f482747e05b9",
+      "id": "2c2b0a35-804c-5347-bdb0-f74b338eddc2",
+      "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "weighted_degree_within_group": 2.0
+    },
+    {
+      "evidence": {
+        "label": "CONSORCIO ALFA VIAL SA",
+        "role": "observed_bidder",
+        "synthetic": true
+      },
+      "group_id": "e8e4dd16-53d8-5197-b1d7-f482747e05b9",
+      "id": "cd4a8d02-619d-5403-b2d7-a462464fd1e7",
+      "organization_cluster_id": "8390c8df-fb6d-5c62-876c-7425cd05a599",
+      "organization_id": "1a82e614-7359-51a9-bfbb-3f57a3875732",
+      "weighted_degree_within_group": 2.0
+    },
+    {
+      "evidence": {
+        "label": "OBRAS DEL RIO SRL",
+        "role": "observed_bidder",
+        "synthetic": true
+      },
+      "group_id": "1f9ffdd2-9373-541d-ada3-9e60626ba273",
+      "id": "eb2f6963-fce5-5fca-b812-4be4cbb8b593",
+      "organization_cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "weighted_degree_within_group": 2.0
+    },
+    {
+      "evidence": {
+        "label": "SOCIEDAD RIO PARAGUAY SA",
+        "role": "observed_bidder",
+        "synthetic": true
+      },
+      "group_id": "1f9ffdd2-9373-541d-ada3-9e60626ba273",
+      "id": "5ca84d75-59bd-56f3-ae5f-ea00c7150757",
+      "organization_cluster_id": "d950a4ec-c5ed-5a37-89c4-047acaa5de0f",
+      "organization_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25",
+      "weighted_degree_within_group": 2.0
+    }
+  ],
+  "table": "groundtruth.recurring_bidder_group_members"
+}

@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "candidate_id": "e6ecb088-f8e2-5ff4-ba2d-dfb1a41c8114",
+      "confidence": 0.974394,
+      "decision": "manual_review",
+      "evidence": {
+        "alias_a": "CONSTRUCTORA DEL ESTE S.A.",
+        "alias_b": "CONSTRUCTORA DEL OESTE S.A.",
+        "character_similarity": 0.976744,
+        "country_conflict": false,
+        "distinctive_token_conflict": false,
+        "identifier_conflict": false,
+        "identifier_match": false,
+        "legal_key_a": "CONSTRUCTORA DEL ESTE",
+        "legal_key_b": "CONSTRUCTORA DEL OESTE",
+        "location_similarity": 0.947368,
+        "normalized_a": "CONSTRUCTORA DEL ESTE S A",
+        "normalized_b": "CONSTRUCTORA DEL OESTE S A",
+        "token_similarity": 0.976744
+      },
+      "organization_a_external_id": "supplier-east",
+      "organization_b_external_id": "supplier-west",
+      "reasons": [
+        "TOKEN_SIMILARITY_HIGH",
+        "CHARACTER_SIMILARITY_HIGH",
+        "LOCATION_SIMILARITY_HIGH"
+      ]
+    }
+  ],
+  "version": "procurement-baseline-v1"
+}

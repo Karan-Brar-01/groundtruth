@@ -1,0 +1,14 @@
+{
+  "betweenness_computed": false,
+  "cobid_edge_count": 8,
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "feature_version": "network-features-v1",
+  "interpretation": "Descriptive relationship evidence for human review; repeated appearances alone do not establish improper conduct.",
+  "organization_project_edge_count": 46,
+  "recurring_group_count": 2,
+  "repeated_cobid_edge_count": 2,
+  "resolution_version": "entity-resolution-v1",
+  "rgs_calculated": false,
+  "synthetic": true,
+  "tender_local_pair_count": 10
+}

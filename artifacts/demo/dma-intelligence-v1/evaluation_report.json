@@ -1,0 +1,147 @@
+{
+  "ablation": {
+    "network": {
+      "mean_absolute_score_delta": 3.3263135879712364,
+      "top_k_overlap": 1.0,
+      "top_project_after_ablation": "analysis-demo-009"
+    },
+    "physical": {
+      "mean_absolute_score_delta": 6.3385365555735556,
+      "top_k_overlap": 0.8,
+      "top_project_after_ablation": "analysis-demo-009"
+    },
+    "procurement": {
+      "mean_absolute_score_delta": 7.193415406928832,
+      "top_k_overlap": 0.4,
+      "top_project_after_ablation": "analysis-demo-009"
+    },
+    "spatial": {
+      "mean_absolute_score_delta": 1.746314128604425,
+      "top_k_overlap": 1.0,
+      "top_project_after_ablation": "analysis-demo-009"
+    },
+    "temporal": {
+      "mean_absolute_score_delta": 7.450251778434564,
+      "top_k_overlap": 0.8,
+      "top_project_after_ablation": "analysis-demo-012"
+    }
+  },
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "evaluation_version": "dma-evaluation-v1",
+  "not_fraud_probability": true,
+  "project_count": 12,
+  "score_distribution": {
+    "maximum": 80.10321207386528,
+    "median": 48.84269145846132,
+    "minimum": 29.095732828282827,
+    "percentile_25": 42.31970542929293,
+    "percentile_75": 61.68638798389163
+  },
+  "scoring_version": "rgs-transparent-ensemble-v1",
+  "synthetic": true,
+  "synthetic_anomaly_injection_recovery": {
+    "baseline_rank": 10,
+    "ground_truth_scope": "synthetic evaluation injection only",
+    "injected_rank": 3,
+    "injection": "pre_start_spectral_shift",
+    "rank_improvement": 7,
+    "recovered_in_top_k": true,
+    "target_project_external_source_id": "analysis-demo-002"
+  },
+  "top_k": [
+    {
+      "available_components": 4,
+      "component_scores": {
+        "network": 75.0,
+        "physical": 79.27463289783566,
+        "procurement": 78.34400000000001,
+        "spatial": 0.0,
+        "temporal": 85.75293056807935
+      },
+      "explanation_codes": [
+        "TEMPORAL_PRE_START_CHANGE",
+        "PHYSICAL_SHORT_INTENSE_ACTIVITY",
+        "PROCUREMENT_BASELINE_OUTLIER",
+        "MULTI_VIEW_EVIDENCE_ELEVATED",
+        "NETWORK_AGENCY_CONCENTRATION_HIGH"
+      ],
+      "project_external_source_id": "analysis-demo-009",
+      "rank": 1,
+      "rgs": 80.10321207386528
+    },
+    {
+      "available_components": 5,
+      "component_scores": {
+        "network": 56.25,
+        "physical": 56.84780491463957,
+        "procurement": 91.98039999999999,
+        "spatial": 95.0,
+        "temporal": 65.79400620048227
+      },
+      "explanation_codes": [
+        "SPATIAL_NEAR_DUPLICATE_FOOTPRINT",
+        "MULTI_VIEW_EVIDENCE_ELEVATED",
+        "PROCUREMENT_BASELINE_OUTLIER",
+        "TEMPORAL_PRE_START_CHANGE"
+      ],
+      "project_external_source_id": "analysis-demo-003",
+      "rank": 2,
+      "rgs": 71.59305277878046
+    },
+    {
+      "available_components": 4,
+      "component_scores": {
+        "network": 56.25,
+        "physical": 97.97418675164823,
+        "procurement": 100.0,
+        "spatial": 0.0,
+        "temporal": 0.0
+      },
+      "explanation_codes": [
+        "PROCUREMENT_BASELINE_OUTLIER",
+        "MULTI_VIEW_EVIDENCE_ELEVATED",
+        "PHYSICAL_LOW_DETECTABLE_ACTIVITY"
+      ],
+      "project_external_source_id": "analysis-demo-012",
+      "rank": 3,
+      "rgs": 64.36782965323562
+    },
+    {
+      "available_components": 4,
+      "component_scores": {
+        "network": 75.0,
+        "physical": 80.35491065023618,
+        "procurement": 82.8895,
+        "spatial": 0.0,
+        "temporal": 10.60885608856089
+      },
+      "explanation_codes": [
+        "PROCUREMENT_BASELINE_OUTLIER",
+        "PHYSICAL_EVIDENCE_ELEVATED",
+        "MULTI_VIEW_EVIDENCE_ELEVATED",
+        "NETWORK_AGENCY_CONCENTRATION_HIGH"
+      ],
+      "project_external_source_id": "analysis-demo-010",
+      "rank": 4,
+      "rgs": 60.7925740941103
+    },
+    {
+      "available_components": 5,
+      "component_scores": {
+        "network": 75.0,
+        "physical": 70.0,
+        "procurement": 48.7715,
+        "spatial": 10.0,
+        "temporal": 42.5
+      },
+      "explanation_codes": [
+        "NETWORK_AGENCY_CONCENTRATION_HIGH",
+        "MULTI_VIEW_EVIDENCE_ELEVATED",
+        "PHYSICAL_SHORT_INTENSE_ACTIVITY"
+      ],
+      "project_external_source_id": "analysis-demo-005",
+      "rank": 5,
+      "rgs": 52.567875
+    }
+  ]
+}

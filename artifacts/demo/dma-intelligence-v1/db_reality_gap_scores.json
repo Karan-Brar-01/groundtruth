@@ -1,0 +1,427 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "rows": [
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "c818fbf0-86d6-5d30-899e-db19629324a5",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "provenance": {
+        "available_components": 4,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-009",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 80.10321207386528,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "024dea88-444c-507b-8aeb-db796bf0cf24",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "provenance": {
+        "available_components": 5,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-001",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 29.095732828282827,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "5e088849-1d08-5713-a02f-450892340f77",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "468b55bd-082e-51e9-8342-35679d9b2dda",
+      "provenance": {
+        "available_components": 4,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-012",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 64.36782965323562,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "73752e36-650e-5bc7-954f-b996be983bf8",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "provenance": {
+        "available_components": 4,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-010",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 60.7925740941103,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "1d5a3d8e-0115-500c-9c40-677222a84355",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "5437c410-1733-5ed0-8135-d5aad5111b76",
+      "provenance": {
+        "available_components": 5,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-003",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 71.59305277878046,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "63ac5b91-49ab-5495-bbd0-b7bc7c9bb858",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "provenance": {
+        "available_components": 5,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-004",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 44.18099141414142,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "5a2a2473-3c1e-5676-ac12-a380ea53588a",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "provenance": {
+        "available_components": 4,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-008",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 46.882204264870936,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "143ca135-5562-5b18-a226-20d270d4382e",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "provenance": {
+        "available_components": 5,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-006",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 50.551790271335555,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "5fea2a56-6122-5de1-9818-94baa128ce45",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "provenance": {
+        "available_components": 4,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-007",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 32.10810467097006,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "efcd8ab8-5792-5bee-9080-6c4bbd67b6ff",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "provenance": {
+        "available_components": 5,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-005",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 52.567875,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "90b4c970-e839-5102-b5e8-18f4bc8229a3",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "provenance": {
+        "available_components": 5,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-002",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 36.73584747474747,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    },
+    {
+      "calculated_at": "2025-01-01 00:00:00+00:00",
+      "id": "a0ef04f1-9edd-52fd-9ced-81bba9bb6240",
+      "is_current": true,
+      "methodology": {
+        "component_weights": {
+          "network": 0.15,
+          "physical": 0.25,
+          "procurement": 0.25,
+          "spatial": 0.1,
+          "temporal": 0.25
+        },
+        "ensemble": "weighted_arithmetic_mean",
+        "minimum_available_components": 3,
+        "missing_data_policy": "renormalize_observed_views",
+        "not_fraud_probability": true,
+        "score_range": [
+          0,
+          100
+        ]
+      },
+      "pipeline_run_id": null,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "provenance": {
+        "available_components": 4,
+        "deterministic": true,
+        "explanation_version": "rgs-explanations-v1",
+        "project_external_source_id": "analysis-demo-011",
+        "purpose": "high-priority review ranking",
+        "scoring_version": "rgs-transparent-ensemble-v1",
+        "synthetic": true
+      },
+      "score": 47.13359264558707,
+      "scoring_version": "rgs-transparent-ensemble-v1"
+    }
+  ],
+  "scoring_version": "rgs-transparent-ensemble-v1",
+  "table": "groundtruth.reality_gap_scores"
+}

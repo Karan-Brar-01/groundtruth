@@ -1,0 +1,974 @@
+{
+  "computed_at": "2025-01-01 00:00:00+00:00",
+  "feature_version": "network-features-v1",
+  "pipeline_run_id": null,
+  "rows": [
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "19853e02-99b0-5f5a-baf7-bbb25159f297",
+        "project_external_source_id": "analysis-demo-010",
+        "source_ids": [
+          "award-010"
+        ],
+        "source_payload_hashes": [
+          "248fca27aa9081717285dbcead65bad29f530770e23984e7ee1dc9374073b52e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "587e7f31-b54e-5a08-ba84-d9f0d83f2a54",
+      "occurrence_count": 1,
+      "organization_id": "359bf016-0452-5c38-8a14-67f65346339d",
+      "pipeline_run_id": null,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "19853e02-99b0-5f5a-baf7-bbb25159f297",
+        "project_external_source_id": "analysis-demo-010",
+        "source_ids": [
+          "bid-010-1"
+        ],
+        "source_payload_hashes": [
+          "248fca27aa9081717285dbcead65bad29f530770e23984e7ee1dc9374073b52e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "0207663b-3204-551f-8919-36f8fec195ef",
+      "occurrence_count": 1,
+      "organization_id": "359bf016-0452-5c38-8a14-67f65346339d",
+      "pipeline_run_id": null,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "220445d2-5137-58e8-910c-c0a0c171f58e",
+        "project_external_source_id": "analysis-demo-010",
+        "source_ids": [
+          "bid-010-2"
+        ],
+        "source_payload_hashes": [
+          "248fca27aa9081717285dbcead65bad29f530770e23984e7ee1dc9374073b52e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "e41eccac-1d3f-5e32-80c8-eceb02833952",
+      "occurrence_count": 1,
+      "organization_id": "b85b1916-2e94-5d15-b1d0-46d4a04792a2",
+      "pipeline_run_id": null,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-001",
+        "source_ids": [
+          "award-001"
+        ],
+        "source_payload_hashes": [
+          "c94167d054a3ed5e00a063ed02c5454290886ffeb3eb6ffa843a3012ede5336b"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "55835d42-d75e-5ada-84f3-2465339853c8",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-001",
+        "source_ids": [
+          "bid-001-1"
+        ],
+        "source_payload_hashes": [
+          "c94167d054a3ed5e00a063ed02c5454290886ffeb3eb6ffa843a3012ede5336b"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "a2a6ea2f-e6ce-5041-9593-f1ba934a814c",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-002",
+        "source_ids": [
+          "award-002"
+        ],
+        "source_payload_hashes": [
+          "5fd542e47de194cfa1ef2c87cdd6d91683aff44f518826a700808ba50f80e226"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "d058d3ef-9c0d-597c-bab3-fa255ffeb45f",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-002",
+        "source_ids": [
+          "bid-002-1"
+        ],
+        "source_payload_hashes": [
+          "5fd542e47de194cfa1ef2c87cdd6d91683aff44f518826a700808ba50f80e226"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "92a31c5a-1c2d-5af9-b1ed-ea654ba9ea2f",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-003",
+        "source_ids": [
+          "award-003"
+        ],
+        "source_payload_hashes": [
+          "eca78cc751fb7ae43888f030c1fd46a31dc9076fdf595594295c01370c31bc46"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "f883b1e3-96ed-5852-8472-8d0f17369d4b",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "5437c410-1733-5ed0-8135-d5aad5111b76",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-003",
+        "source_ids": [
+          "bid-003-1"
+        ],
+        "source_payload_hashes": [
+          "eca78cc751fb7ae43888f030c1fd46a31dc9076fdf595594295c01370c31bc46"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "c0501398-b01b-5b2f-bfb4-d9a8df1bb6cc",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "5437c410-1733-5ed0-8135-d5aad5111b76",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-012",
+        "source_ids": [
+          "award-012"
+        ],
+        "source_payload_hashes": [
+          "91a943f54cba1b4a922723301e70f147129c81cea67438cb18c195f620be1c3e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "e503a6fd-542a-5b6c-8023-f67ee3465fb3",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "468b55bd-082e-51e9-8342-35679d9b2dda",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "2ed5f188-6cf1-577c-a4d2-eb4ff5ab4de4",
+        "project_external_source_id": "analysis-demo-012",
+        "source_ids": [
+          "bid-012-1"
+        ],
+        "source_payload_hashes": [
+          "91a943f54cba1b4a922723301e70f147129c81cea67438cb18c195f620be1c3e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "6e2c72f8-591c-5572-9a4a-5d5c02af2e25",
+      "occurrence_count": 1,
+      "organization_id": "7df9eacc-cce8-5b23-94d4-cc71bf005e5d",
+      "pipeline_run_id": null,
+      "project_id": "468b55bd-082e-51e9-8342-35679d9b2dda",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "3097c3e3-1e41-5fa0-a704-c47c20b93b36",
+        "project_external_source_id": "analysis-demo-004",
+        "source_ids": [
+          "bid-004-2"
+        ],
+        "source_payload_hashes": [
+          "f520fdf021329ccd1e9b15f0a27969e73ee5c46e4791a46cee502de9cac2fe18"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "1ba312d2-0d3b-58de-a713-5cc36cd5e32c",
+      "occurrence_count": 1,
+      "organization_id": "da978b31-ca8d-5bca-b73e-e7e2f827fbad",
+      "pipeline_run_id": null,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "521041ae-283f-58cf-aa56-acc267af9fad",
+        "project_external_source_id": "analysis-demo-009",
+        "source_ids": [
+          "bid-009-2"
+        ],
+        "source_payload_hashes": [
+          "f9df3685cc2928a4b8773274fbbf8840f0bcfcc7be6cc4ab7213ff40e31bcc6f"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "297f40f9-5e09-5940-bf8c-52778197aeee",
+      "occurrence_count": 1,
+      "organization_id": "4d081b91-ec9d-5fc5-a086-1ee934e3aeaf",
+      "pipeline_run_id": null,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+        "project_external_source_id": "analysis-demo-007",
+        "source_ids": [
+          "award-007"
+        ],
+        "source_payload_hashes": [
+          "fdf10de4beff761474ad625986067ef5f3178029725dbf1534dbe1ce8890e896"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "ee25cd42-f600-53c0-a55d-aa68f286f0c5",
+      "occurrence_count": 1,
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+        "project_external_source_id": "analysis-demo-007",
+        "source_ids": [
+          "bid-007-1"
+        ],
+        "source_payload_hashes": [
+          "fdf10de4beff761474ad625986067ef5f3178029725dbf1534dbe1ce8890e896"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "933558ce-301d-5bbe-adb8-1c795c34e93e",
+      "occurrence_count": 1,
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+        "project_external_source_id": "analysis-demo-011",
+        "source_ids": [
+          "award-011"
+        ],
+        "source_payload_hashes": [
+          "becd16368f50522c64cc295552da4336072fb73bcf80e46948734f11ae5b6874"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "1ce0addc-863f-5c6d-9593-7857f2d8747f",
+      "occurrence_count": 1,
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "549dd157-3126-595d-a94b-9d6dafc3edc6",
+        "project_external_source_id": "analysis-demo-011",
+        "source_ids": [
+          "bid-011-1"
+        ],
+        "source_payload_hashes": [
+          "becd16368f50522c64cc295552da4336072fb73bcf80e46948734f11ae5b6874"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "f8a74b7e-d261-56cc-9046-932c90548c00",
+      "occurrence_count": 1,
+      "organization_id": "667c6934-32a7-5f3e-b80c-dc6ce1ff9c95",
+      "pipeline_run_id": null,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "74c3abec-1ec4-5d67-a9d0-a825569e7c27",
+        "project_external_source_id": "analysis-demo-008",
+        "source_ids": [
+          "bid-008-2"
+        ],
+        "source_payload_hashes": [
+          "36f9dbb9b15e89bd064f76bf9764f119a0fe293515845cf25ced6aeca3da4c5d"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "001081b8-0045-58a7-b719-ddb977b6c155",
+      "occurrence_count": 1,
+      "organization_id": "6137a1b4-cd60-5adc-9f94-0fb35518e86a",
+      "pipeline_run_id": null,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "8390c8df-fb6d-5c62-876c-7425cd05a599",
+        "project_external_source_id": "analysis-demo-001",
+        "source_ids": [
+          "bid-001-2"
+        ],
+        "source_payload_hashes": [
+          "c94167d054a3ed5e00a063ed02c5454290886ffeb3eb6ffa843a3012ede5336b"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "2df835dd-75c6-52fa-b554-20c0545a2cc2",
+      "occurrence_count": 1,
+      "organization_id": "1a82e614-7359-51a9-bfbb-3f57a3875732",
+      "pipeline_run_id": null,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "8390c8df-fb6d-5c62-876c-7425cd05a599",
+        "project_external_source_id": "analysis-demo-002",
+        "source_ids": [
+          "bid-002-2"
+        ],
+        "source_payload_hashes": [
+          "5fd542e47de194cfa1ef2c87cdd6d91683aff44f518826a700808ba50f80e226"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "7439bfed-388e-57a3-913d-2a4791f335bb",
+      "occurrence_count": 1,
+      "organization_id": "1a82e614-7359-51a9-bfbb-3f57a3875732",
+      "pipeline_run_id": null,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "97da8a7e-f897-55a8-b367-bcf569907677",
+        "project_external_source_id": "analysis-demo-004",
+        "source_ids": [
+          "award-004"
+        ],
+        "source_payload_hashes": [
+          "f520fdf021329ccd1e9b15f0a27969e73ee5c46e4791a46cee502de9cac2fe18"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "90aa4f78-98d5-59b6-a9fa-8d66dc15bb2d",
+      "occurrence_count": 1,
+      "organization_id": "042e02ea-061a-5020-acb1-0aac19aa43f0",
+      "pipeline_run_id": null,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "97da8a7e-f897-55a8-b367-bcf569907677",
+        "project_external_source_id": "analysis-demo-004",
+        "source_ids": [
+          "bid-004-1"
+        ],
+        "source_payload_hashes": [
+          "f520fdf021329ccd1e9b15f0a27969e73ee5c46e4791a46cee502de9cac2fe18"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "8c97f543-a174-5ffb-a7f1-80ee53b8bc08",
+      "occurrence_count": 1,
+      "organization_id": "042e02ea-061a-5020-acb1-0aac19aa43f0",
+      "pipeline_run_id": null,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "9a4c4c9e-f67f-5b6e-a011-7281fe314529",
+        "project_external_source_id": "analysis-demo-006",
+        "source_ids": [
+          "bid-006-2"
+        ],
+        "source_payload_hashes": [
+          "713be28e6bfcd68674a6cda91f0d9f57f65552c7812bed4e3a50deab4df4d0f8"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "10924ee6-316b-5123-8b9c-06d3b6e26cba",
+      "occurrence_count": 1,
+      "organization_id": "a5c0885e-a004-577c-bc1e-a93c4937a288",
+      "pipeline_run_id": null,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a2431829-b8ea-5725-b3a0-f2e140f02037",
+        "project_external_source_id": "analysis-demo-005",
+        "source_ids": [
+          "award-005"
+        ],
+        "source_payload_hashes": [
+          "af408aa00bfcad6267bf34682cb8b1db64bb6fa8ca37eb0c8d7a8a14be8f52cd"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "c44e8557-1322-5cb4-a8ad-c77ca5e93572",
+      "occurrence_count": 1,
+      "organization_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723",
+      "pipeline_run_id": null,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a2431829-b8ea-5725-b3a0-f2e140f02037",
+        "project_external_source_id": "analysis-demo-005",
+        "source_ids": [
+          "bid-005-1"
+        ],
+        "source_payload_hashes": [
+          "af408aa00bfcad6267bf34682cb8b1db64bb6fa8ca37eb0c8d7a8a14be8f52cd"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "7f1b3115-91e7-5c5a-93f1-f917705ee7c3",
+      "occurrence_count": 1,
+      "organization_id": "0ecb3d64-4ce8-57f9-ab3f-ec30abf69723",
+      "pipeline_run_id": null,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-001",
+        "source_ids": [
+          "analysis-demo-001"
+        ],
+        "source_payload_hashes": [
+          "c94167d054a3ed5e00a063ed02c5454290886ffeb3eb6ffa843a3012ede5336b"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "83c4f206-ebb5-5156-b87f-fbe84487cb75",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "3aea3f02-5076-5117-b77c-571aa1d0b54f",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-002",
+        "source_ids": [
+          "analysis-demo-002"
+        ],
+        "source_payload_hashes": [
+          "5fd542e47de194cfa1ef2c87cdd6d91683aff44f518826a700808ba50f80e226"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "4f8231de-8ebc-52f3-a06d-0b453f0962bf",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "de5ad89b-495e-5338-935f-6615f984d1cb",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-003",
+        "source_ids": [
+          "analysis-demo-003"
+        ],
+        "source_payload_hashes": [
+          "eca78cc751fb7ae43888f030c1fd46a31dc9076fdf595594295c01370c31bc46"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "e08892af-247d-56b0-a36b-1c139a541daa",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "5437c410-1733-5ed0-8135-d5aad5111b76",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-004",
+        "source_ids": [
+          "analysis-demo-004"
+        ],
+        "source_payload_hashes": [
+          "f520fdf021329ccd1e9b15f0a27969e73ee5c46e4791a46cee502de9cac2fe18"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "dd0022b2-4bc2-50f0-bbc6-368e6eff063a",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "9c2ec3fa-c8dd-57e8-9cc8-cd5514601992",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-005",
+        "source_ids": [
+          "analysis-demo-005"
+        ],
+        "source_payload_hashes": [
+          "af408aa00bfcad6267bf34682cb8b1db64bb6fa8ca37eb0c8d7a8a14be8f52cd"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "9f338681-ff1a-5fe4-9bdc-44e95142aa27",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-006",
+        "source_ids": [
+          "analysis-demo-006"
+        ],
+        "source_payload_hashes": [
+          "713be28e6bfcd68674a6cda91f0d9f57f65552c7812bed4e3a50deab4df4d0f8"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "133ec730-2810-593d-9940-e1acc51f2b92",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-007",
+        "source_ids": [
+          "analysis-demo-007"
+        ],
+        "source_payload_hashes": [
+          "fdf10de4beff761474ad625986067ef5f3178029725dbf1534dbe1ce8890e896"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "0c1a5c60-ff4c-5557-8566-d50cfb5628e2",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "a841c4a9-7bb7-5714-ab86-98bcd6cd25b2",
+        "project_external_source_id": "analysis-demo-008",
+        "source_ids": [
+          "analysis-demo-008"
+        ],
+        "source_payload_hashes": [
+          "36f9dbb9b15e89bd064f76bf9764f119a0fe293515845cf25ced6aeca3da4c5d"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "993c7208-a510-54e5-acc0-6fe062469720",
+      "occurrence_count": 1,
+      "organization_id": "edb2b7a0-40fb-5dda-8ba1-1fa7136adf7a",
+      "pipeline_run_id": null,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "ad3eddf6-eeba-51ef-9fe6-d04a19a48079",
+        "project_external_source_id": "analysis-demo-009",
+        "source_ids": [
+          "award-009"
+        ],
+        "source_payload_hashes": [
+          "f9df3685cc2928a4b8773274fbbf8840f0bcfcc7be6cc4ab7213ff40e31bcc6f"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "c78814b2-89a5-5054-981d-06533ee2332c",
+      "occurrence_count": 1,
+      "organization_id": "3f578e9d-133c-5f01-ac4d-26c7fd7b332b",
+      "pipeline_run_id": null,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "ad3eddf6-eeba-51ef-9fe6-d04a19a48079",
+        "project_external_source_id": "analysis-demo-009",
+        "source_ids": [
+          "bid-009-1"
+        ],
+        "source_payload_hashes": [
+          "f9df3685cc2928a4b8773274fbbf8840f0bcfcc7be6cc4ab7213ff40e31bcc6f"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "45ea4f39-1be2-57ae-8718-fca6df9ad8fb",
+      "occurrence_count": 1,
+      "organization_id": "3f578e9d-133c-5f01-ac4d-26c7fd7b332b",
+      "pipeline_run_id": null,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "b7b954f1-1fc6-5391-8884-dc0ebd264acf",
+        "project_external_source_id": "analysis-demo-005",
+        "source_ids": [
+          "bid-005-2"
+        ],
+        "source_payload_hashes": [
+          "af408aa00bfcad6267bf34682cb8b1db64bb6fa8ca37eb0c8d7a8a14be8f52cd"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "67344cf7-bf4c-5c5a-a7a8-d69ed2325f95",
+      "occurrence_count": 1,
+      "organization_id": "2319f296-4d71-5881-99b1-f85eb4611961",
+      "pipeline_run_id": null,
+      "project_id": "d390526a-5f70-5112-9552-ace15343b802",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "cb9eb963-cd30-509e-b95c-db6422a4ab1e",
+        "project_external_source_id": "analysis-demo-009",
+        "source_ids": [
+          "analysis-demo-009"
+        ],
+        "source_payload_hashes": [
+          "f9df3685cc2928a4b8773274fbbf8840f0bcfcc7be6cc4ab7213ff40e31bcc6f"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "ef55ecf9-b769-5028-af86-5ed93b94a75f",
+      "occurrence_count": 1,
+      "organization_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c",
+      "pipeline_run_id": null,
+      "project_id": "14211aa3-6e5e-55e1-88c3-21fa2968f408",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "cb9eb963-cd30-509e-b95c-db6422a4ab1e",
+        "project_external_source_id": "analysis-demo-010",
+        "source_ids": [
+          "analysis-demo-010"
+        ],
+        "source_payload_hashes": [
+          "248fca27aa9081717285dbcead65bad29f530770e23984e7ee1dc9374073b52e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "62783c7e-6f29-5f35-9971-41419b4975e7",
+      "occurrence_count": 1,
+      "organization_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c",
+      "pipeline_run_id": null,
+      "project_id": "50ce3ca3-ec7e-58ca-b95a-64ab51aa3f85",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "cb9eb963-cd30-509e-b95c-db6422a4ab1e",
+        "project_external_source_id": "analysis-demo-011",
+        "source_ids": [
+          "analysis-demo-011"
+        ],
+        "source_payload_hashes": [
+          "becd16368f50522c64cc295552da4336072fb73bcf80e46948734f11ae5b6874"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "698601a6-afa6-5b24-a230-12c8b5bb3423",
+      "occurrence_count": 1,
+      "organization_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c",
+      "pipeline_run_id": null,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "cb9eb963-cd30-509e-b95c-db6422a4ab1e",
+        "project_external_source_id": "analysis-demo-012",
+        "source_ids": [
+          "analysis-demo-012"
+        ],
+        "source_payload_hashes": [
+          "91a943f54cba1b4a922723301e70f147129c81cea67438cb18c195f620be1c3e"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "7ba7d0e2-ac49-5fed-bcdb-e546fdadeace",
+      "occurrence_count": 1,
+      "organization_id": "5b192233-aa9f-5d3d-9d1c-12b6dc2ba71c",
+      "pipeline_run_id": null,
+      "project_id": "468b55bd-082e-51e9-8342-35679d9b2dda",
+      "relationship": "ISSUED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "cef1a654-ce18-5045-9e2b-10a682043922",
+        "project_external_source_id": "analysis-demo-008",
+        "source_ids": [
+          "award-008"
+        ],
+        "source_payload_hashes": [
+          "36f9dbb9b15e89bd064f76bf9764f119a0fe293515845cf25ced6aeca3da4c5d"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "83844ad9-951a-5482-b776-c981517b3177",
+      "occurrence_count": 1,
+      "organization_id": "842097f6-cdab-5b59-9aac-2388abc8a19c",
+      "pipeline_run_id": null,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "cef1a654-ce18-5045-9e2b-10a682043922",
+        "project_external_source_id": "analysis-demo-008",
+        "source_ids": [
+          "bid-008-1"
+        ],
+        "source_payload_hashes": [
+          "36f9dbb9b15e89bd064f76bf9764f119a0fe293515845cf25ced6aeca3da4c5d"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "6e7d0f4e-dd3b-5d24-8876-fe8d6d4a6eab",
+      "occurrence_count": 1,
+      "organization_id": "842097f6-cdab-5b59-9aac-2388abc8a19c",
+      "pipeline_run_id": null,
+      "project_id": "a6bfb333-6030-5479-af59-af23879b9efe",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "d0ecc346-64d4-52f8-a385-359885099904",
+        "project_external_source_id": "analysis-demo-006",
+        "source_ids": [
+          "award-006"
+        ],
+        "source_payload_hashes": [
+          "713be28e6bfcd68674a6cda91f0d9f57f65552c7812bed4e3a50deab4df4d0f8"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "4836c706-8952-5624-8ba7-d9e0480432dd",
+      "occurrence_count": 1,
+      "organization_id": "4191ab72-4464-5230-8d8c-9951b637e1f6",
+      "pipeline_run_id": null,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "relationship": "AWARDED"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "d0ecc346-64d4-52f8-a385-359885099904",
+        "project_external_source_id": "analysis-demo-006",
+        "source_ids": [
+          "bid-006-1"
+        ],
+        "source_payload_hashes": [
+          "713be28e6bfcd68674a6cda91f0d9f57f65552c7812bed4e3a50deab4df4d0f8"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "883d3790-e9c0-5ff4-b35a-214aab491072",
+      "occurrence_count": 1,
+      "organization_id": "4191ab72-4464-5230-8d8c-9951b637e1f6",
+      "pipeline_run_id": null,
+      "project_id": "c38248f9-0bef-58de-8ffa-0632ad0a9d9c",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "d950a4ec-c5ed-5a37-89c4-047acaa5de0f",
+        "project_external_source_id": "analysis-demo-007",
+        "source_ids": [
+          "bid-007-2"
+        ],
+        "source_payload_hashes": [
+          "fdf10de4beff761474ad625986067ef5f3178029725dbf1534dbe1ce8890e896"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "4bc0f05e-5d8a-5ce8-a50d-20465bda3ef0",
+      "occurrence_count": 1,
+      "organization_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25",
+      "pipeline_run_id": null,
+      "project_id": "c5aa1451-9719-515d-bf71-c6ec15977ea8",
+      "relationship": "BID_ON"
+    },
+    {
+      "computed_at": "2025-01-01 00:00:00+00:00",
+      "evidence": {
+        "organization_cluster_id": "d950a4ec-c5ed-5a37-89c4-047acaa5de0f",
+        "project_external_source_id": "analysis-demo-011",
+        "source_ids": [
+          "bid-011-2"
+        ],
+        "source_payload_hashes": [
+          "becd16368f50522c64cc295552da4336072fb73bcf80e46948734f11ae5b6874"
+        ],
+        "synthetic": true
+      },
+      "feature_version": "network-features-v1",
+      "id": "23eaaaab-f397-52b7-963b-8998b35702b0",
+      "occurrence_count": 1,
+      "organization_id": "209388d1-6a67-58a4-ac90-0f3d4161ca25",
+      "pipeline_run_id": null,
+      "project_id": "ec6941fc-e19f-518b-8f01-b3a0e5d0d74f",
+      "relationship": "BID_ON"
+    }
+  ],
+  "table": "groundtruth.organization_project_edges"
+}
