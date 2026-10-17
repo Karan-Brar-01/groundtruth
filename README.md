@@ -1,8 +1,14 @@
 # GROUNDTRUTH
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-groundtruth--web--seven.vercel.app-2ea44f?style=for-the-badge&logo=vercel)](https://groundtruth-web-seven.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-PostGIS-336791?style=for-the-badge&logo=postgresql)](https://www.postgresql.org/)
 
-> 🚀 **Live Demo:** [https://groundtruth-web-seven.vercel.app/](https://groundtruth-web-seven.vercel.app/)
+> 🚀 **INTERVIEWER / REVIEWER QUICK DEMO:**  
+> **[👉 Click here to open the Live Web App (groundtruth-web-seven.vercel.app)](https://groundtruth-web-seven.vercel.app/)**  
+> *(Fully deployed on Vercel — credential-free interactive demo mode enabled by default; no sign-in or local setup needed)*
+
+---
 
 GROUNDTRUTH is an explainable data-mining system that compares public infrastructure procurement records with independent physical and relational evidence. Its output, the Reality Gap Score (RGS), prioritizes projects for human review; it is not a fraud probability.
 
@@ -12,11 +18,18 @@ layer. Confidence-aware location resolution, spatial mining, bounded satellite/p
 mining, transparent five-view RGS scoring, and interactive fixture-backed network and geometry
 prototypes are also implemented.
 
-## Live Demo & Quick start
+## Quick Links
 
-### 🌐 Live Application
-The production application is live on Vercel:
-👉 **[https://groundtruth-web-seven.vercel.app/](https://groundtruth-web-seven.vercel.app/)**
+| Resource | Direct Link |
+| :--- | :--- |
+| 🌐 **Live Web Application** | **[groundtruth-web-seven.vercel.app](https://groundtruth-web-seven.vercel.app/)** |
+| 📖 **System Architecture** | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+| 📐 **Design Decisions** | [docs/DECISIONS.md](docs/DECISIONS.md) |
+| ⚙️ **Production Deployment Runbook** | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
+
+---
+
+## Local Setup & Development
 
 ### 💻 Local Setup
 
