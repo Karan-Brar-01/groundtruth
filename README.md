@@ -1,5 +1,9 @@
 # GROUNDTRUTH
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-groundtruth--web--seven.vercel.app-2ea44f?style=for-the-badge&logo=vercel)](https://groundtruth-web-seven.vercel.app/)
+
+> 🚀 **Live Demo:** [https://groundtruth-web-seven.vercel.app/](https://groundtruth-web-seven.vercel.app/)
+
 GROUNDTRUTH is an explainable data-mining system that compares public infrastructure procurement records with independent physical and relational evidence. Its output, the Reality Gap Score (RGS), prioritizes projects for human review; it is not a fraud probability.
 
 This repository contains the credential-free web foundation, canonical PostGIS schema, Paraguay
@@ -8,14 +12,20 @@ layer. Confidence-aware location resolution, spatial mining, bounded satellite/p
 mining, transparent five-view RGS scoring, and interactive fixture-backed network and geometry
 prototypes are also implemented.
 
-## Prerequisites
+## Live Demo & Quick start
+
+### 🌐 Live Application
+The production application is live on Vercel:
+👉 **[https://groundtruth-web-seven.vercel.app/](https://groundtruth-web-seven.vercel.app/)**
+
+### 💻 Local Setup
+
+#### Prerequisites
 
 - Node.js 20.9 or newer
 - pnpm 10.x
 - Python 3.12
 - uv
-
-## Quick start
 
 ```bash
 make setup
