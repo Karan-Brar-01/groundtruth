@@ -24,7 +24,7 @@ class SatelliteConfig:
     max_window_days: int = 366
     max_periods: int = 12
     max_aoi_area_km2: float = 250.0
-    analysis_crs: str = "EPSG:32721"
+    analysis_crs: str = "EPSG:32643"
     point_buffer_m: float = 250.0
     line_buffer_m: float = 100.0
     scale_m: int = 20

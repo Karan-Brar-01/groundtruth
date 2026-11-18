@@ -12,8 +12,9 @@
 
 GROUNDTRUTH is an explainable data-mining system that compares public infrastructure procurement records with independent physical and relational evidence. Its output, the Reality Gap Score (RGS), prioritizes projects for human review; it is not a fraud probability.
 
-This repository contains the credential-free web foundation, canonical PostGIS schema, Paraguay
-OCDS ingestion, conservative entity resolution, procurement baselines, and a sparse network-mining
+This repository contains the credential-free web foundation, canonical PostGIS schema, Punjab
+(India) e-Procurement (NIC GePNIC) ingestion based on [eproc.punjab.gov.in](https://eproc.punjab.gov.in/nicgep/app?page=Home&service=page),
+conservative entity resolution, procurement baselines, and a sparse network-mining
 layer. Confidence-aware location resolution, spatial mining, bounded satellite/physical-change
 mining, transparent five-view RGS scoring, and interactive fixture-backed network and geometry
 prototypes are also implemented.
@@ -55,7 +56,7 @@ No cloud credentials are required. Demo mode is the default when `DEMO_MODE` is 
 make setup       # install locked JavaScript and Python dependencies
 make dev         # run the Next.js application
 make demo-data   # inspect the deterministic synthetic fixture summary
-make ingest      # quality-check the local Paraguay OCDS fixture (override INPUT/ACTION)
+make ingest      # quality-check the local Punjab eProcurement fixture (override INPUT/ACTION)
 make mine        # run all implemented synthetic evidence-mining stages
 make lint        # lint TypeScript and Python
 make typecheck   # type-check TypeScript and Python

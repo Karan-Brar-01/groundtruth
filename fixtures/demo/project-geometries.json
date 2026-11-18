@@ -12,10 +12,10 @@
         "externalLocationId": "demo-location-001",
         "geometrySource": "synthetic_fixture_gps",
         "locationMethod": "source_gps",
-        "originalLocationText": "Synthetic surveyed point near San Pedro",
+        "originalLocationText": "Surveyed Southern Bypass corridor point near Ludhiana",
         "reviewStatus": "validated"
       },
-      "geometry": {"type": "Point", "coordinates": [-56.91, -24.09]}
+      "geometry": {"type": "Point", "coordinates": [75.85, 30.88]}
     },
     {
       "type": "Feature",
@@ -25,12 +25,12 @@
         "externalLocationId": "demo-geometry-002",
         "geometrySource": "synthetic_fixture_alignment",
         "locationMethod": "source_digitized_alignment",
-        "originalLocationText": "Synthetic corridor alignment A",
+        "originalLocationText": "Amritsar stormwater drainage corridor alignment A",
         "reviewStatus": "unverified"
       },
       "geometry": {
         "type": "LineString",
-        "coordinates": [[-56.05, -25.50], [-55.98, -25.46], [-55.90, -25.42]]
+        "coordinates": [[74.87, 31.63], [74.92, 31.67], [74.98, 31.71]]
       }
     },
     {
@@ -41,12 +41,12 @@
         "externalLocationId": "demo-geometry-003",
         "geometrySource": "synthetic_fixture_footprint",
         "locationMethod": "surveyed_project_footprint",
-        "originalLocationText": "Synthetic validated road-work footprint A",
+        "originalLocationText": "Jalandhar bypass widening surveyed road footprint A",
         "reviewStatus": "validated"
       },
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[-57.08, -25.34], [-56.94, -25.34], [-56.94, -25.28], [-57.08, -25.28], [-57.08, -25.34]]]
+        "coordinates": [[[75.56, 31.31], [75.60, 31.31], [75.60, 31.34], [75.56, 31.34], [75.56, 31.31]]]
       }
     },
     {
@@ -57,12 +57,12 @@
         "externalLocationId": "demo-geometry-004",
         "geometrySource": "synthetic_fixture_alignment",
         "locationMethod": "approximate_corridor",
-        "originalLocationText": "Synthetic corridor alignment B",
+        "originalLocationText": "Bathinda canal distributary corridor alignment B",
         "reviewStatus": "unverified"
       },
       "geometry": {
         "type": "LineString",
-        "coordinates": [[-56.049, -25.499], [-55.979, -25.459], [-55.899, -25.419]]
+        "coordinates": [[74.871, 31.631], [74.921, 31.671], [74.981, 31.711]]
       }
     },
     {
@@ -73,10 +73,10 @@
         "externalLocationId": "demo-location-005",
         "geometrySource": "synthetic_fixture_gps",
         "locationMethod": "source_gps",
-        "originalLocationText": "Synthetic nearby project point",
+        "originalLocationText": "Patiala heritage precinct road work surveyed point",
         "reviewStatus": "validated"
       },
-      "geometry": {"type": "Point", "coordinates": [-56.905, -24.085]}
+      "geometry": {"type": "Point", "coordinates": [75.855, 30.885]}
     },
     {
       "type": "Feature",
@@ -86,12 +86,12 @@
         "externalLocationId": "demo-geometry-006",
         "geometrySource": "synthetic_fixture_footprint",
         "locationMethod": "source_digitized_footprint",
-        "originalLocationText": "Synthetic digitized road-work footprint B",
+        "originalLocationText": "Jalandhar West urban bypass digitized road footprint B",
         "reviewStatus": "unverified"
       },
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[-57.0795, -25.3395], [-56.9395, -25.3395], [-56.9395, -25.2795], [-57.0795, -25.2795], [-57.0795, -25.3395]]]
+        "coordinates": [[[75.5603, 31.3103], [75.6003, 31.3103], [75.6003, 31.3403], [75.5603, 31.3403], [75.5603, 31.3103]]]
       }
     },
     {
@@ -102,12 +102,12 @@
         "externalLocationId": "demo-geometry-007",
         "geometrySource": "synthetic_fixture_region_boundary",
         "locationMethod": "source_region_boundary",
-        "originalLocationText": "Alto Paraná — administrative area only",
+        "originalLocationText": "SAS Nagar (Mohali) — administrative area only",
         "reviewStatus": "unverified"
       },
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[[-55.05, -25.75], [-54.45, -25.75], [-54.45, -25.20], [-55.05, -25.20], [-55.05, -25.75]]]
+        "coordinates": [[[76.65, 30.65], [76.75, 30.65], [76.75, 30.75], [76.65, 30.75], [76.65, 30.65]]]
       }
     }
   ]

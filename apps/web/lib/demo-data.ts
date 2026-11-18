@@ -31,7 +31,7 @@ type DemoFixture = {
   projects: DemoProjectFixture[];
 };
 
-const sourceFixture = fixture as DemoFixture;
+const sourceFixture = fixture as unknown as DemoFixture;
 
 export const demoFixture = {
   ...sourceFixture,

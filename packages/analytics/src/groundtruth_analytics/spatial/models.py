@@ -66,7 +66,7 @@ class LocationResolutionResult:
 class SpatialConfig:
     feature_version: str = "spatial-features-v1"
     location_resolution_version: str = "location-resolution-v1"
-    analysis_crs: str = "EPSG:32721"
+    analysis_crs: str = "EPSG:32643"
     nearby_distance_m: float = 2_000.0
     high_overlap_ratio: float = 0.6
     near_duplicate_overlap_ratio: float = 0.8

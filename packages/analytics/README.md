@@ -1,16 +1,16 @@
 # GROUNDTRUTH analytics
 
 Python 3.12 package for offline provider adapters and batch data-mining stages. It includes a
-deterministic web fixture provider and the Paraguay DNCP OCDS ingestion boundary.
+deterministic web fixture provider, the Punjab (eproc.punjab.gov.in) GePNIC ingestion boundary, and the Paraguay DNCP OCDS boundary.
 
 ```bash
 uv sync --project packages/analytics --all-groups
 uv run --project packages/analytics pytest
 uv run --project packages/analytics groundtruth-analytics demo-summary
 uv run --project packages/analytics groundtruth-analytics procurement quality \
-  fixtures/procurement/paraguay-ocds-small.json
+  fixtures/procurement/punjab-eproc-small.json
 uv run --project packages/analytics groundtruth-analytics procurement normalize \
-  fixtures/procurement/paraguay-ocds-small.json
+  fixtures/procurement/punjab-eproc-small.json
 uv run --project packages/analytics groundtruth-analytics analyze-procurement --demo
 uv run --project packages/analytics groundtruth-analytics analyze-network --demo
 uv run --project packages/analytics groundtruth-analytics analyze-spatial --demo

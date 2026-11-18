@@ -1,6 +1,6 @@
 .PHONY: setup dev lint typecheck test build check demo-data ingest mine
 
-INPUT ?= fixtures/procurement/paraguay-ocds-small.json
+INPUT ?= fixtures/procurement/punjab-eproc-small.json
 ACTION ?= quality
 
 setup:

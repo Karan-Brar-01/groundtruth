@@ -36,7 +36,7 @@ export default async function ProjectPage({params}: PageProps) {
 
       <section className="project-hero">
         <div className="project-hero-copy">
-          <div className="hero-kicker"><span className={`risk-label risk-${project.status}`}>{project.status === "high" ? "High-priority review" : `${project.status} priority`}</span><span><MapPin size={13} /> {project.department}, Paraguay</span></div>
+          <div className="hero-kicker"><span className={`risk-label risk-${project.status}`}>{project.status === "high" ? "High-priority review" : `${project.status} priority`}</span><span><MapPin size={13} /> {project.department}, Punjab, India</span></div>
           <h1>{project.name}</h1>
           <p>{project.reason}</p>
           <dl className="hero-facts"><div><dt>Contractor</dt><dd>{project.contractor}</dd></div><div><dt>Contract value</dt><dd>{money.format(project.contractValueUsd)}</dd></div><div><dt>Analysis ID</dt><dd>{project.analysisId}</dd></div></dl>

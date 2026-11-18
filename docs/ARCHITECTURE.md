@@ -46,7 +46,7 @@ payload. Public API responses carry short CDN freshness and stale-while-revalida
 The portfolio interface presents the versioned, precomputed evidence model through a dominant
 MapLibre map with deck.gl project layers. OpenFreeMap Liberty is the default basemap and requires no
 browser credential. If the external style cannot load, the client switches to a bounded local
-Paraguay context layer so selection and evidence review remain usable rather than simulating a
+Punjab state context layer so selection and evidence review remain usable rather than simulating a
 successful basemap request. `/projects/[id]` keeps administrative, temporal, physical, network, and
 spatial evidence visibly separate around the transparent RGS explanation.
 
@@ -55,7 +55,8 @@ spatial evidence visibly separate around the transparent RGS explanation.
 `ProcurementProvider` accepts a provider-neutral loaded input, extracts immutable raw envelopes,
 and returns source-agnostic normalization outcomes with structured findings. Input acquisition is
 separate and supports local files, standard input, and HTTP(S) content. The implemented
-`ParaguayOCDSProvider` is the only layer that reads OCDS field names.
+`PunjabEprocProvider` maps tender documents and awards from Punjab's e-Procurement portal
+(`eproc.punjab.gov.in`, NIC-GePNIC framework), while `ParaguayOCDSProvider` provides OCDS compatibility.
 
 `DemoProcurementProvider` remains a separate deterministic adapter for the already-normalized web
 fixture; it does not impersonate a real procurement source. The satellite backend contract exposes

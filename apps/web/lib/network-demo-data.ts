@@ -25,15 +25,15 @@ export interface NetworkEdge {
 }
 
 export const networkNodes: NetworkNode[] = [
-  {id: "agency-roads", label: "Dirección Nacional de Vialidad", shortLabel: "Vialidad", kind: "agency", x: 105, y: 126, degree: 2, weightedDegree: 2, pagerank: 0.061, community: null},
-  {id: "project-001", label: "Synthetic road works package 001", shortLabel: "Package 001", kind: "project", x: 310, y: 78, degree: 3, weightedDegree: 4, pagerank: 0.083, community: null},
-  {id: "project-002", label: "Synthetic road works package 002", shortLabel: "Package 002", kind: "project", x: 310, y: 218, degree: 3, weightedDegree: 4, pagerank: 0.083, community: null},
-  {id: "supplier-abc", label: "ABC Construcciones S.A.", shortLabel: "ABC", kind: "supplier", x: 520, y: 78, degree: 2, weightedDegree: 4, pagerank: 0.092, community: "Community 01"},
-  {id: "bidder-alpha", label: "Consorcio Alfa Vial S.A.", shortLabel: "Alfa Vial", kind: "bidder", x: 520, y: 218, degree: 2, weightedDegree: 2, pagerank: 0.064, community: "Community 01"},
-  {id: "project-007", label: "Synthetic road works package 007", shortLabel: "Package 007", kind: "project", x: 744, y: 78, degree: 3, weightedDegree: 4, pagerank: 0.081, community: null},
-  {id: "project-011", label: "Synthetic road works package 011", shortLabel: "Package 011", kind: "project", x: 744, y: 218, degree: 3, weightedDegree: 4, pagerank: 0.081, community: null},
-  {id: "supplier-rio", label: "Obras del Río S.R.L.", shortLabel: "Obras del Río", kind: "supplier", x: 956, y: 78, degree: 2, weightedDegree: 4, pagerank: 0.089, community: "Community 02"},
-  {id: "bidder-rio", label: "Sociedad Río Paraguay S.A.", shortLabel: "Río Paraguay", kind: "bidder", x: 956, y: 218, degree: 2, weightedDegree: 2, pagerank: 0.063, community: "Community 02"},
+  {id: "agency-roads", label: "Public Works Department (B&R), Punjab", shortLabel: "PWD B&R", kind: "agency", x: 105, y: 126, degree: 2, weightedDegree: 2, pagerank: 0.061, community: null},
+  {id: "project-001", label: "Ludhiana Southern Bypass Package 001", shortLabel: "Package 001", kind: "project", x: 310, y: 78, degree: 3, weightedDegree: 4, pagerank: 0.083, community: null},
+  {id: "project-002", label: "Ludhiana Southern Bypass Package 002", shortLabel: "Package 002", kind: "project", x: 310, y: 218, degree: 3, weightedDegree: 4, pagerank: 0.083, community: null},
+  {id: "supplier-abc", label: "Malwa Infrastructure Pvt. Ltd.", shortLabel: "Malwa Infra", kind: "supplier", x: 520, y: 78, degree: 2, weightedDegree: 4, pagerank: 0.092, community: "Community 01"},
+  {id: "bidder-alpha", label: "Doaba Road Builders", shortLabel: "Doaba Builders", kind: "bidder", x: 520, y: 218, degree: 2, weightedDegree: 2, pagerank: 0.064, community: "Community 01"},
+  {id: "project-007", label: "Amritsar Stormwater Drainage Package 007", shortLabel: "Package 007", kind: "project", x: 744, y: 78, degree: 3, weightedDegree: 4, pagerank: 0.081, community: null},
+  {id: "project-011", label: "Amritsar Stormwater Drainage Package 011", shortLabel: "Package 011", kind: "project", x: 744, y: 218, degree: 3, weightedDegree: 4, pagerank: 0.081, community: null},
+  {id: "supplier-rio", label: "Satluj Engineering Consortium", shortLabel: "Satluj Engg", kind: "supplier", x: 956, y: 78, degree: 2, weightedDegree: 4, pagerank: 0.089, community: "Community 02"},
+  {id: "bidder-rio", label: "Majha Construction & Infra Ltd.", shortLabel: "Majha Infra", kind: "bidder", x: 956, y: 218, degree: 2, weightedDegree: 2, pagerank: 0.063, community: "Community 02"},
 ];
 
 export const networkEdges: NetworkEdge[] = [

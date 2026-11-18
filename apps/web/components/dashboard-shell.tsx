@@ -4,7 +4,7 @@ import {Activity, ArrowRight, Database, Filter, MapPinned, Search, ShieldCheck, 
 import Link from "next/link";
 import {useCallback, useEffect, useRef, useState} from "react";
 
-import {ParaguayRiskMap} from "@/components/paraguay-risk-map";
+import {PunjabRiskMap} from "@/components/punjab-risk-map";
 import {
   evidenceKeys,
   formatEvidenceLabel,
@@ -104,7 +104,7 @@ export function DashboardShell({initialProjects, initialTotal, demoMode}: {initi
 
       <section className="dashboard-intro">
         <div>
-          <p className="eyebrow">Paraguay · public works review</p>
+          <p className="eyebrow">Punjab, India · public works review</p>
           <h1>Where the record and reality diverge.</h1>
           <p>Five independent evidence views, fused transparently into a queue for human review.</p>
         </div>
@@ -145,7 +145,7 @@ export function DashboardShell({initialProjects, initialTotal, demoMode}: {initi
             <div><p className="eyebrow"><MapPinned size={13} /> Investigation surface</p><h2>Reality Gap project layer</h2></div>
             <span>{projects.length} of {total} visible</span>
           </div>
-          <ParaguayRiskMap projects={projects} selectedId={selected?.id ?? null} onSelect={selectProject} />
+          <PunjabRiskMap projects={projects} selectedId={selected?.id ?? null} onSelect={selectProject} />
         </article>
 
         <aside className="selected-card surface-card" aria-live="polite">

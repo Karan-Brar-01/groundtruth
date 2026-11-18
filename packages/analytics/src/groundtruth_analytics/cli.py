@@ -19,10 +19,12 @@ from groundtruth_analytics.dma.evaluation import (
 )
 from groundtruth_analytics.network.artifacts import write_network_artifacts
 from groundtruth_analytics.network.mining import analyze_network
-from groundtruth_analytics.procurement.input import ProcurementInputAdapter
+from groundtruth_analytics.procurement.input import LoadedInput, ProcurementInputAdapter
 from groundtruth_analytics.procurement.models import normalized_to_dict
 from groundtruth_analytics.procurement.paraguay import ParaguayOCDSProvider
 from groundtruth_analytics.procurement.pipeline import run_ingestion
+from groundtruth_analytics.procurement.provider import ProcurementProvider
+from groundtruth_analytics.procurement.punjab import PunjabEprocProvider
 from groundtruth_analytics.procurement.serialization import load_normalized_bundle
 from groundtruth_analytics.procurement.storage import (
     FilesystemRawRecordStore,
@@ -67,6 +69,16 @@ def _write_json(path: Path, payload: object) -> None:
         temporary.unlink(missing_ok=True)
 
 
+def _looks_like_punjab(source: LoadedInput) -> bool:
+    for doc in source.documents:
+        if any(k in doc for k in ("tenders", "portal", "state")) or "punjab" in str(doc).lower():
+            return True
+        tenders = doc.get("tenders")
+        if isinstance(tenders, list) and tenders:
+            return True
+    return False
+
+
 def _procurement(args: argparse.Namespace) -> int:
     try:
         source = ProcurementInputAdapter(
@@ -74,7 +86,15 @@ def _procurement(args: argparse.Namespace) -> int:
             access_token_env=str(args.access_token_env),
             timeout_seconds=float(args.timeout),
         ).load()
-        result = run_ingestion(ParaguayOCDSProvider(), source)
+        provider_name = getattr(args, "provider", "auto")
+        provider: ProcurementProvider
+        if provider_name == "punjab-eproc" or (
+            provider_name == "auto" and _looks_like_punjab(source)
+        ):
+            provider = PunjabEprocProvider()
+        else:
+            provider = ParaguayOCDSProvider()
+        result = run_ingestion(provider, source)
     except (OSError, ValueError) as error:
         print(json.dumps({"valid": False, "input_error": str(error)}), file=sys.stderr)
         return 2
@@ -92,7 +112,7 @@ def _procurement(args: argparse.Namespace) -> int:
             tuple(outcome.raw for outcome in result.outcomes)
         )
         normalized_payload = {
-            "provider": "paraguay-dncp-ocds",
+            "provider": provider.provider_key,
             "schema_version": "1.0.0",
             "records": [normalized_to_dict(record) for record in result.normalized_records],
         }
@@ -500,13 +520,19 @@ def _parser() -> argparse.ArgumentParser:
     commands.add_parser("demo-summary", help="Summarize deterministic web demo data")
 
     procurement = commands.add_parser(
-        "procurement", help="Validate, report, normalize, or load Paraguay OCDS"
+        "procurement", help="Validate, report, normalize, or load procurement records"
     )
     procurement.add_argument("action", choices=["validate", "quality", "normalize", "load"])
     procurement.add_argument("input", help="Path, URL, or '-' for standard input")
     procurement.add_argument(
+        "--provider",
+        choices=["auto", "punjab-eproc", "paraguay-ocds"],
+        default="auto",
+        help="Procurement provider (default: auto)",
+    )
+    procurement.add_argument(
         "--output",
-        default=".groundtruth/normalized/paraguay-ocds.json",
+        default=".groundtruth/normalized/procurement.json",
         help="Normalized JSON destination for normalize/load",
     )
     procurement.add_argument(

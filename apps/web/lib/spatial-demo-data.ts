@@ -82,15 +82,15 @@ export const spatialFixtureRelations: SpatialFixtureRelation[] = [
     id: "fixture-nearby-projects",
     projectIds: ["demo-py-001", "demo-py-005"],
     types: ["nearby project"],
-    metric: "751 m minimum distance",
+    metric: "732 m minimum distance",
   },
 ];
 
 const viewBounds = {
-  minimumLongitude: -57.3,
-  maximumLongitude: -54.2,
-  minimumLatitude: -25.9,
-  maximumLatitude: -23.9,
+  minimumLongitude: 74.2,
+  maximumLongitude: 77.1,
+  minimumLatitude: 30.0,
+  maximumLatitude: 32.0,
   width: 920,
   height: 390,
   padding: 35,
