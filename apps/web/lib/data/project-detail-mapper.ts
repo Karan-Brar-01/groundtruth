@@ -63,7 +63,7 @@ export function mapProjectDetailRow(row: ProjectDetailRow): InvestigationProject
   return {
     id: row.project_id, analysisId: row.external_source_id, name: row.name,
     department: row.administrative_area ?? "Unspecified", contractor: row.contractor_name ?? "Not available",
-    contractValueUsd: row.currency === "USD" ? row.contract_value ?? 0 : 0,
+    contractValueUsd: row.currency === "USD" || row.currency === "INR" ? row.contract_value ?? 0 : 0,
     coordinates: row.longitude !== null && row.latitude !== null ? [row.longitude, row.latitude] : [75.34, 31.14],
     rgs: Math.round(row.reality_gap_score), status: reviewBand(row.reality_gap_score), components, primaryEvidence,
     reason: row.primary_reason ?? explanations[0]?.message ?? "Precomputed evidence requires contextual review.",

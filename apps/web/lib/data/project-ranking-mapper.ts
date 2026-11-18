@@ -12,7 +12,7 @@ export function mapProjectRankingRow(row: ProjectRankingRow): ProjectSummary {
     name: row.name,
     department: row.administrative_area ?? "Unspecified",
     contractor: row.contractor_name ?? "Not available",
-    contractValueUsd: row.currency === "USD" ? row.contract_value : null,
+    contractValueUsd: row.currency === "USD" || row.currency === "INR" ? row.contract_value : null,
     rgs: row.reality_gap_score,
     status: row.review_status,
     pattern: row.primary_pattern?.toLowerCase().replaceAll("_", "-") ?? "no-structured-reason",

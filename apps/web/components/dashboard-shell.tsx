@@ -14,7 +14,7 @@ import type {PortfolioProject} from "@/lib/portfolio-project";
 
 type RiskFilter = "all" | "high" | "moderate" | "low";
 
-const money = new Intl.NumberFormat("en-US", {style: "currency", currency: "USD", maximumFractionDigits: 0});
+const money = new Intl.NumberFormat("en-IN", {style: "currency", currency: "INR", maximumFractionDigits: 0});
 const formatMoney = (value: number | null) => value === null ? "Not available" : money.format(value);
 
 const PAGE_SIZE = 12;
