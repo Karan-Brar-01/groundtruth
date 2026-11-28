@@ -1,99 +1,84 @@
 # GROUNDTRUTH
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-groundtruth--web--seven.vercel.app-2ea44f?style=for-the-badge&logo=vercel)](https://groundtruth-web-seven.vercel.app/)
-[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-PostGIS-336791?style=for-the-badge&logo=postgresql)](https://www.postgresql.org/)
+An explainable infrastructure-procurement review prototype that separates **offline Python evidence mining** from an **online Next.js investigation interface**. PostgreSQL/PostGIS provides the canonical data model and curated read interfaces.
 
-> 🚀 **INTERVIEWER / REVIEWER QUICK DEMO:**  
-> **[👉 Click here to open the Live Web App (groundtruth-web-seven.vercel.app)](https://groundtruth-web-seven.vercel.app/)**  
-> *(Fully deployed on Vercel — credential-free interactive demo mode enabled by default; no sign-in or local setup needed)*
+The Reality Gap Score prioritizes projects for human review. It is **not a fraud probability, finding of wrongdoing, or verified measure of construction completion**. Demonstrations and evaluation artifacts use deterministic synthetic data.
 
----
+[Web demo](https://groundtruth-web-seven.vercel.app/) · [Architecture](docs/ARCHITECTURE.md) · [Data model](docs/DATA_MODEL.md) · [Limitations](docs/LIMITATIONS.md) · [Deployment runbook](docs/DEPLOYMENT.md)
 
-GROUNDTRUTH is an explainable data-mining system that compares public infrastructure procurement records with independent physical and relational evidence. Its output, the Reality Gap Score (RGS), prioritizes projects for human review; it is not a fraud probability.
+The demo URL returned HTTP 200 on November 28, 2026. Reachability does not establish live procurement ingestion or production database operation.
 
-This repository contains the credential-free web foundation, canonical PostGIS schema, Punjab
-(India) e-Procurement (NIC GePNIC) ingestion based on [eproc.punjab.gov.in](https://eproc.punjab.gov.in/nicgep/app?page=Home&service=page),
-conservative entity resolution, procurement baselines, and a sparse network-mining
-layer. Confidence-aware location resolution, spatial mining, bounded satellite/physical-change
-mining, transparent five-view RGS scoring, and interactive fixture-backed network and geometry
-prototypes are also implemented.
+## Architecture and engineering boundaries
 
-## Quick Links
-
-| Resource | Direct Link |
-| :--- | :--- |
-| 🌐 **Live Web Application** | **[groundtruth-web-seven.vercel.app](https://groundtruth-web-seven.vercel.app/)** |
-| 📖 **System Architecture** | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
-| 📐 **Design Decisions** | [docs/DECISIONS.md](docs/DECISIONS.md) |
-| ⚙️ **Production Deployment Runbook** | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
-
----
-
-## Local Setup & Development
-
-### 💻 Local Setup
-
-#### Prerequisites
-
-- Node.js 20.9 or newer
-- pnpm 10.x
-- Python 3.12
-- uv
-
-```bash
-make setup
-make dev
+```mermaid
+flowchart LR
+    Providers[Procurement inputs and optional satellite provider] --> Raw[Raw records with provenance]
+    Raw --> Batch[Python normalization and evidence mining]
+    Batch --> Score[Five-view scoring and explanations]
+    Score --> Artifacts[Versioned aggregate artifacts]
+    Artifacts --> DB[(PostgreSQL and PostGIS curated views)]
+    Fixtures[Deterministic synthetic fixtures] --> Demo[Demo repository]
+    DB --> Repository[Read-only project repository]
+    Demo --> Repository
+    Repository --> Web[Next.js pages and REST handlers]
+    Web --> Map[MapLibre and deck.gl investigation UI]
 ```
 
-Open `http://localhost:3000`. The health endpoint is `http://localhost:3000/api/health`.
+- `packages/analytics` contains the Python batch pipeline: provider normalization, entity resolution, procurement anomaly baselines, NetworkX graph features, spatial analysis, satellite aggregates, temporal features, scoring, and explanations.
+- `apps/web` contains **Next.js 16.3.1 / React 19**, TypeScript, MapLibre/deck.gl presentation, and lightweight API handlers. Page requests do not run the mining pipeline.
+- `supabase/migrations` defines raw, canonical, and curated schemas plus RLS and PostGIS access patterns. Curated ranking/detail views and a bounded map RPC support read-only publication.
+- `fixtures` and `artifacts/demo` preserve reproducible inputs and derived examples. The demo repository works without cloud credentials.
 
-No cloud credentials are required. Demo mode is the default when `DEMO_MODE` is unset or true.
+The web API includes `/api/health`, paginated `/api/projects`, and viewport-bounded `/api/projects/map`. Project details live at `/projects/[id]`; `/methodology` explains the evidence model. The data layer separates a deterministic demo implementation from a Supabase-backed repository. Web tests cover these contracts, including mocked Supabase behavior; they do not prove a live database deployment.
 
-## Commands
+## Implemented analytics
+
+The five score components remain inspectable: **procurement, network, temporal, physical, and spatial**. The ensemble renormalizes weights for missing views and records explanations/provenance. Robust and Isolation Forest procurement baselines, recurring bidder/network features, confidence-aware spatial resolution, and temporal/physical signature analysis are implemented in separate modules.
+
+The current provider code supports Punjab GePNIC-shaped input and Paraguay OCDS compatibility. Local fixture ingestion is not proof of a live Punjab portal crawler or a continuously synchronized government dataset. Some retained documentation and synthetic artifacts use the earlier Paraguay context; geographic thresholds and coordinate systems require validation before applying them to a new real dataset.
+
+An optional Earth Engine adapter exists for offline Sentinel-2 aggregates. Its presence is not evidence of a completed live extraction. Synthetic anomaly-recovery results are engineering checks, not estimates of real-world accuracy, recall, or fairness.
+
+## Local setup
+
+Prerequisites: Node.js 20.9+, pnpm 10.x (repository package-manager version: 10.28.1), Python 3.12, and uv.
 
 ```bash
-make setup       # install locked JavaScript and Python dependencies
-make dev         # run the Next.js application
-make demo-data   # inspect the deterministic synthetic fixture summary
-make ingest      # quality-check the local Punjab eProcurement fixture (override INPUT/ACTION)
-make mine        # run all implemented synthetic evidence-mining stages
-make lint        # lint TypeScript and Python
-make typecheck   # type-check TypeScript and Python
-make test        # run web and analytics tests
-make build       # create the production web build
-make check       # run lint, types, tests, and build
-pnpm security:bundle # scan web source and built browser assets for elevated secrets
+pnpm install --frozen-lockfile
+uv --cache-dir .cache/uv sync --project packages/analytics --all-groups
+pnpm dev
 ```
 
-`make ingest` defaults to the offline quality report. For example,
-`make ingest ACTION=normalize INPUT=/path/to/package.json`. `make mine` produces separate
-procurement, network, spatial, satellite, temporal, RGS, explanation, and evaluation artifacts.
-Run only the final intelligence/evaluation stage with `pnpm analyze:dma --demo`.
+Open `http://localhost:3000`. Demo mode is the default when `DEMO_MODE` is unset or true; external basemap availability is separate from local fixture availability.
 
-## Database
+```bash
+make ingest      # offline quality report for the Punjab-shaped fixture
+make mine        # deterministic demo mining stages with fixed computation time
+pnpm check       # lint, type checks, web/analytics tests, production web build
+pnpm security:bundle
+```
 
-The canonical schema is versioned in `supabase/migrations`; deterministic synthetic development data is in `supabase/seed.sql`. Applying the migrations creates:
+`make mine` writes derived artifacts; run it in a disposable checkout when comparing outputs. No live-provider credentials are required for the default demo commands.
 
-- append-only raw source records in `raw`;
-- normalized procurement, location, evidence, and scoring tables in `groundtruth`;
-- select-only curated `public.project_rankings` and `public.project_details` views.
+## Configuration and data ownership
 
-Use a migration-capable database connection or the Supabase CLI to apply schema changes. The browser publishable key cannot run migrations. Never apply `supabase/seed.sql` to production data.
+Web names: `DEMO_MODE`, `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_SUPABASE_URL`, and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Set `DEMO_MODE=false` only when the curated views and appropriate database policies are ready.
 
-## Repository layout
+Offline configuration includes `DATABASE_URL`; optional provider setup is documented through `.env.example` and the relevant provider docs. Elevated database/provider credentials belong only in the batch environment, never the browser or public README. Use [the deployment runbook](docs/DEPLOYMENT.md) to distinguish migration credentials from publishable read access. No cloud resources were provisioned for this review.
 
-- `apps/web` — Next.js web application
-- `packages/analytics` — offline Python data-mining package
-- `supabase/migrations` — versioned PostgreSQL/PostGIS schema changes
-- `fixtures/demo` — deterministic synthetic demo data
-- `fixtures/procurement` — deterministic, source-shaped ingestion fixtures
-- `artifacts/demo/procurement-baseline-v1` — versioned synthetic resolution/analysis outputs
-- `artifacts/demo/network-features-v1` — versioned synthetic network evidence outputs
-- `artifacts/demo/spatial-features-v1` — versioned synthetic location/spatial evidence outputs
-- `artifacts/demo/satellite-features-v1` — versioned synthetic satellite/change evidence outputs
-- `artifacts/demo/dma-intelligence-v1` — temporal signatures, RGS, explanations, and evaluation
-- `docs` — architecture, data, deployment, scoring, and limitation notes
+## Reproduced checks
 
-Start with [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DECISIONS.md](docs/DECISIONS.md).
-The public deployment runbook is [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+On **November 28, 2026**, `pnpm check` passed for source commit `662a831` using already-installed local dependencies:
+
+- JavaScript/Python lint and TypeScript/mypy checks passed.
+- **16 web tests passed** across seven files.
+- **58 analytics tests passed, 1 skipped**.
+- The Next.js production build passed.
+
+This validates the checked-in offline/demo paths and tested contracts. It is not a clean-machine dependency-install test, live Earth Engine result, migration deployment test, or production-scale benchmark.
+
+## Limitations
+
+The system has not established calibrated review thresholds on a labelled real-world procurement dataset. Graph centrality, spatial overlaps, spectral changes, and missing-view fusion all require context. Optical satellite changes can reflect weather, vegetation, water, or observation quality. The interactive map and timeline use synthetic example evidence; they must not be presented as verified findings about actual contractors.
+
+See [current limitations](docs/LIMITATIONS.md), [data sources](docs/DATA_SOURCES.md), and [scoring](docs/SCORING.md) for the deeper assumptions and remaining validation work.
